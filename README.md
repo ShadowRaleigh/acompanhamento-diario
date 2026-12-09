@@ -16,4 +16,4 @@ Registro por dia do briefing de notícias, com calendário e série de preços. 
 5. `git add -A && git commit && git push`.
 
 Campos de um item: `t` título, `s` resumo de uma linha, `p` parágrafos (textos de fundo), `d` bullets, `why` ("Pra você"), `next` ("O que observar"), `gap` ("Não verificado"), `flag`, `src` (`[nome, url]` ou `[nome, url, "primária"]`), `pub`.
-Seções (`id`): `fundo`, `mundo`, `jogos`, `tech`, `ia`, `portfolio`, `fool`, `acompanhar`. Uma seção pode ter `more` (`rows` de `[manchete, linha, url, veículo, pub opcional]`), `agenda`, `radar` e `week`.
+Seções (`id`): `fundo`, `mundo`, `jogos`, `lancamentos`, `tech`, `ia`, `portfolio`, `fool`, `acompanhar`. Uma seção pode ter `more` (`rows` de `[manchete, linha, url, veículo, pub opcional]`), `agenda`, `radar` e `week`.

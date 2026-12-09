@@ -1,24 +1,43 @@
-# Complemento do roteiro: fontes oficiais e calendário de lançamentos de jogos
+# Complemento do roteiro: fontes oficiais, calendário de lançamentos e estúdios acompanhados
 
 Vale como parte das instruções do briefing. Testado em 09/12/2026.
 
-## Batedor extra J6: calendário oficial (manhã; à noite junta com J1)
+## O que abre e o que não abre
 
-Missão: montar a agenda de lançamentos a partir das fontes diretas, e não de agregadores.
+Abre:
+- `https://steamdb.info/upcoming/` — próximos lançamentos com data e número de seguidores. É a melhor fonte para ordenar por interesse.
+- `https://store.steampowered.com/search/results/?filter=popularcomingsoon&json=1` — "populares em breve" (só nomes).
+- `https://store.steampowered.com/search/?filter=popularwishlist&os=win` — ranking dos mais desejados, com a data que a loja mostra. Costuma vir em cópia de alguns dias atrás: confira a data de captura.
+- `https://store.steampowered.com/api/appdetails?appids=ID&cc=br` — nome, desenvolvedora, publisher, gêneros e data de lançamento de um jogo.
+- `https://store.steampowered.com/feeds/news/app/ID` — notícias oficiais de um jogo na Steam, com data. É o canal oficial mais confiável para quase qualquer jogo de PC: use para os estúdios da lista abaixo.
+- Sites oficiais: EA (`https://www.ea.com/news`), Ubisoft (`https://news.ubisoft.com/en-us/`), Square Enix (`https://press.na.square-enix.com/`), PlayStation Blog (`https://blog.playstation.com/`), Xbox Wire (`https://news.xbox.com/en-us/`), Warframe (`https://www.warframe.com/news`).
+- Bluesky, pela API pública: `https://public.api.bsky.app/xrpc/app.bsky.feed.getAuthorFeed?actor=HANDLE&limit=5`. Só vale se a conta estiver ativa: confira a data do último post.
 
-1. Steam, o que vem aí:
-   - `https://steamdb.info/upcoming/` — próximos lançamentos com data e número de seguidores. É a melhor fonte para ordenar por interesse.
-   - `https://store.steampowered.com/search/results/?filter=popularcomingsoon&json=1` — lista dos "populares em breve" (só nomes).
-   - `https://store.steampowered.com/search/?filter=popularwishlist&os=win` — ranking dos mais desejados, com a data que a loja mostra. Costuma vir em cópia de alguns dias atrás: confira a data de captura.
-   - `https://store.steampowered.com/api/appdetails?appids=ID&cc=br` — confirma nome, desenvolvedora, publisher e data de lançamento de um jogo específico.
-   - `https://store.steampowered.com/api/featuredcategories?cc=br&l=english` tem uma seção "coming_soon", mas ela traz muito jogo irrelevante: use só como complemento.
-   A Steam não publica o número de wishlists; o que existe é a ordem do ranking e os seguidores no SteamDB.
-2. Publishers e fabricantes, páginas que abriram: EA (`https://www.ea.com/news`), Ubisoft (`https://news.ubisoft.com/en-us/`), Square Enix (`https://press.na.square-enix.com/`), PlayStation Blog (`https://blog.playstation.com/`), Xbox Wire (`https://news.xbox.com/en-us/`).
-3. Páginas que não serviram no teste: Rockstar Newswire (vem sem os posts), Capcom (erro), blog da Devolver (desatualizado), site da Klei (sem datas). Para essas e para as demais da lista abaixo, procure o anúncio pela busca com recorte de data e confirme no comunicado oficial, na página do jogo na Steam ou no PlayStation Blog/Xbox Wire. Redes sociais não foram testadas: se não abrirem, não insista.
-4. Lista de quem acompanhar. Grandes: Rockstar e 2K (Take-Two), EA, Ubisoft, Square Enix, Capcom, Bandai Namco, Sega/Atlus, Nintendo, Sony, Xbox (Bethesda, Activision, Blizzard), Warner Bros. Games, Konami, Koei Tecmo, FromSoftware, CD Projekt, Paradox, Krafton, Embracer, NetEase, Level Infinite. Médias e independentes: Klei (Oxygen Not Included), Gearbox Publishing (We Happy Few), Devolver Digital, Annapurna Interactive, Team17, Raw Fury, tinyBuild, Hooded Horse, Kepler Interactive, Focus Entertainment, 11 bit studios, Coffee Stain, Playstack, Humble Games, Supergiant, Re-Logic.
+Não abre (não insista): X/Twitter, Instagram, Threads, Reddit, feeds do YouTube, `api.steampowered.com`, páginas do Mastodon (pedem JavaScript). Rockstar Newswire vem sem os posts, o site de notícias da Capcom dá erro, o blog da Devolver está desatualizado e o site da Klei não mostra datas. Para esses, ache o anúncio pela busca com recorte de data e confirme no feed de notícias do jogo na Steam, no PlayStation Blog ou no Xbox Wire. A Steam não publica o número de wishlists; o que existe é a ordem do ranking e os seguidores no SteamDB.
 
-Saída do J6: para os próximos 30 dias, até 25 lançamentos ordenados por interesse (seguidores no SteamDB ou posição no ranking), cada um com data, plataformas, desenvolvedora, publisher, a fonte oficial que confirma a data e se a data mudou desde a última edição. Mais os anúncios e adiamentos oficiais da janela, como candidatas normais.
+## Estúdios e publishers que o Z acompanha
 
-## Como usar na edição
-- A `agenda` da seção Jogos passa a cobrir os próximos 14 dias com os lançamentos do J6, e cada linha diz de onde veio a data ("Steam", "site oficial").
-- Data que só aparece na imprensa, sem confirmação em fonte oficial ou na loja, entra com o aviso "não confirmada".
+Prioridade (qualquer anúncio, data, adiamento ou jogo novo destes vira candidata com nota alta):
+Valve (Deadlock, qualquer jogo novo ou continuação, mudanças na Steam), FromSoftware, Kojima Productions, Team Cherry, Sandfall Interactive (Clair Obscur: Expedition 33), Digital Extremes (Warframe, appid 230410; Soulframe), Red Hook Studios (Darkest Dungeon), Motion Twin (Dead Cells), id Software e Bethesda, Klei (Oxygen Not Included), Krafton e Unknown Worlds (Subnautica), Rockstar e Take-Two.
+
+Grandes guarda-chuvas: Xbox (Xbox Game Studios, Bethesda, Activision, Blizzard), PlayStation Studios, Nintendo, EA, Ubisoft, Square Enix, Capcom, Bandai Namco, Sega/Atlus, Warner Bros. Games, Konami, Koei Tecmo, CD Projekt, Paradox, Embracer, NetEase, Level Infinite, 2K.
+
+Médias e independentes: Gearbox Publishing, Devolver Digital, Annapurna Interactive, Kepler Interactive, Team17, Raw Fury, tinyBuild, Hooded Horse, Focus Entertainment, 11 bit studios, Coffee Stain, Playstack, Humble Games, Supergiant, Re-Logic.
+
+A lista cresce com o tempo: quando o Z citar um estúdio novo, ele entra aqui.
+
+## Batedores extras (manhã; à noite juntam com J1)
+
+J6. Calendário oficial. Para os próximos 30 dias, até 40 lançamentos ordenados por interesse (seguidores no SteamDB ou posição no ranking), cada um com: data, plataformas, desenvolvedora, publisher, gênero principal (da ficha da Steam), porte (AAA, AA ou indie, pelo porte do estúdio e da publisher; na dúvida, diga) e a fonte que confirma a data ("Steam", "site oficial"). Data que só aparece na imprensa entra como "não confirmada". Diga também o que mudou de data desde a última edição.
+
+J7. Estúdios acompanhados. Para cada estúdio da lista de prioridade, verifique o feed de notícias dos jogos dele na Steam, o site oficial e uma busca com recorte de data. Devolva como candidatas normais os anúncios, datas, adiamentos, atualizações grandes e jogos novos da janela. Sem novidade: "sem novidades".
+
+## Seção "lancamentos" no dashboard (só na edição da manhã)
+
+Além da `agenda` da seção Jogos (próximos 14 dias, cada linha com a origem da data), grave uma seção com id "lancamentos", name "Lançamentos", title "Lançamentos e mais aguardados", com estes itens fixos, sempre com `"atualiza": true` e `pub` igual a HOJE:
+1. "Grandes lançamentos (AAA e AA)" — `s` com os 2 ou 3 mais próximos; `d` com uma linha por jogo: data, nome, plataformas, gênero, origem da data.
+2. "Indies mais aguardados" — mesmo formato, com seguidores no SteamDB ou posição no ranking.
+3. "Por gênero" — `d` com uma linha por gênero (ação, RPG, estratégia, simulação, roguelike, terror, aventura, plataforma, tiro, corrida/esporte, outros) listando os jogos dos itens 1 e 2 com a data.
+4. "Mais desejados sem data" — os jogos do topo do ranking de desejados que ainda não têm data, e o que se sabe.
+5. "Estúdios que você acompanha" — `d` com uma linha por estúdio da lista de prioridade que teve novidade na janela; os demais numa linha "Sem novidades: ...".
+Em `src`, ponha as páginas da Steam e do SteamDB usadas, com a marca "primária".
