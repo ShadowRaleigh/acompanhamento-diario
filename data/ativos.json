@@ -1,0 +1,58 @@
+{
+  "nota": "Mapa de símbolos por conector, testado em 09/12/2026 nos planos gratuitos. td = Twelve Data (get_quote, no máximo 8 símbolos por minuto). fmp = FMP (indexes index-quote, commodity commodities-quote). O campo proxy explica quando o número não é o ativo em si.",
+  "grupos": [
+    {"id": "acoes", "nome": "Ações"},
+    {"id": "indices", "nome": "Índices"},
+    {"id": "cambio", "nome": "Câmbio"},
+    {"id": "commodities", "nome": "Commodities"},
+    {"id": "cripto", "nome": "Cripto"}
+  ],
+  "ativos": [
+    {"id": "GOOGL", "nome": "Alphabet", "grupo": "acoes", "fonte": "td", "simbolo": "GOOGL", "moeda": "USD"},
+    {"id": "MSFT", "nome": "Microsoft", "grupo": "acoes", "fonte": "td", "simbolo": "MSFT", "moeda": "USD"},
+    {"id": "AMZN", "nome": "Amazon", "grupo": "acoes", "fonte": "td", "simbolo": "AMZN", "moeda": "USD"},
+    {"id": "NVDA", "nome": "NVIDIA", "grupo": "acoes", "fonte": "td", "simbolo": "NVDA", "moeda": "USD"},
+    {"id": "AMD", "nome": "AMD", "grupo": "acoes", "fonte": "td", "simbolo": "AMD", "moeda": "USD"},
+    {"id": "INTC", "nome": "Intel", "grupo": "acoes", "fonte": "td", "simbolo": "INTC", "moeda": "USD"},
+    {"id": "MU", "nome": "Micron", "grupo": "acoes", "fonte": "td", "simbolo": "MU", "moeda": "USD"},
+    {"id": "ASML", "nome": "ASML", "grupo": "acoes", "fonte": "td", "simbolo": "ASML", "moeda": "USD"},
+    {"id": "SNPS", "nome": "Synopsys", "grupo": "acoes", "fonte": "td", "simbolo": "SNPS", "moeda": "USD"},
+    {"id": "TSLA", "nome": "Tesla", "grupo": "acoes", "fonte": "td", "simbolo": "TSLA", "moeda": "USD"},
+    {"id": "RKLB", "nome": "Rocket Lab", "grupo": "acoes", "fonte": "td", "simbolo": "RKLB", "moeda": "USD"},
+    {"id": "MOG.A", "nome": "Moog", "grupo": "acoes", "fonte": "td", "simbolo": "MOG.A", "moeda": "USD"},
+    {"id": "HEI", "nome": "HEICO", "grupo": "acoes", "fonte": "td", "simbolo": "HEI", "moeda": "USD"},
+    {"id": "HWM", "nome": "Howmet Aerospace", "grupo": "acoes", "fonte": "td", "simbolo": "HWM", "moeda": "USD"},
+    {"id": "ERJ", "nome": "Embraer (ADR)", "grupo": "acoes", "fonte": "td", "simbolo": "ERJ", "moeda": "USD"},
+    {"id": "GLW", "nome": "Corning", "grupo": "acoes", "fonte": "td", "simbolo": "GLW", "moeda": "USD"},
+    {"id": "Q", "nome": "Qnity Electronics", "grupo": "acoes", "fonte": "td", "simbolo": "Q", "moeda": "USD"},
+    {"id": "EME", "nome": "EMCOR", "grupo": "acoes", "fonte": "td", "simbolo": "EME", "moeda": "USD"},
+    {"id": "FIX", "nome": "Comfort Systems USA", "grupo": "acoes", "fonte": "td", "simbolo": "FIX", "moeda": "USD"},
+    {"id": "STRL", "nome": "Sterling Infrastructure", "grupo": "acoes", "fonte": "td", "simbolo": "STRL", "moeda": "USD"},
+    {"id": "FPS", "nome": "Forgent Power Solutions", "grupo": "acoes", "fonte": "td", "simbolo": "FPS", "moeda": "USD"},
+    {"id": "PRYMY", "nome": "Prysmian (ADR)", "grupo": "acoes", "fonte": "td", "simbolo": "PRYMY", "moeda": "USD", "proxy": "ADR não patrocinado negociado no balcão dos EUA"},
+    {"id": "VALE", "nome": "Vale (ADR)", "grupo": "acoes", "fonte": "td", "simbolo": "VALE", "moeda": "USD"},
+    {"id": "NET", "nome": "Cloudflare", "grupo": "acoes", "fonte": "td", "simbolo": "NET", "moeda": "USD"},
+    {"id": "DDOG", "nome": "Datadog", "grupo": "acoes", "fonte": "td", "simbolo": "DDOG", "moeda": "USD"},
+    {"id": "MELI", "nome": "MercadoLibre", "grupo": "acoes", "fonte": "td", "simbolo": "MELI", "moeda": "USD"},
+    {"id": "COST", "nome": "Costco", "grupo": "acoes", "fonte": "td", "simbolo": "COST", "moeda": "USD"},
+    {"id": "WMT", "nome": "Walmart", "grupo": "acoes", "fonte": "td", "simbolo": "WMT", "moeda": "USD"},
+    {"id": "TOST", "nome": "Toast", "grupo": "acoes", "fonte": "td", "simbolo": "TOST", "moeda": "USD"},
+    {"id": "KRYS", "nome": "Krystal Biotech", "grupo": "acoes", "fonte": "td", "simbolo": "KRYS", "moeda": "USD"},
+    {"id": "VRTX", "nome": "Vertex", "grupo": "acoes", "fonte": "td", "simbolo": "VRTX", "moeda": "USD"},
+    {"id": "ANT", "nome": "Anthropic", "grupo": "acoes", "fonte": "td", "simbolo": "ANT", "moeda": "USD"},
+
+    {"id": "SP500", "nome": "S&P 500", "grupo": "indices", "fonte": "fmp", "simbolo": "^GSPC", "moeda": "pts"},
+    {"id": "NASDAQ", "nome": "Nasdaq Composite", "grupo": "indices", "fonte": "fmp", "simbolo": "^IXIC", "moeda": "pts"},
+    {"id": "EWZ", "nome": "Brasil (ETF EWZ)", "grupo": "indices", "fonte": "td", "simbolo": "EWZ", "moeda": "USD", "proxy": "ETF de ações brasileiras em dólar; o Ibovespa em si não está nos planos gratuitos"},
+
+    {"id": "USDBRL", "nome": "Dólar / real", "grupo": "cambio", "fonte": "td", "simbolo": "USD/BRL", "moeda": "BRL"},
+    {"id": "EURBRL", "nome": "Euro / real", "grupo": "cambio", "fonte": "td", "simbolo": "EUR/BRL", "moeda": "BRL"},
+
+    {"id": "OURO", "nome": "Ouro (à vista)", "grupo": "commodities", "fonte": "td", "simbolo": "XAU/USD", "moeda": "USD"},
+    {"id": "PRATA", "nome": "Prata (futuro)", "grupo": "commodities", "fonte": "fmp", "simbolo": "SIUSD", "moeda": "USD"},
+    {"id": "BRENT", "nome": "Petróleo Brent", "grupo": "commodities", "fonte": "fmp", "simbolo": "BZUSD", "moeda": "USD"},
+    {"id": "USO", "nome": "Petróleo WTI (ETF USO)", "grupo": "commodities", "fonte": "td", "simbolo": "USO", "moeda": "USD", "proxy": "ETF que acompanha o WTI; a cotação do WTI em si não está nos planos gratuitos"},
+
+    {"id": "BTC", "nome": "Bitcoin", "grupo": "cripto", "fonte": "td", "simbolo": "BTC/USD", "moeda": "USD"}
+  ]
+}

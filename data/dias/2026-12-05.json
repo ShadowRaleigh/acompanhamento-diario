@@ -1,0 +1,36 @@
+{
+ "data": "2026-12-05",
+ "edicoes": [],
+ "secoes": [
+  {
+   "id": "ia",
+   "name": "IA",
+   "title": "Inteligência artificial",
+   "items": [
+    {
+     "t": "OpenAI e Anthropic dizem ter achado fraquezas em parte da criptografia atual",
+     "s": "Comunicado conjunto de 05/12. As empresas dizem que não há ameaça imediata.",
+     "pub": "2026-12-05",
+     "d": [
+      "Ao testar modelos ainda não lançados, acharam fraquezas na matemática de parte da criptografia da internet.",
+      "Dizem que elas não afetam os padrões pós-quânticos do NIST e antecipam a migração dos próprios sistemas para o 1S27."
+     ],
+     "gap": "Não está público qual criptografia é afetada.",
+     "src": [
+      [
+       "Anthropic",
+       "https://www.anthropic.com/news/joint-statement-cryptography",
+       "primária"
+      ],
+      [
+       "MIT Tech Review",
+       "https://www.technologyreview.com/2026/12/07/1151431/ais-cryptography-scare-exposed-a-communication-problem-that-isnt-going-away/"
+      ]
+     ],
+     "ed": "manha",
+     "add": "2026-12-08"
+    }
+   ]
+  }
+ ]
+}

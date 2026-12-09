@@ -1,0 +1,35 @@
+{
+ "data": "2026-11-30",
+ "edicoes": [],
+ "secoes": [
+  {
+   "id": "jogos",
+   "name": "Jogos",
+   "title": "Jogos",
+   "items": [
+    {
+     "t": "Valve cancela a Steam Next Fest de fevereiro de 2027",
+     "s": "Sem evento substituto. A próxima está marcada para 14–21/06/2027.",
+     "pub": "2026-11-30",
+     "d": [
+      "O aviso saiu no blog Steamworks em 30/11. O evento seria de 22/02 a 01/03.",
+      "A Valve cita o aumento de jogos, demos e DLCs, que atrasou a revisão de builds."
+     ],
+     "gap": "O texto completo do post da Valve não foi lido, só os metadados.",
+     "src": [
+      [
+       "PlayDay",
+       "https://playday.one/2026/12/01/valve-cancel-steam-next-fest-for-february-2027/"
+      ],
+      [
+       "God Is a Geek",
+       "https://godisageek.com/2026/12/steam-next-fest-cancelled-february-2027/"
+      ]
+     ],
+     "ed": "manha",
+     "add": "2026-12-08"
+    }
+   ]
+  }
+ ]
+}

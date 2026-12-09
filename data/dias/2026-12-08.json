@@ -1,0 +1,333 @@
+{
+ "data": "2026-12-08",
+ "edicoes": [
+  {
+   "tipo": "manha",
+   "hora": "09:50",
+   "tldr": [
+    "Nvidia: o 10-Q atrasado vence em 09/12, com “fragilidades materiais” nos controles internos. Huang depõe em 10/12. A ação caiu 5,7% na segunda.",
+    "Tesla e SpaceX encerraram as conversas de fusão por impasse de valuation. A TSLA fechou em queda de 10,4%.",
+    "OpenAI e Anthropic dizem ter achado fraquezas matemáticas em parte da criptografia atual, sem ameaça imediata.",
+    "Jogos: The Game Awards na quinta (10/12), Path of Exile 2 1.0 na sexta (11/12), e a Valve cancelou a Steam Next Fest de fevereiro."
+   ],
+   "rodape": "Amostra reduzida da edição de 08/12, gravada para demonstrar o site: traz só parte dos itens daquela manhã."
+  },
+  {
+   "tipo": "noite",
+   "hora": "19:50",
+   "tldr": [
+    "A Anthropic passou a proibir o uso do Claude para quebrar criptografia. A NSA nega estar “freando” os laboratórios.",
+    "Synopsys bateu as estimativas do 4T e deu guidance de FY27.",
+    "O estúdio de Rob Pardo (ex-Blizzard) fechou."
+   ],
+   "rodape": "Amostra reduzida da edição da noite de 08/12."
+  }
+ ],
+ "secoes": [
+  {
+   "id": "jogos",
+   "name": "Jogos",
+   "title": "Jogos",
+   "items": [
+    {
+     "t": "The Game Awards 2026: quinta, 10/12",
+     "s": "Peacock Theater, Los Angeles. O horário diverge entre as fontes.",
+     "d": [
+      "Indicados a Jogo do Ano, segundo as fontes: 007 First Light, Control Resonant, GTA VI, Phantom Blade Zero, Resident Evil Requiem e Zelda: Ocarina of Time.",
+      "A premiação começaria às 20h ET (22h em Brasília). O site oficial só traz data e local."
+     ],
+     "next": "Cerimônia em 10/12.",
+     "src": [
+      [
+       "Dexerto",
+       "https://www.dexerto.com/gaming/the-game-awards-2026-3428374"
+      ],
+      [
+       "Nintendo Life",
+       "https://www.nintendolife.com/news/2026/12/resident-evil-veronica-teased-for-the-game-awards"
+      ]
+     ],
+     "pub": "2026-12-08",
+     "ed": "manha"
+    },
+    {
+     "t": "Bonfire Studios, de Rob Pardo, fecha após o early access de Arkheron",
+     "s": "Servidores encerram em 31/12.",
+     "d": [
+      "Segundo a carta de despedida, o early access ficou abaixo da base de jogadores e da receita necessárias.",
+      "O estúdio pretende reembolsar o jogo integralmente."
+     ],
+     "src": [
+      [
+       "Carta oficial",
+       "https://arkheron.com/en_US/news/a-farewell-to-the-arkheron-community/",
+       "primária"
+      ],
+      [
+       "PC Gamer",
+       "https://www.pcgamer.com/games/action/ex-blizzard-ccos-studio-shuts-down-after-its-first-games-early-access-were-clearly-much-better-at-making-games-than-we-are-at-marketing-them/"
+      ]
+     ],
+     "pub": "2026-12-08",
+     "ed": "noite"
+    }
+   ],
+   "more": {
+    "label": "Mais manchetes (não checadas)",
+    "rows": [
+     [
+      "PlayerUnknown Productions teve falência declarada em agosto",
+      "Só agora virou notícia",
+      "https://www.pcgamer.com/games/survival-crafting/pubg-creators-studio-quietly-filed-for-bankruptcy-and-ceased-operations-in-august/",
+      "PC Gamer"
+     ]
+    ]
+   },
+   "agenda": {
+    "label": "Lança nos próximos 7–14 dias",
+    "note": "Datas confirmadas pela imprensa, não pelos sites oficiais.",
+    "rows": [
+     [
+      "10/12",
+      "The Game Awards. Attack on Titan 3 (PS5, Xbox Series, Switch 2, PC)."
+     ],
+     [
+      "11/12",
+      "Path of Exile 2 1.0 (PS5, Xbox Series, PC), que passa a ser free-to-play."
+     ],
+     [
+      "15/12",
+      "Palworld 1.1 “Side by Side” (PC)."
+     ]
+    ]
+   }
+  },
+  {
+   "id": "tech",
+   "name": "Tecnologia",
+   "title": "Tecnologia",
+   "items": [
+    {
+     "t": "Linux 7.4-rc6: lançamento final provavelmente perto do Natal",
+     "s": "O The Register estima o 7.4 final em 20/12. Isso é estimativa do jornal.",
+     "pub": "2026-12-07",
+     "d": [
+      "Torvalds lançou o rc6 em 07/12 e pede os pull requests do 7.5 antes do Natal.",
+      "O Phoronix descreve o rc6 como pesado em correções de NVMe."
+     ],
+     "src": [
+      [
+       "LWN",
+       "https://lwn.net/Articles/1111668/"
+      ],
+      [
+       "Phoronix",
+       "https://phoronix.com/news/Linux-7.4-rc6-NVMe-Fixes"
+      ]
+     ],
+     "ed": "manha"
+    },
+    {
+     "t": "NASA divulga as primeiras imagens do Telescópio Roman",
+     "s": "Sete imagens mostradas em 07/12. A ciência formal começa em 01/01/2027.",
+     "pub": "2026-12-07",
+     "d": [
+      "Câmera infravermelha de 300 megapixels. Lançado em 30/08/2026, está em L2."
+     ],
+     "src": [
+      [
+       "NASA",
+       "https://www.nasa.gov/image-article/nasas-roman-space-telescope-first-images-revealed/",
+       "primária"
+      ],
+      [
+       "Space.com",
+       "https://www.space.com/astronomy/nasa-unveils-first-photos-nancy-grace-roman-space-telescope-stunning-images"
+      ]
+     ],
+     "ed": "manha"
+    }
+   ]
+  },
+  {
+   "id": "ia",
+   "name": "IA",
+   "title": "Inteligência artificial",
+   "items": [
+    {
+     "t": "Cohere lança o Transcribe 2, fala para texto com pesos abertos",
+     "s": "Apache 2.0, 14 idiomas, incluindo português. Roda local.",
+     "pub": "2026-12-07",
+     "d": [
+      "Dois modelos: Transcribe 2 (2B parâmetros) e Nano (450M), segundo Simon Willison.",
+      "Não há streaming nativo."
+     ],
+     "why": "É uma opção de transcrição local em português para quem monta um hub de IA próprio.",
+     "src": [
+      [
+       "Simon Willison",
+       "https://simonwillison.net/2026/Dec/7/transcribe-2/"
+      ],
+      [
+       "Docs da Cohere",
+       "https://docs.cohere.com/docs/transcribe",
+       "primária"
+      ]
+     ],
+     "ed": "manha"
+    },
+    {
+     "t": "Anthropic proíbe uso do Claude para quebrar criptografia; NSA nega estar freando laboratórios",
+     "s": "Política vigente desde 08/12.",
+     "d": [
+      "A Usage Policy ganhou o item “Do Not Develop Cryptographic Attacks”.",
+      "Um porta-voz anônimo da NSA disse ao Scripps que a agência “não está desacelerando avanços tecnológicos”."
+     ],
+     "flag": "parte não confirmada",
+     "src": [
+      [
+       "Changelog Anthropic",
+       "https://claude.com/changelog/cyber-safeguards-cryptanalysis",
+       "primária"
+      ],
+      [
+       "TechCrunch",
+       "https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/"
+      ]
+     ],
+     "pub": "2026-12-08",
+     "ed": "noite"
+    }
+   ]
+  },
+  {
+   "id": "portfolio",
+   "name": "Portfólio",
+   "title": "Portfólio",
+   "items": [
+    {
+     "t": "NVDA: 10-Q atrasado, fragilidades materiais e depoimento de Huang na quinta",
+     "s": "Prazo do 10-Q: 09/12. Fechou a US$ 130,87 na segunda (−5,72%).",
+     "d": [
+      "Em 04/12 a Nvidia protocolou aviso de atraso do 10-Q e revelou “material weaknesses” no controle interno.",
+      "A empresa diz que não houve erro nos resultados já divulgados.",
+      "Citi cortou o alvo de US$ 240 para US$ 190, mantendo Buy."
+     ],
+     "next": "10-Q até 09/12 e depoimento de Huang em 10/12.",
+     "gap": "O NT 10-Q não foi aberto no EDGAR.",
+     "src": [
+      [
+       "Fool",
+       "https://www.fool.com/coverage/stock-market-today/2026/12/07/stock-market-today-dec-7-nvidia-falls-after-delayed-10-q-filing-discloses-material-internal-control-weaknesses/"
+      ],
+      [
+       "The Next Web",
+       "https://thenextweb.com/news/nvidia-material-weaknesses-10-q-delay-puri-board-investigation"
+      ]
+     ],
+     "pub": "2026-12-08",
+     "ed": "manha"
+    },
+    {
+     "t": "TSLA/SpaceX: conversas de fusão encerradas e TSLA cai ~10%",
+     "s": "Fechou a US$ 368,12 (−10,36%).",
+     "pub": "2026-12-07",
+     "d": [
+      "O 8-K de 07/12 diz que as duas empresas “terminaram as discussões”.",
+      "Os comitês especiais não chegaram a acordo, incluindo sobre valuation."
+     ],
+     "src": [
+      [
+       "8-K da Tesla (SEC)",
+       "https://www.sec.gov/Archives/edgar/data/0001318605/000162828026077532/tsla-20261207.htm",
+       "primária"
+      ],
+      [
+       "TechCrunch",
+       "https://techcrunch.com/2026/12/07/tesla-spacex-call-off-merger-over-disagreements-on-valuation/"
+      ]
+     ],
+     "ed": "manha"
+    },
+    {
+     "t": "Synopsys (SNPS): 4T26 e guidance de FY27",
+     "s": "Receita de US$ 2,612 bi e EPS não-GAAP de US$ 4,42.",
+     "d": [
+      "4T: receita +16% a/a. Backlog recorde de ~US$ 14 bi.",
+      "Guidance FY27: receita de US$ 11,10–11,20 bi e EPS de US$ 19,04–19,12."
+     ],
+     "why": "O guidance assume nenhuma mudança nas regras de exportação, e a empresa admite depender de poucos clientes grandes.",
+     "src": [
+      [
+       "8-K na SEC",
+       "https://www.sec.gov/Archives/edgar/data/0000883241/000119312526491035/d165275dex991.htm",
+       "primária"
+      ],
+      [
+       "PR Newswire",
+       "https://www.prnewswire.com/news-releases/synopsys-posts-financial-results-for-fourth-quarter-and-fiscal-year-2026-302960900.html",
+       "primária"
+      ]
+     ],
+     "pub": "2026-12-08",
+     "ed": "noite"
+    }
+   ],
+   "week": [
+    [
+     "Ter 08/12",
+     "Balanço da Synopsys após o fechamento."
+    ],
+    [
+     "Qua 09/12",
+     "Prazo do 10-Q da Nvidia. Decisão do Fed."
+    ],
+    [
+     "Qui 10/12",
+     "Balanço da Costco. Huang no House Intelligence Committee."
+    ],
+    [
+     "Qui 17/12",
+     "Balanço da Micron."
+    ]
+   ]
+  },
+  {
+   "id": "fool",
+   "name": "Motley Fool",
+   "title": "Motley Fool",
+   "items": [
+    {
+     "t": "Sem recomendação nova do Stock Advisor nas últimas 24h",
+     "s": "Chegaram dois e-mails: o “Breakfast News” de 08/12 e o “Latest News from My Stocks” de 07/12.",
+     "d": [
+      "O “Latest News from My Stocks” diz que não há novas recomendações sobre os ativos da carteira."
+     ],
+     "pub": "2026-12-08",
+     "ed": "manha"
+    }
+   ]
+  },
+  {
+   "id": "acompanhar",
+   "name": "Vale acompanhar",
+   "title": "Vale acompanhar",
+   "items": [
+    {
+     "t": "Nvidia",
+     "s": "O 10-Q (09/12) e o depoimento de Huang (10/12) mostram até onde vai a investigação.",
+     "next": "09/12 e 10/12.",
+     "pub": "2026-12-08",
+     "ed": "manha"
+    },
+    {
+     "t": "IA e criptografia",
+     "s": "Limites da NSA à pesquisa e migração pós-quântica no 1S27.",
+     "next": "Qualquer confirmação oficial.",
+     "pub": "2026-12-08",
+     "ed": "manha"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,37 @@
+{
+ "data": "2026-12-04",
+ "edicoes": [],
+ "secoes": [
+  {
+   "id": "jogos",
+   "name": "Jogos",
+   "title": "Jogos",
+   "items": [
+    {
+     "t": "Godot Foundation recebe da W4 a tecnologia de porting para consoles",
+     "s": "Estúdios poderão portar jogos Godot pela Foundation, sem depender da W4. Previsto para 2027.",
+     "pub": "2026-12-04",
+     "d": [
+      "Em 04/12 a Foundation anunciou a doação do middleware “W4 Consoles” (código, ferramentas e infraestrutura).",
+      "Alvos de curto prazo: PS5 e Xbox Series. Switch está em desenvolvimento.",
+      "O acesso segue condicionado aos acordos com Sony, Microsoft e Nintendo."
+     ],
+     "why": "Porting para console deixa de ser um custo fixo de terceiros para quem publica com Godot.",
+     "src": [
+      [
+       "Godot Foundation",
+       "https://godotengine.org/article/godot-foundation-receives-donation-of-console-porting-technology-from-w4-games",
+       "primária"
+      ],
+      [
+       "Game Developer",
+       "https://www.gamedeveloper.com/programming/godot-foundation-can-now-do-console-porting-without-going-through-w4"
+      ]
+     ],
+     "ed": "manha",
+     "add": "2026-12-08"
+    }
+   ]
+  }
+ ]
+}

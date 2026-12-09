@@ -1,0 +1,23 @@
+{
+ "data": "2026-12-03",
+ "edicoes": [],
+ "secoes": [
+  {
+   "id": "jogos",
+   "name": "Jogos",
+   "title": "Jogos",
+   "items": [],
+   "more": {
+    "label": "Mais manchetes (não checadas)",
+    "rows": [
+     [
+      "Activision confirma o Methodical Games como líder do próximo Halo",
+      "Estúdio de Raleigh, sem título nem data",
+      "https://www.videogameschronicle.com/news/activision-reveals-new-studio-to-lead-next-halo-game/",
+      "VGC"
+     ]
+    ]
+   }
+  }
+ ]
+}
