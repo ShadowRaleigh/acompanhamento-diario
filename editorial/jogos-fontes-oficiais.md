@@ -41,3 +41,21 @@ Além da `agenda` da seção Jogos (próximos 14 dias, cada linha com a origem d
 4. "Mais desejados sem data" — os jogos do topo do ranking de desejados que ainda não têm data, e o que se sabe.
 5. "Estúdios que você acompanha" — `d` com uma linha por estúdio da lista de prioridade que teve novidade na janela; os demais numa linha "Sem novidades: ...".
 Em `src`, ponha as páginas da Steam e do SteamDB usadas, com a marca "primária".
+
+## Jogos como serviço: só o que é grande
+
+Para jogos em operação contínua (Warframe, Deadlock, Path of Exile, Helldivers e parecidos), o Z NÃO quer cada patch. Entra: expansão ou atualização grande com nome próprio, personagem/classe/Warframe novo, campanha ou jornada nova, mudança de sistema importante, evento anual, anúncio de data, teste aberto, mudança de modelo de negócio. Não entra: hotfix, patch de balanceamento, correção de bugs, promoção de loja, concurso de comunidade, mercadoria. Na dúvida, vai para "Mais manchetes", não para destaque.
+
+## A Steam não basta: confira o site do estúdio
+
+Nem tudo é publicado na Steam. Exemplo conferido em 09/12/2026: o Soulframe está em "Open Preludes" (alfa aberto) desde 06/11/2026, com cadastro e download só pelo site oficial, fora da Steam. Por isso o J7 sempre olha, para cada estúdio de prioridade, nesta ordem: (1) a página de notícias do site oficial do estúdio e de cada jogo dele, (2) o feed de notícias do jogo na Steam, (3) uma busca com recorte de data. Páginas conhecidas da Digital Extremes: `https://www.warframe.com/news`, `https://www.soulframe.com/en/news`. Quando achar a página de notícias oficial de outro estúdio da lista e ela abrir, use-a e cite-a no rodapé para entrar neste arquivo.
+Testes abertos, alfas, betas e inscrições (como o do Soulframe) são candidatas de nota alta: diga como participar, até quando e por onde.
+
+## O que a Steam entrega (só pelo WebFetch; o terminal da sessão não alcança a Steam)
+
+- Ficha do jogo (`appdetails`): nome, tipo, desenvolvedoras, publishers, gêneros, categorias, plataformas, data de lançamento e `coming_soon`, número de recomendações, nota do Metacritic, preço, DLCs, site oficial.
+- Resumo de avaliações: `https://store.steampowered.com/appreviews/ID?json=1&num_per_page=0&language=all` (nota e totais de positivas e negativas).
+- Notícias do jogo: `https://store.steampowered.com/feeds/news/app/ID`.
+- Listas da loja: populares em breve, mais desejados, mais vendidos, lançamentos.
+- Não entrega: número de wishlists, vendas, jogadores simultâneos (isso vem do SteamDB). `api.steampowered.com` não abre.
+- Atenção: as respostas da Steam podem vir em cópia de semanas atrás. Confira sempre a data de captura e não use número velho como atual.
