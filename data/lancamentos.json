@@ -1,0 +1,241 @@
+{
+ "jogos": {
+  "professor-layton-and-the-new-world-of-steam": {
+   "nome": "Professor Layton and the New World of Steam",
+   "data": "2026-12-09",
+   "historico": [],
+   "visto_em": "2026-12-09",
+   "plataformas": [
+    "PS5",
+    "Switch 2",
+    "Switch",
+    "PC"
+   ],
+   "confirmada": false,
+   "fonte": [
+    "SteamDB",
+    "https://steamdb.info/upcoming/"
+   ],
+   "atualizado": "2026-12-09"
+  },
+  "attack-on-titan-3": {
+   "nome": "Attack on Titan 3",
+   "data": "2026-12-10",
+   "historico": [],
+   "visto_em": "2026-12-09",
+   "plataformas": [
+    "PS5",
+    "Xbox Series",
+    "Switch 2",
+    "PC"
+   ],
+   "fonte": [
+    "SteamDB",
+    "https://steamdb.info/upcoming/"
+   ],
+   "atualizado": "2026-12-09"
+  },
+  "citystate-metropolis": {
+   "nome": "Citystate Metropolis",
+   "data": "2026-12-10",
+   "historico": [],
+   "visto_em": "2026-12-09",
+   "plataformas": [
+    "PC"
+   ],
+   "fonte": [
+    "SteamDB",
+    "https://steamdb.info/upcoming/"
+   ],
+   "atualizado": "2026-12-09"
+  },
+  "stage-tour": {
+   "nome": "Stage Tour",
+   "data": "2026-12-10",
+   "historico": [],
+   "visto_em": "2026-12-09",
+   "fonte": [
+    "SteamDB",
+    "https://steamdb.info/upcoming/"
+   ],
+   "atualizado": "2026-12-09"
+  },
+  "the-game-awards-2026": {
+   "nome": "The Game Awards 2026",
+   "data": "2026-12-10",
+   "historico": [],
+   "visto_em": "2026-12-09",
+   "tipo": "evento",
+   "atualizado": "2026-12-09"
+  },
+  "path-of-exile-2-1-0": {
+   "nome": "Path of Exile 2 1.0",
+   "data": "2026-12-11",
+   "historico": [],
+   "visto_em": "2026-12-09",
+   "tipo": "atualizacao",
+   "plataformas": [
+    "PS5",
+    "Xbox Series",
+    "PC"
+   ],
+   "atualizado": "2026-12-09"
+  },
+  "defilade": {
+   "nome": "Defilade",
+   "data": "2026-12-15",
+   "historico": [],
+   "visto_em": "2026-12-09",
+   "plataformas": [
+    "PC"
+   ],
+   "fonte": [
+    "SteamDB",
+    "https://steamdb.info/upcoming/"
+   ],
+   "atualizado": "2026-12-09"
+  },
+  "palworld-1-1": {
+   "nome": "Palworld 1.1",
+   "data": "2026-12-15",
+   "historico": [],
+   "visto_em": "2026-12-09",
+   "tipo": "atualizacao",
+   "plataformas": [
+    "PC"
+   ],
+   "atualizado": "2026-12-09"
+  },
+  "sandcastle": {
+   "nome": "Sandcastle",
+   "data": "2026-12-15",
+   "historico": [],
+   "visto_em": "2026-12-09",
+   "plataformas": [
+    "PC"
+   ],
+   "fonte": [
+    "SteamDB",
+    "https://steamdb.info/upcoming/"
+   ],
+   "atualizado": "2026-12-09"
+  },
+  "sanitarium-enhanced": {
+   "nome": "Sanitarium Enhanced",
+   "data": "2026-12-15",
+   "historico": [],
+   "visto_em": "2026-12-09",
+   "plataformas": [
+    "PS5",
+    "Xbox Series",
+    "PS4",
+    "PC"
+   ],
+   "atualizado": "2026-12-09"
+  },
+  "ill": {
+   "nome": "ILL",
+   "data": "2027",
+   "historico": [],
+   "visto_em": "2026-12-09",
+   "atualizado": "2026-12-09"
+  },
+  "marvel-s-iron-man": {
+   "nome": "Marvel's Iron Man",
+   "data": "2027",
+   "historico": [],
+   "visto_em": "2026-12-09",
+   "plataformas": [
+    "PS5",
+    "Xbox Series",
+    "PC"
+   ],
+   "publisher": "EA",
+   "porte": "AAA",
+   "atualizado": "2026-12-09"
+  },
+  "resident-evil-veronica": {
+   "nome": "Resident Evil Veronica",
+   "data": "2027",
+   "historico": [],
+   "visto_em": "2026-12-09",
+   "porte": "AAA",
+   "atualizado": "2026-12-09"
+  },
+  "ananta": {
+   "nome": "Ananta",
+   "data": "2027-01-15",
+   "historico": [],
+   "visto_em": "2026-12-09",
+   "plataformas": [
+    "PS5"
+   ],
+   "confirmada": true,
+   "fonte": [
+    "PlayStation Blog",
+    "https://blog.playstation.com/"
+   ],
+   "atualizado": "2026-12-09"
+  },
+  "witchbrook": {
+   "nome": "Witchbrook",
+   "data": "2027-01-28",
+   "historico": [],
+   "visto_em": "2026-12-09",
+   "fonte": [
+    "Steam",
+    "https://store.steampowered.com/search/?filter=popularwishlist&os=win"
+   ],
+   "atualizado": "2026-12-09"
+  },
+  "fable": {
+   "nome": "Fable",
+   "data": "2027-02-23",
+   "historico": [],
+   "visto_em": "2026-12-09",
+   "porte": "AAA",
+   "fonte": [
+    "Steam",
+    "https://store.steampowered.com/search/?filter=popularwishlist&os=win"
+   ],
+   "atualizado": "2026-12-09"
+  },
+  "lords-of-the-fallen-ii": {
+   "nome": "Lords of the Fallen II",
+   "data": "2027-04",
+   "historico": [],
+   "visto_em": "2026-12-09",
+   "atualizado": "2026-12-09"
+  },
+  "blight-survival": {
+   "nome": "Blight: Survival",
+   "data": "",
+   "historico": [],
+   "visto_em": "2026-12-09",
+   "atualizado": "2026-12-09"
+  },
+  "deadlock": {
+   "nome": "Deadlock",
+   "data": "",
+   "historico": [],
+   "visto_em": "2026-12-09",
+   "estudio": "Valve",
+   "acompanhado": true,
+   "atualizado": "2026-12-09"
+  },
+  "light-no-fire": {
+   "nome": "Light No Fire",
+   "data": "",
+   "historico": [],
+   "visto_em": "2026-12-09",
+   "atualizado": "2026-12-09"
+  },
+  "total-war-warhammer-40-000": {
+   "nome": "Total War: Warhammer 40,000",
+   "data": "",
+   "historico": [],
+   "visto_em": "2026-12-09",
+   "atualizado": "2026-12-09"
+  }
+ }
+}

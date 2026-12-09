@@ -6,6 +6,7 @@ Registro por dia do briefing de notícias, com calendário e série de preços. 
 - `data/index.json`: lista dos dias que têm registro.
 - `data/dias/AAAA-MM-DD.json`: um arquivo por dia, com as edições (manhã, noite) e as seções.
 - `data/precos.json`: série histórica de fechamentos.
+- `data/lancamentos.json`: calendário permanente de lançamentos de jogos, gravado por `scripts/lancamentos.py`.
 - `data/ativos.json`: lista de ativos e qual símbolo usar em cada conector (Twelve Data ou FMP).
 
 ## Como gravar (não edite os arquivos de `data/dias` à mão)

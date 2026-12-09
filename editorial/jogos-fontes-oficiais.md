@@ -59,3 +59,9 @@ Testes abertos, alfas, betas e inscrições (como o do Soulframe) são candidata
 - Listas da loja: populares em breve, mais desejados, mais vendidos, lançamentos.
 - Não entrega: número de wishlists, vendas, jogadores simultâneos (isso vem do SteamDB). `api.steampowered.com` não abre.
 - Atenção: as respostas da Steam podem vir em cópia de semanas atrás. Confira sempre a data de captura e não use número velho como atual.
+
+## Calendário de lançamentos permanente (`data/lancamentos.json`)
+
+O calendário não se limita aos próximos 30 dias. Toda data de lançamento que qualquer batedor ou checador encontrar, por mais distante que seja (inclusive só o mês, o trimestre ou o ano), é gravada, e também os jogos aguardados que ainda não têm data. O J6 continua varrendo ativamente só os próximos 30 dias; as datas distantes entram conforme aparecem nas notícias.
+
+Em toda edição, monte `lancamentos_entrada.json` no formato descrito em `scripts/lancamentos.py` e rode `python3 scripts/lancamentos.py /caminho/lancamentos_entrada.json` antes do commit. Inclua: os lançamentos do J6; qualquer data anunciada, adiada ou antecipada vista na janela; `confirmada: true` só quando a data foi vista em fonte oficial ou na loja; `porte` e `genero` quando souber; `acompanhado: true` para estúdio da lista de prioridade. Se uma data mudou, mande o jogo de novo com a data nova: o script guarda a antiga no histórico. Não apague jogos do arquivo.
