@@ -11,7 +11,47 @@
     "Switch",
     "PC"
    ],
-   "confirmada": false,
+   "confirmada": true,
+   "fonte": [
+    "Steam",
+    "https://store.steampowered.com/app/3384600/Professor_Layton_and_the_New_World_of_Steam/"
+   ],
+   "atualizado": "2026-12-09",
+   "estudio": "LEVEL5",
+   "publisher": "LEVEL5",
+   "genero": "aventura"
+  },
+  "warframe-tau": {
+   "nome": "Warframe: Tau",
+   "data": "2026-12-09",
+   "historico": [],
+   "visto_em": "2026-12-09",
+   "tipo": "atualizacao",
+   "plataformas": [
+    "PC",
+    "PS5",
+    "Xbox Series",
+    "Switch",
+    "iOS",
+    "Android"
+   ],
+   "estudio": "Digital Extremes",
+   "confirmada": true,
+   "fonte": [
+    "Digital Extremes (comunicado)",
+    "https://www.gamespress.com/Warframe-Tau-Arrives-Free-for-All-Platforms-Dec-9"
+   ],
+   "acompanhado": true,
+   "atualizado": "2026-12-09"
+  },
+  "abyssal-lapidary": {
+   "nome": "Abyssal Lapidary",
+   "data": "2026-12-10",
+   "historico": [],
+   "visto_em": "2026-12-09",
+   "plataformas": [
+    "PC"
+   ],
    "fonte": [
     "SteamDB",
     "https://steamdb.info/upcoming/"
@@ -49,16 +89,37 @@
    ],
    "atualizado": "2026-12-09"
   },
+  "meltdown-crew": {
+   "nome": "Meltdown Crew",
+   "data": "2026-12-10",
+   "historico": [],
+   "visto_em": "2026-12-09",
+   "plataformas": [
+    "PC"
+   ],
+   "fonte": [
+    "SteamDB",
+    "https://steamdb.info/upcoming/"
+   ],
+   "atualizado": "2026-12-09"
+  },
   "stage-tour": {
    "nome": "Stage Tour",
    "data": "2026-12-10",
    "historico": [],
    "visto_em": "2026-12-09",
    "fonte": [
-    "SteamDB",
-    "https://steamdb.info/upcoming/"
+    "Gematsu",
+    "https://www.gematsu.com/2026/08/stage-tour-launches-december-10"
    ],
-   "atualizado": "2026-12-09"
+   "atualizado": "2026-12-09",
+   "plataformas": [
+    "PS5",
+    "Xbox Series",
+    "Switch 2",
+    "PC"
+   ],
+   "estudio": "RedOctane Games"
   },
   "the-game-awards-2026": {
    "nome": "The Game Awards 2026",
@@ -66,6 +127,22 @@
    "historico": [],
    "visto_em": "2026-12-09",
    "tipo": "evento",
+   "atualizado": "2026-12-09"
+  },
+  "hollow-knight-silksong-sea-of-sorrow": {
+   "nome": "Hollow Knight: Silksong - Sea of Sorrow",
+   "data": "2026-12-11",
+   "historico": [],
+   "visto_em": "2026-12-09",
+   "tipo": "atualizacao",
+   "estudio": "Team Cherry",
+   "porte": "indie",
+   "confirmada": true,
+   "fonte": [
+    "SteamDB",
+    "https://steamdb.com/en/home/silksong-sea-of-sorrow-december-11"
+   ],
+   "acompanhado": true,
    "atualizado": "2026-12-09"
   },
   "path-of-exile-2-1-0": {
@@ -78,6 +155,60 @@
     "PS5",
     "Xbox Series",
     "PC"
+   ],
+   "atualizado": "2026-12-09",
+   "estudio": "Grinding Gear Games",
+   "fonte": [
+    "GamingOnLinux",
+    "https://www.gamingonlinux.com/2026/11/path-of-exile-2-releases-december-11-with-a-huge-update-it-goes-free-to-play/"
+   ]
+  },
+  "lumines-arise-vr": {
+   "nome": "Lumines Arise VR",
+   "data": "2026-12-14",
+   "historico": [],
+   "visto_em": "2026-12-09",
+   "plataformas": [
+    "Quest 3"
+   ],
+   "estudio": "Camouflaj",
+   "fonte": [
+    "VGC",
+    "https://www.videogameschronicle.com/news/after-meta-laid-off-most-of-its-staff-batman-arkham-shadow-studio-camouflaj-is-now-indie-and-releasing-lumines-arise-vr/"
+   ],
+   "atualizado": "2026-12-09"
+  },
+  "silver-palace": {
+   "nome": "Silver Palace",
+   "data": "2026-12-14",
+   "historico": [],
+   "visto_em": "2026-12-09",
+   "plataformas": [
+    "PS5",
+    "PC",
+    "iOS",
+    "Android"
+   ],
+   "estudio": "Silver Studio",
+   "publisher": "Elementa",
+   "genero": "RPG de ação",
+   "fonte": [
+    "Gematsu",
+    "https://www.gematsu.com/2026/10/silver-palace-launches-december-14"
+   ],
+   "atualizado": "2026-12-09"
+  },
+  "standard-procedures": {
+   "nome": "Standard Procedures",
+   "data": "2026-12-14",
+   "historico": [],
+   "visto_em": "2026-12-09",
+   "plataformas": [
+    "PC"
+   ],
+   "fonte": [
+    "SteamDB",
+    "https://steamdb.info/upcoming/"
    ],
    "atualizado": "2026-12-09"
   },
@@ -102,9 +233,18 @@
    "visto_em": "2026-12-09",
    "tipo": "atualizacao",
    "plataformas": [
+    "PS5",
+    "Xbox Series",
+    "Xbox One",
     "PC"
    ],
-   "atualizado": "2026-12-09"
+   "atualizado": "2026-12-09",
+   "estudio": "Pocketpair",
+   "publisher": "Pocketpair",
+   "fonte": [
+    "Gematsu",
+    "https://www.gematsu.com/2026/12/palworld-version-1-1-update-side-by-side-launches-december-15"
+   ]
   },
   "sandcastle": {
    "nome": "Sandcastle",
@@ -130,6 +270,20 @@
     "Xbox Series",
     "PS4",
     "PC"
+   ],
+   "atualizado": "2026-12-09"
+  },
+  "the-precinct-switch-2": {
+   "nome": "The Precinct (Switch 2)",
+   "data": "2026-12-17",
+   "historico": [],
+   "visto_em": "2026-12-09",
+   "plataformas": [
+    "Switch 2"
+   ],
+   "fonte": [
+    "Gematsu",
+    "https://www.gematsu.com/2026/12/the-precinct-coming-to-switch-2-on-december-17"
    ],
    "atualizado": "2026-12-09"
   },
@@ -162,6 +316,40 @@
    "porte": "AAA",
    "atualizado": "2026-12-09"
   },
+  "the-witcher-3-songs-of-the-past": {
+   "nome": "The Witcher 3: Songs of the Past",
+   "data": "2027",
+   "historico": [],
+   "visto_em": "2026-12-09",
+   "tipo": "atualizacao",
+   "plataformas": [
+    "PC",
+    "Xbox Series",
+    "PS5"
+   ],
+   "estudio": "CD Projekt Red",
+   "porte": "AAA",
+   "fonte": [
+    "GamesRadar",
+    "https://www.gamesradar.com/games/the-witcher/new-the-witcher-3-dlc-announced-as-songs-of-the-past-confirms-were-returning-to-geralts-adventure-in-2027/"
+   ],
+   "acompanhado": true,
+   "atualizado": "2026-12-09"
+  },
+  "maximum-thunderness": {
+   "nome": "Maximum Thunderness",
+   "data": "2027-01-12",
+   "historico": [],
+   "visto_em": "2026-12-09",
+   "plataformas": [
+    "PC"
+   ],
+   "fonte": [
+    "Gematsu",
+    "https://www.gematsu.com/2026/12/maximum-thunderness-launches-january-12-2027"
+   ],
+   "atualizado": "2026-12-09"
+  },
   "ananta": {
    "nome": "Ananta",
    "data": "2027-01-15",
@@ -177,6 +365,37 @@
    ],
    "atualizado": "2026-12-09"
   },
+  "panzer-dragoon-ii-zwei-remake": {
+   "nome": "Panzer Dragoon II Zwei: Remake",
+   "data": "2027-01-21",
+   "historico": [],
+   "visto_em": "2026-12-09",
+   "plataformas": [
+    "PS5",
+    "Xbox Series",
+    "Switch 2",
+    "PC"
+   ],
+   "fonte": [
+    "Gematsu",
+    "https://www.gematsu.com/2026/12/panzer-dragoon-ii-zwei-remake-launches-january-21-2027-for-ps5-xbox-series-switch-2-and-pc"
+   ],
+   "atualizado": "2026-12-09"
+  },
+  "come-to-my-party": {
+   "nome": "Come to my Party!",
+   "data": "2027-01-28",
+   "historico": [],
+   "visto_em": "2026-12-09",
+   "plataformas": [
+    "PC"
+   ],
+   "fonte": [
+    "Gematsu",
+    "https://www.gematsu.com/2026/12/come-to-my-party-launches-january-28-2027"
+   ],
+   "atualizado": "2026-12-09"
+  },
   "witchbrook": {
    "nome": "Witchbrook",
    "data": "2027-01-28",
@@ -185,6 +404,17 @@
    "fonte": [
     "Steam",
     "https://store.steampowered.com/search/?filter=popularwishlist&os=win"
+   ],
+   "atualizado": "2026-12-09"
+  },
+  "little-sheep-valley": {
+   "nome": "Little Sheep Valley",
+   "data": "2027-02-04",
+   "historico": [],
+   "visto_em": "2026-12-09",
+   "fonte": [
+    "GamingOnLinux",
+    "https://www.gamingonlinux.com/2026/12/heres-everything-from-the-wholesome-snack-2026-event/"
    ],
    "atualizado": "2026-12-09"
   },
@@ -200,11 +430,51 @@
    ],
    "atualizado": "2026-12-09"
   },
+  "the-granny-detective-society": {
+   "nome": "The Granny Detective Society",
+   "data": "2027-03-03",
+   "historico": [],
+   "visto_em": "2026-12-09",
+   "fonte": [
+    "GamingOnLinux",
+    "https://www.gamingonlinux.com/2026/12/heres-everything-from-the-wholesome-snack-2026-event/"
+   ],
+   "atualizado": "2026-12-09"
+  },
   "lords-of-the-fallen-ii": {
    "nome": "Lords of the Fallen II",
    "data": "2027-04",
    "historico": [],
    "visto_em": "2026-12-09",
+   "atualizado": "2026-12-09"
+  },
+  "kitaria-fables-2": {
+   "nome": "Kitaria Fables 2",
+   "data": "2027-04-22",
+   "historico": [],
+   "visto_em": "2026-12-09",
+   "fonte": [
+    "GamingOnLinux",
+    "https://www.gamingonlinux.com/2026/12/heres-everything-from-the-wholesome-snack-2026-event/"
+   ],
+   "atualizado": "2026-12-09"
+  },
+  "corpse-party-ii-darkness-distortion": {
+   "nome": "Corpse Party II: Darkness Distortion",
+   "data": "2027-07-22",
+   "historico": [],
+   "visto_em": "2026-12-09",
+   "plataformas": [
+    "PS5",
+    "PS4",
+    "Switch 2",
+    "Switch",
+    "PC"
+   ],
+   "fonte": [
+    "Gematsu",
+    "https://www.gematsu.com/2026/12/corpse-party-ii-darkness-distortion-adds-switch-2-version-delayed-to-july-22-2027"
+   ],
    "atualizado": "2026-12-09"
   },
   "blight-survival": {

@@ -1,0 +1,39 @@
+{
+ "data": "2026-12-06",
+ "edicoes": [],
+ "secoes": [
+  {
+   "id": "brasil",
+   "name": "Brasil",
+   "title": "Brasil",
+   "items": [
+    {
+     "t": "STF forma maioria pela validade da Lei da Dosimetria",
+     "s": "Seis votos a zero no plenário virtual, que vai até 15/12; Dino fez ressalvas e a maioria não altera sozinha a pena de Bolsonaro.",
+     "pub": "2026-12-06",
+     "d": [
+      "Segundo o Istoé (6/12), seis ministros votaram pela constitucionalidade da Lei 15.402/2026: Moraes (relator), Toffoli, Gilmar Mendes, Zanin, Nunes Marques e Dino. Fachin, Cármen Lúcia, Fux e Mendonça ainda não tinham votado. O plenário virtual fecha às 23h59 de 15/12, salvo pedido de vista ou destaque. Moraes havia suspendido a aplicação da lei enquanto o tribunal julga.",
+      "A lei foi promulgada em maio, após o Congresso derrubar o veto integral de Lula. Reduz de um a dois terços a pena de quem estava em multidão sem liderar ou financiar os atos, permite progressão de regime após um sexto da pena sob condições e, para crimes no mesmo contexto, aplica a pena mais grave aumentada de um sexto à metade, em vez de somar as penas.",
+      "Os ministros da maioria reconhecem a competência do Congresso para adotar política penal mais branda dentro dos limites constitucionais. Dino diz que não é anistia, pois as condenações permanecem, mas ressalva que a redução deve considerar a participação individual, não ser automática, e apontou problemas técnicos nas regras de progressão e de cálculo, que pediu ao Congresso revisar.",
+      "PSOL-Rede, Brasil da Esperança, PDT e ABI ajuizaram quatro ações diretas contra a lei; argumentam que ela pode enfraquecer a responsabilização por ataques ao Estado democrático de Direito.",
+      "Bolsonaro foi condenado a 27 anos e 3 meses; a defesa estima redução para pouco mais de 19 anos, estimativa que não é decisão judicial. Segundo a matéria, a maioria não reduz por si a pena nem muda o regime: isso exigiria novo cálculo judicial no caso dele."
+     ],
+     "next": "Encerramento do plenário virtual em 15/12 e eventual pedido de vista ou destaque.",
+     "gap": "A página do STF não abriu; a matéria da Agência Brasil foi lida na varredura, mas não reaberta na checagem (limite de acessos).",
+     "src": [
+      [
+       "Istoé (6/12/2026)",
+       "https://istoe.com.br/stf-maioria-lei-dosimetria-bolsonaro-6-dezembro-2026"
+      ],
+      [
+       "Agência Brasil",
+       "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/stf-forma-maioria-favor-da-lei-da-dosimetria"
+      ]
+     ],
+     "ed": "manha",
+     "add": "2026-12-09"
+    }
+   ]
+  }
+ ]
+}

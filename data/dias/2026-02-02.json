@@ -1,0 +1,36 @@
+{
+ "data": "2026-02-02",
+ "edicoes": [],
+ "secoes": [
+  {
+   "id": "ia",
+   "name": "IA",
+   "title": "Inteligência artificial",
+   "items": [
+    {
+     "t": "Paper: treinar LLMs com contexto de milhões de tokens usando pouca memória (OOMB)",
+     "s": "Sistema recalcula ativações por blocos e leva KV cache à CPU; treina Qwen2.5-7B com 4M tokens em uma H200 (arXiv, registro).",
+     "pub": "2026-02-02",
+     "d": [
+      "O artigo “Out of the Memory Barrier” (OOMB), de Wenhao Li e colegas (Xiamen University, com autores de Peking, UIUC, Shanghai Jiao Tong e Shanghai AI Laboratory), propõe um sistema de treino de LLMs com contexto muito longo. Segundo o paper, o gargalo é a memória da GPU, não o tempo.",
+      "Resultados reportados: Qwen2.5-7B treinado com contexto de 4 milhões de tokens em uma única GPU H200, com memória crescendo cerca de 10 MB a cada 10 mil tokens a mais; atenção esparsa dá cerca de 3,7 vezes de ganho em 64K e até 13,5 vezes em 256K; sobrecarga de offload abaixo de 5% na atenção densa; escala testada até 8M tokens.",
+      "Como funciona: a sequência é dividida em blocos processados em série; as ativações são descartadas e recalculadas na volta, então a memória de ativação depende só do tamanho do bloco (4096 por padrão). O gargalo passa a ser o KV cache (memória de contexto do modelo), tratado com páginas, kernel em Triton, descarga assíncrona para a memória da CPU e atenção esparsa que busca só as páginas relevantes (top-K).",
+      "Resultado de comparação (256K): 1.302 tokens/s por dispositivo em 1 H200 contra cerca de 218 do Ring Flash Attention em 4 H200, segundo a Tabela 3. São números dos autores, sem replicação independente."
+     ],
+     "why": "Mostra como cortar a memória no treino de contexto longo; o código está no GitHub dos autores, o que permite testar em hardware menor.",
+     "gap": "A página não mostra data de submissão nem histórico de versões; usei 2026-02-02 apenas porque o identificador 2602.02108 indica fevereiro de 2026, e o dia exato não está confirmado.",
+     "flag": "fonte única",
+     "src": [
+      [
+       "arXiv (v4, HTML)",
+       "https://arxiv.org/html/2602.02108v4",
+       "primária"
+      ]
+     ],
+     "ed": "manha",
+     "add": "2026-12-09"
+    }
+   ]
+  }
+ ]
+}

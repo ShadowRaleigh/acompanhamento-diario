@@ -1,0 +1,34 @@
+{
+ "data": "2026-11-18",
+ "edicoes": [],
+ "secoes": [
+  {
+   "id": "ia",
+   "name": "IA",
+   "title": "Inteligência artificial",
+   "items": [
+    {
+     "t": "Google lança o Gemini 4 Neon, o quarto modelo Gemini em um mês",
+     "s": "Modelo via API a US$ 3/US$ 15 por milhão de tokens, contexto de cerca de 1 milhão (registro).",
+     "pub": "2026-11-18",
+     "d": [
+      "Em 18/11 o Google lançou o Gemini 4 Neon, descrito pela empresa como inteligência de nível de fronteira com conclusão rápida de tarefas, para engenharia de software, trabalho de conhecimento e ciência. Já está na API.",
+      "Preço: US$ 3 por milhão de tokens de entrada e US$ 15 de saída, acima do preço introdutório de Carbon e Argon (US$ 2 e US$ 10, subindo para US$ 4 e US$ 20 em 1º/12) e o dobro do Hydrogen (US$ 1,50 e US$ 7,50). Contexto de cerca de 1 milhão de tokens e até 1 milhão de saída; entradas de texto, imagem, vídeo, áudio e PDF; Computer Use, execução de código, busca em arquivos e grounding com Search e Maps; sem geração de imagem e áudio.",
+      "O texto não trazia benchmarks; o Google os divulgaria horas depois. A comparação do autor com Opus ou Sol é palpite dele, não dado do Google. É o quarto modelo Gemini 4 em quatro semanas."
+     ],
+     "why": "A cadência rápida de lançamentos e os preços por faixa ajudam a acompanhar a posição do Google (GOOGL) frente a OpenAI e Anthropic.",
+     "gap": "Não li o changelog do AI Studio do Google (fonte primária citada pelo The Decoder) nem os benchmarks publicados depois.",
+     "flag": "fonte única",
+     "src": [
+      [
+       "The Decoder",
+       "https://the-decoder.com/google-ships-gemini-4-neon-its-fourth-new-gemini-model-in-a-month/"
+      ]
+     ],
+     "ed": "manha",
+     "add": "2026-12-09"
+    }
+   ]
+  }
+ ]
+}

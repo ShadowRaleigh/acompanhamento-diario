@@ -30,6 +30,23 @@
      "add": "2026-12-08"
     }
    ]
+  },
+  {
+   "id": "ia",
+   "name": "IA",
+   "title": "Inteligência artificial",
+   "items": [],
+   "more": {
+    "label": "Mais manchetes (não checadas)",
+    "rows": [
+     [
+      "Import AI 483: grafo de diagnóstico de datacenter do Google e novos benchmarks de agentes",
+      "Edição de 30/11.",
+      "https://importai.substack.com/p/import-ai-483-googles-self-healing",
+      "Import AI"
+     ]
+    ]
+   }
   }
  ]
 }

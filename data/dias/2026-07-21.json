@@ -1,0 +1,36 @@
+{
+ "data": "2026-07-21",
+ "edicoes": [],
+ "secoes": [
+  {
+   "id": "jogos",
+   "name": "Jogos",
+   "title": "Jogos",
+   "items": [
+    {
+     "t": "Unity 7: beta inicial previsto para dezembro de 2026, lançamento no início de 2027",
+     "s": "Roadmap apresentado em julho diz que o Unity 7 continua a arquitetura do Unity 6, sem reconstrução de projetos.",
+     "pub": "2026-07-21",
+     "d": [
+      "Segundo o Game Developer, a Unity prevê o beta inicial do Unity 7 em dezembro de 2026 e o lançamento final no início de 2027. A matéria é de 21/7/2026; não confirmei se o beta já abriu.",
+      "A empresa diz que o Unity 7 é uma continuação direta da arquitetura do Unity 6 e que projetos, habilidades e código seguirão adiante sem reconstrução.",
+      "O vice-presidente de produto Adam Smith disse que componentes como CoreCLR e Surface Cache GI estão sendo validados em produção em versões do Unity 6 antes de entrar no Unity 7.",
+      "Entre as novidades citadas: novo CLI e API pública para validar assets e enviar builds fora do editor, painel web com Scene Preview, deep links para ferramentas como Blender e otimização gráfica assistida por IA. A matéria nota um tom mais contido sobre IA generativa do que o da Epic."
+     ],
+     "why": "Contexto: se você usar Unity além de Godot, a promessa é de migração sem refazer o projeto; é promessa da empresa, ainda não testada.",
+     "next": "Abertura do beta do Unity 7, prevista para dezembro de 2026.",
+     "gap": "Não li comunicado oficial da Unity nem verifiquei se o beta já foi aberto.",
+     "flag": "fonte única",
+     "src": [
+      [
+       "Game Developer: Unity unveils Unity 7 roadmap",
+       "https://www.gamedeveloper.com/programming/unity-unveils-unity-7-roadmap-with-update-path-that-won-t-break-your-build"
+      ]
+     ],
+     "ed": "manha",
+     "add": "2026-12-09"
+    }
+   ]
+  }
+ ]
+}

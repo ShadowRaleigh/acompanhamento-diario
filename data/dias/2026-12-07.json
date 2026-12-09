@@ -1,0 +1,217 @@
+{
+ "data": "2026-12-07",
+ "edicoes": [],
+ "secoes": [
+  {
+   "id": "brasil",
+   "name": "Brasil",
+   "title": "Brasil",
+   "items": [
+    {
+     "t": "Governo anuncia nova etapa do pacote fiscal; Trabuco defende ajuste contínuo",
+     "s": "Em 07/12 o governo apresentou PEC, projeto e decreto com limite de 1,8% nas despesas, corte de 30% em emendas e mais tributos; as cifras de economia variam conforme o recorte.",
+     "pub": "2026-12-07",
+     "d": [
+      "Em 07/12 o governo apresentou a segunda etapa do plano fiscal: uma PEC, um projeto de lei e um decreto. Segundo o Planejamento, quando a dívida bruta/PIB crescer, o aumento real das despesas da União fica abaixo de 1,8% ao ano até a estabilização; a Agência Brasil compara com a faixa atual do arcabouço, de 0,6% a 2,5%.",
+      "Cortes de 30% em emendas parlamentares, Fundo Eleitoral, Fundo Partidário e custeio administrativo (exceto Saúde e Educação); redução de 20% em benefícios tributários de empresas quando o gatilho for acionado; precatórios com R$ 15 bi a menos de desembolso em 2027.",
+      "Receitas: CSLL dos bancos de 20% para 25%; IR mínimo passa a incluir rendimentos rurais de pessoas físicas de alta renda (10% acima de R$ 600 mil, segundo a Agência Brasil); Cide sobre big techs, com regras a definir em lei específica (cerca de R$ 7 bi em 2027, segundo a Agência Brasil); decreto de IOF sobre novas LCI e LCA.",
+      "Números do governo divergem conforme o recorte: a Agência Brasil cita economia de R$ 78,4 bi em 2027 e R$ 297,8 bi até 2030, mais cerca de R$ 22 bi de receitas em 2027 se o Congresso aprovar tudo. O Planejamento fala em cerca de R$ 100 bi adicionais da segunda etapa e R$ 160 bi ao ano com a primeira (LC 239/2026). Segundo a matéria sobre Trabuco, o governo soma R$ 161,2 bi em 2027 e R$ 645,9 bi de 2027 a 2030, incluindo medidas aprovadas em novembro.",
+      "Luiz Carlos Trabuco, indicado por Lula para a Fazenda em 2027, chamou as medidas de potentes e robustas, mas disse que não são bala de prata, que equilíbrio de contas nunca é obra acabada e que responsabilidade fiscal é condição para o país crescer. Defendeu ajustes permanentes, coordenação com a política monetária respeitando a autonomia do Banco Central e participação do Congresso. O ministro Bruno Moretti disse que o pacote pode permitir o início de uma flexibilização monetária; a matéria lembra que a Selic depende do Banco Central.",
+      "O governo diz que não muda critérios do INSS e do BPC nem corta direitos sociais. A Agência Brasil diz que o corte de emendas deve enfrentar resistência no Congresso. As matérias lidas não trazem falas de oposição ou mercado sobre o pacote; a reação de Lupion no item anterior se refere ao PL das big techs."
+     ],
+     "why": "Pacote que mira juros e dívida mexe com o custo de capital no Brasil, o que importa para VALE e MELI, mas o efeito depende de aprovação no Congresso e da decisão do Banco Central, ainda incertos.",
+     "next": "Votação do PL das big techs (09/12), tramitação da PEC no Senado e votação do Orçamento de 2027, prevista para 17/12 segundo o Congresso em Foco.",
+     "gap": "Os textos da PEC, do PL e do decreto não foram lidos; a diferença entre as cifras de economia (R$ 78,4 bi, R$ 100 bi, R$ 161,2 bi) não foi conciliada nas fontes.",
+     "src": [
+      [
+       "Ministério do Planejamento e Orçamento (07/12)",
+       "https://www.gov.br/planejamento/pt-br/assuntos/noticias/2026/nova-etapa-de-plano-fiscal-equilibra-contas-e-amplia-investimentos-sem-cortar-direitos",
+       "primária"
+      ],
+      [
+       "Agência Brasil (07/12), pacote",
+       "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/pacote-fiscal-preve-aperto-em-limite-de-gastos-e-tributos-bancos"
+      ],
+      [
+       "Agência Brasil (07/12), Trabuco",
+       "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/trabuco-defende-ajustes-continuos-e-preve-divida-mais-barata"
+      ],
+      [
+       "Congresso em Foco (04/12)",
+       "https://www.congressoemfoco.com.br/noticia/132170/governo-lula-deve-anunciar-nesta-sexta-novo-pacote-de-ajuste-fiscal"
+      ]
+     ],
+     "ed": "manha",
+     "add": "2026-12-09"
+    }
+   ]
+  },
+  {
+   "id": "jogos",
+   "name": "Jogos",
+   "title": "Jogos",
+   "items": [
+    {
+     "t": "EA explora levar o anticheat Javelin ao SteamOS, diz vaga de emprego",
+     "s": "Vaga de gerente sênior de engenharia anticheat cita SteamOS e Windows on ARM64; sem prazo nem compromisso.",
+     "pub": "2026-12-07",
+     "d": [
+      "Segundo o GamingOnLinux (07/12/2026), a vaga “Sr Manager Anti-Cheat Engineering” no site de carreiras da EA diz que a empresa está explorando o SteamOS e outras plataformas, e que uma responsabilidade é levar o Javelin a novas plataformas, incluindo Windows on ARM64 e SteamOS.",
+      "Contexto: o site já havia noticiado em março de 2026 outra vaga que mencionava suporte futuro a Linux/Proton. Segundo o autor, jogos modernos da EA estão bloqueados no Linux por falta de suporte do anticheat.",
+      "É linguagem de vaga, de exploração: não há anúncio oficial, prazo nem confirmação de lançamento."
+     ],
+     "why": "Sinal de que anticheats grandes podem abrir para Linux, relevante se for usar anticheat em jogo multiplayer. Por ora é só indício.",
+     "gap": "Não vi a vaga original no site da EA, só a matéria.",
+     "flag": "fonte única",
+     "src": [
+      [
+       "GamingOnLinux",
+       "https://www.gamingonlinux.com/2026/12/electronic-arts-ea-are-exploring-bringing-javelin-anticheat-support-to-steamos/"
+      ]
+     ],
+     "ed": "manha",
+     "add": "2026-12-09"
+    },
+    {
+     "t": "Steam passa a exigir requisitos mínimos de sistema para enviar a página à revisão",
+     "s": "Antes só o sistema operacional era obrigatório; agora os requisitos mínimos entram no envio, segundo o Automaton.",
+     "pub": "2026-12-07",
+     "d": [
+      "Ao enviar um jogo à revisão, o dev precisa declarar os requisitos mínimos de sistema, exibidos no fim da página da loja. Antes só o sistema operacional era obrigatório; os recomendados seguem opcionais.",
+      "A mudança foi notada por um dev cujo jogo já tinha passado na revisão do build e da página e aguardava o lançamento, e foi comentada por outros nas redes sociais (relato do Automaton).",
+      "Em 4 de novembro, a Valve já tinha endurecido o checklist de build: 5 minutos jogando pela Steam, conferência de redistribuíveis e conquistas, save na nuvem se houver Steam Cloud e ao menos 5 screenshots de gameplay (Automaton West). A meta de revisão é 3 a 5 dias úteis, com atrasos de até 12.",
+      "Segundo o Automaton, a Valve também detalhou o checklist na documentação para reduzir devoluções. O veículo liga o aumento de envios à IA generativa; é interpretação, não dado da Valve."
+     ],
+     "why": "Antes de enviar, teste o jogo no PC mais fraco que tiver e defina os requisitos mínimos com base nisso; o Automaton cita sugestões de comunidade (alvo de desempenho, máquina virtual, Gerenciador de Tarefas), não uma ferramenta oficial. Reserve ao menos duas a três semanas de folga entre o envio e a data de lançamento, porque os atrasos recentes chegaram a 12 dias úteis, e deixe save na nuvem, conquistas e 5 screenshots de gameplay prontos.",
+     "next": "A Valve prometeu mais informações sobre checklists pré-lançamento na documentação; vale reler a página de revisão do Steamworks antes de cada envio.",
+     "gap": "A documentação primária do Steamworks não foi localizada; a nova exigência vem de relato do Automaton, sem texto oficial da Valve.",
+     "flag": "fonte única",
+     "src": [
+      [
+       "Automaton (7/12/2026)",
+       "https://automaton-media.com/articles/newsjp/20261207-483198"
+      ],
+      [
+       "Automaton West (4/11/2026)",
+       "https://automaton-media.com/en/news/valve-updates-conditions-for-submitting-game-builds-on-steam-amidst-rise-in-submissions-and-long-review-wait-times/"
+      ]
+     ],
+     "ed": "manha",
+     "add": "2026-12-09"
+    }
+   ],
+   "more": {
+    "label": "Mais manchetes (não checadas)",
+    "rows": [
+     [
+      "Wholesome Snack 2026: 28 jogos e novas datas",
+      "Sandcastle em 15/12 e três datas para 2027.",
+      "https://www.gamingonlinux.com/2026/12/heres-everything-from-the-wholesome-snack-2026-event/",
+      "GamingOnLinux"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "tech",
+   "name": "Tecnologia",
+   "title": "Tecnologia",
+   "items": [],
+   "more": {
+    "label": "Mais manchetes (não checadas)",
+    "rows": [
+     [
+      "Acordo não público sobre a Mellanox teria ajudado laboratórios chineses",
+      "Leitura do TechCrunch; ver Em profundidade.",
+      "https://techcrunch.com/2026/12/07/nvidias-secret-deal-with-beijing-regulators-helped-chinese-ai-labs-catch-up/",
+      "TechCrunch"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "ia",
+   "name": "IA",
+   "title": "Inteligência artificial",
+   "items": [],
+   "more": {
+    "label": "Mais manchetes (não checadas)",
+    "rows": [
+     [
+      "Benchmark mede se modelos sabem quais palavras um aprendiz ainda não lê",
+      "Modelos de nuvem perto de 94–99; modelos pequenos de celular abaixo de 15.",
+      "https://arxiv.org/abs/2612.11601",
+      "arXiv"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "portfolio",
+   "name": "Portfólio",
+   "title": "Portfólio",
+   "items": [
+    {
+     "t": "Bitcoin cai a cerca de US$ 40,9 mil e recupera, entre saídas de ETFs, Fed e debate sobre criptografia",
+     "s": "Mínima desde janeiro de 2024 no sábado (05/12), seguida de recuperação; Fed decide na quarta (09/12).",
+     "pub": "2026-12-07",
+     "d": [
+      "Segundo a Cointelegraph, o bitcoin caiu a cerca de US$ 40.900 no sábado (05/12), a menor cotação desde janeiro de 2024, e depois subiu: por volta de US$ 47.660 na segunda (07/12), alta de quase 4% em 24 horas. Na semana, a queda era de mais de 18% e, no ano, de cerca de 46%.",
+      "Fluxo e posicionamento: os ETFs spot de bitcoin dos EUA tiveram cerca de US$ 1,8 bi de saídas líquidas na semana e mais de US$ 4 bi em posições alavancadas foram liquidadas em um dia (dados da Binance Research, citados pela matéria). O índice de medo e ganância estava em 3 de 100. A Glassnode disse não ver sinal claro de demanda duradoura.",
+      "Fed: a decisão de quarta-feira (09/12) tinha, pelo CME FedWatch, cerca de 95% de probabilidade de alta de 0,25 ponto, para 4%–4,25%, e todos os 93 economistas consultados pela Reuters esperavam aumento. Também saem novas projeções de inflação e desemprego. A matéria cita 6 mil empregos perdidos em novembro e inflação PCE de 3,8% em 12 meses em outubro.",
+      "Criptografia: avanços recentes em IA reacenderam o temor sobre a segurança dos ativos digitais. Segundo a matéria, Anthropic e OpenAI disseram que seus achados não representam ameaça imediata, o que ajudou a recuperação; a Coinbase declarou “Code Red” para acelerar atualizações e desenvolvedores do Bitcoin Core prometeram propostas de upgrade resistente a computação quântica até o fim de janeiro de 2027. A própria matéria diz que não há evidência pública de que computadores quânticos hoje quebrem essa criptografia.",
+      "Divergência de projeções: analistas da Bitfinex esperam faixa de US$ 38 mil a US$ 50 mil na semana, dependendo de notícias sobre criptografia e do fim das vendas forçadas. Dado do conector (Twelve Data, intradiário de 09/12, por volta de 10h15 de Brasília): BTC a US$ 49.541,75, alta de 4,68% no dia."
+     ],
+     "why": "BTC está na sua carteira: o preço recuperou parte da queda (de cerca de US$ 40,9 mil para cerca de US$ 49,5 mil), mas continua bem abaixo do começo do ano, e a decisão do Fed e as notícias sobre criptografia são fontes de incerteza.",
+     "next": "Decisão do Fed e novas projeções na quarta (09/12); propostas do Bitcoin Core até o fim de janeiro de 2027; fluxo dos ETFs nos próximos dias.",
+     "gap": "Os números de fluxo, probabilidades do Fed e declarações das empresas vêm apenas da Cointelegraph, sem checagem em fonte primária.",
+     "flag": "fonte única",
+     "src": [
+      [
+       "Cointelegraph (07/12/2026)",
+       "https://cointelegraph.com/news/bitcoin-regains-ground-investors-weigh-quantum-risks-fed-decision"
+      ],
+      [
+       "Twelve Data (intradiário de 09/12, via conector)",
+       "https://twelvedata.com"
+      ]
+     ],
+     "ed": "manha",
+     "add": "2026-12-09"
+    },
+    {
+     "t": "Atualização: Tesla depois do fim das conversas com a SpaceX: o que diz o 8-K e como reagiram os analistas",
+     "s": "Comitês dissolvidos, assessores dispensados e analistas apontam preço como o entrave.",
+     "pub": "2026-12-07",
+     "d": [
+      "O 8-K (Item 8.01, um parágrafo, sem comunicado à imprensa, conforme descrito pela Electrek) diz que os comitês não chegaram a acordo sobre os termos, incluindo valuation. Tesla e SpaceX encerraram as discussões, o comitê especial da Tesla foi dissolvido e seus assessores, entre eles a Evercore, foram dispensados. A Al Jazeera (Reuters) diz que os dois comitês, criados em outubro, foram desfeitos.",
+      "Falas anteriores: na assembleia de quinta (3/12), a presidente Robyn Denholm disse que as conversas avançavam, mas que não havia garantia de acordo; foi reeleita com cerca de um quarto dos votos contrários (Electrek). Em 20/10, Musk disse que não participava das negociações por ser parte conflitada e chamou o processo de “odd kabuki dance”. Musk tem cerca de 20% da Tesla e cerca de 85% (Electrek) ou 80% (Al Jazeera) do poder de voto da SpaceX.",
+      "Analistas: Dan Ives disse em nota que “o preço sempre foi a questão” e que a Tesla precisaria ser avaliada acima de US$ 475 por ação; vê o negócio como “claramente fora por ora”, mas possível no futuro (Al Jazeera; a matéria o associa a “Yorkville Ives”, não à Wedbush). Gil Luria (DA Davidson) disse à Reuters que a iniciativa partiu da SpaceX e o comitê da Tesla podia rejeitá-la. Shawn Campbell (Camelthorn) viu governança independente funcionando.",
+      "Reação: as fontes divergem por horário. Premarket, a Electrek registra queda de cerca de 10% (perto de US$ 370) e o Morningstar/Dow Jones, de 8,3% (US$ 376,50); na abertura, a Al Jazeera/Reuters cita queda de 12% da Tesla e de 3,8% da SpaceX. Pelo dado de mercado do conector, a TSLA fechou em 8/12 a US$ 364,70 (−0,93%).",
+      "Contexto: a Electrek aponta SpaceX com mais de US$ 110 bi de Ebitda esperado em 2027 contra cerca de US$ 18 bi da Tesla, e diz que o WSJ reportou prêmio de 20% ou mais como exigência dos acionistas da Tesla (informação de segunda mão). Valor de mercado de sexta: SpaceX US$ 1,8 tri e Tesla US$ 1,6 tri (Al Jazeera). A Al Jazeera diz que o negócio está parado “por ora” e que as empresas seguem com uma fábrica de semicondutores conjunta no Texas."
+     ],
+     "why": "O prêmio de uma fusão sai da tese da TSLA e a ação devolveu o ganho; o que segue incerto é se a conversa volta, já que Ives e a Al Jazeera falam em “por ora”.",
+     "next": "Novos movimentos entre Tesla e SpaceX e a evolução da fábrica conjunta de chips no Texas.",
+     "gap": "O 8-K na SEC não abriu (PROVENANCE_REQUIRED), então seu teor vem da descrição da Electrek e do trecho citado pelo Morningstar; o rebaixamento da Baird (Outperform para Neutral, alvo de US$ 475 para US$ 375) só apareceu em agregador, não foi confirmado e não entra nos bullets; a leitura de Ives/Wedbush não foi vista na fonte com essa atribuição.",
+     "flag": "só agregador",
+     "src": [
+      [
+       "Electrek",
+       "https://electrek.co/2026/12/07/tesla-tsla-stock-crashes-spacex-merger-talks-end/"
+      ],
+      [
+       "Morningstar (Dow Jones)",
+       "https://www.morningstar.com/news/dow-jones/202612072723/tesla-shares-sink-after-spacex-merger-called-off"
+      ],
+      [
+       "Al Jazeera (Reuters)",
+       "https://www.aljazeera.com/economy/2026/12/7/tesla-spacex-merger-fails-to-take-off-amid-valuation-roadblock"
+      ]
+     ],
+     "ed": "manha",
+     "add": "2026-12-09"
+    }
+   ]
+  }
+ ]
+}

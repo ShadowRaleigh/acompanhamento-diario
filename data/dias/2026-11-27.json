@@ -1,0 +1,44 @@
+{
+ "data": "2026-11-27",
+ "edicoes": [],
+ "secoes": [
+  {
+   "id": "jogos",
+   "name": "Jogos",
+   "title": "Jogos",
+   "items": [
+    {
+     "t": "Hollow Knight: Silksong recebe a expansão gratuita Sea of Sorrow em 11/12",
+     "s": "Team Cherry anunciou a primeira grande expansão de Silksong, gratuita, para 11 de dezembro de 2026.",
+     "pub": "2026-11-27",
+     "d": [
+      "Anunciada pela Team Cherry em 27/11/2026 (transmissão Cherry Time), Sea of Sorrow é a primeira grande expansão de Silksong, com lançamento em 11 de dezembro de 2026. Segundo o SteamDB, é gratuita para quem já tem o jogo.",
+      "Conteúdo: Hornet navega por cima e por baixo do oceano esquecido de Pharloom, com ilhas, fortes, cavernas submarinas, áreas novas, chefes e personagens novos, e mais música de Christopher Larkin (compositor da trilha original).",
+      "Contexto: Silksong saiu em 04/09/2025; a expansão tinha sido anunciada em dezembro de 2025 para 2026. Na mesma transmissão, a Team Cherry apresentou o selo Team Cherry Presents (três jogos de amigos do estúdio, sem data) e a chegada de um quarto membro, Huy Le.",
+      "Plataformas e como jogar: as fontes não listam plataformas da expansão. O Gematsu informa que o jogo base está em PC, PS5, Xbox Series, Switch 2, PS4, Xbox One e Switch (Steam, GOG, Humble, Microsoft Store, Game Pass); a entrega da expansão (atualização do jogo base) não foi detalhada, então confira na loja onde você tem o jogo. Duração e nomes de áreas não foram divulgados."
+     ],
+     "why": "Como você acompanha a Team Cherry, é a primeira expansão de Silksong, sem custo, com data fechada. Se você tem o jogo na Steam, o SteamDB (app 1030300) deve mostrar o build novo no dia.",
+     "next": "11/12: lançamento; conferir se chega a todas as plataformas ao mesmo tempo.",
+     "gap": "Não li o comunicado ou post oficial da Team Cherry; plataformas e forma de entrega da expansão não aparecem nas fontes lidas.",
+     "src": [
+      [
+       "Gematsu",
+       "https://www.gematsu.com/2026/11/hollow-knight-silksong-free-expansion-sea-of-sorrow-launches-december"
+      ],
+      [
+       "SteamDB (notícia)",
+       "https://steamdb.com/en/home/silksong-sea-of-sorrow-december-11",
+       "primária"
+      ],
+      [
+       "PC Gamer (calendário de dezembro)",
+       "https://www.pcgamer.com/games/pc-game-release-dates-december-2026/"
+      ]
+     ],
+     "ed": "manha",
+     "add": "2026-12-09"
+    }
+   ]
+  }
+ ]
+}

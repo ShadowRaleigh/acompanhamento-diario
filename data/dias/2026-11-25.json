@@ -1,0 +1,23 @@
+{
+ "data": "2026-11-25",
+ "edicoes": [],
+ "secoes": [
+  {
+   "id": "mundo",
+   "name": "Mundo",
+   "title": "Mundo",
+   "items": [],
+   "more": {
+    "label": "Mais manchetes (não checadas)",
+    "rows": [
+     [
+      "EUA propõem tarifas da Seção 301 contra China, UE, Brasil e outros",
+      "Reação internacional às tarifas por excesso de capacidade industrial; matéria não lida.",
+      "https://www.aljazeera.com/news/2026/11/25/world-reacts-to-trumps-new-tariffs-as-us-stocks-tumble",
+      "Al Jazeera"
+     ]
+    ]
+   }
+  }
+ ]
+}

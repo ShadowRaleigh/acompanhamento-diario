@@ -1,0 +1,36 @@
+{
+ "data": "2026-05-27",
+ "edicoes": [],
+ "secoes": [
+  {
+   "id": "jogos",
+   "name": "Jogos",
+   "title": "Jogos",
+   "items": [
+    {
+     "t": "The Witcher 3 terá DLC “Songs of the Past” em 2027, segundo a GamesRadar",
+     "s": "Expansão co-desenvolvida com a Fool’s Theory, para PC, Xbox Series e PS5, sem data nem preço; fonte oficial não lida.",
+     "pub": "2026-05-27",
+     "flag": "fonte única",
+     "d": [
+      "A GamesRadar+ (27/05/2026) relata que a CD Projekt Red confirmou “Songs of the Past”, nova expansão de The Witcher 3: Wild Hunt, a primeira volta grande à história de Geralt desde Blood and Wine (2016). É co-desenvolvida com a Fool’s Theory.",
+      "Plataformas citadas: PC, Xbox Series X|S e PS5; nada sobre Switch, Switch 2, Xbox One ou PS4. Lançamento: em 2027, sem data. Preço não mencionado.",
+      "A CDPR não disse sobre o que é a história. A ideia de um prequel com Ciri ou ligação com Witcher 4 é especulação da própria matéria, não fato. A matéria cita ainda que o jogo base ganhará requisitos de sistema atualizados já na próxima atualização.",
+      "Como jogar: nada informado ainda; presumivelmente exigirá o jogo base, mas isso não consta da fonte."
+     ],
+     "why": "Confirma o que você tinha ouvido, mas só por uma redação; ainda sem data, preço ou conteúdo.",
+     "next": "Comunicado ou post oficial da CD Projekt com data e preço, ainda sem prazo conhecido.",
+     "gap": "A fonte oficial da CD Projekt (comunicado ou post) não foi lida, e a matéria não deixa claro se o anúncio foi um comunicado formal; falta segunda fonte independente.",
+     "src": [
+      [
+       "GamesRadar+",
+       "https://www.gamesradar.com/games/the-witcher/new-the-witcher-3-dlc-announced-as-songs-of-the-past-confirms-were-returning-to-geralts-adventure-in-2027/"
+      ]
+     ],
+     "ed": "manha",
+     "add": "2026-12-09"
+    }
+   ]
+  }
+ ]
+}

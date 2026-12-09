@@ -1,0 +1,193 @@
+{
+ "data": "2026-12-01",
+ "edicoes": [],
+ "secoes": [
+  {
+   "id": "fundo",
+   "name": "Em profundidade",
+   "title": "Em profundidade",
+   "items": [
+    {
+     "t": "Leitura do dia: Por trás do DromEd e do ShockEd, as ferramentas que fizeram Thief e System Shock",
+     "s": "Entrevista de David Lightbown com Marc LeBlanc (Game Developer, 1/12/2026) sobre o editor e a engine da Looking Glass. Leitura de uns 12 a 14 minutos (cerca de 2.500 a 3.000 palavras, estimativa); ensina como um editor de níveis pode carregar semântica de jogo e como sistemas de dados movem o design.",
+     "pub": "2026-12-01",
+     "d": [
+      "Brushes com significado: o DromEd tinha quatro vistas e quatro tipos de brush (terrain, area, room, flow). Os room brushes carregavam semântica usada por IA, auto-mapping e scripts, e o passo Portalize reconstruía a geometria de renderização a partir deles.",
+      "Objetos orientados a dados: um objeto era só um ID, sem propriedades obrigatórias, com herança de arquétipos (inclusive para texturas, que definem o som que fazem). Combate e interações usavam o sistema Act/React: estímulos com ciclo de vida (pulso, crescimento e decaimento, número de disparos) e receptores que definem a resposta.",
+      "Engine multijogo e iteração: a lógica de cada jogo ficava em DLL e uma configuração alternava entre Thief e System Shock; diálogos específicos de Windows ficavam fora do núcleo. Logs com vários canais ligáveis em tempo de execução ajudavam o debug, com ciclo de iteração de cerca de 5 minutos. Sem merge no SourceSafe, o controle era por convenção; fãs fizeram engenharia reversa do formato binário de níveis e criaram bibliotecas e um decompilador."
+     ],
+     "flag": "leitura",
+     "gap": "Li o texto por extração automática, não verbatim; o tempo de leitura é estimativa a partir da contagem aproximada de palavras.",
+     "src": [
+      [
+       "Game Developer: Behind DromEd and ShockEd",
+       "https://www.gamedeveloper.com/programming/behind-dromed-and-shocked-the-tools-that-made-thief-and-system-shock"
+      ]
+     ],
+     "ed": "manha",
+     "add": "2026-12-09"
+    }
+   ]
+  },
+  {
+   "id": "brasil",
+   "name": "Brasil",
+   "title": "Brasil",
+   "items": [
+    {
+     "t": "Calendário do fim da legislatura no Congresso",
+     "s": "Alíquota da CBS até 15/12 e Orçamento 2027 em 17/12; a data do recesso diverge entre a pauta e a fonte.",
+     "pub": "2026-12-01",
+     "d": [
+      "Segundo o Congresso em Foco (1º/12), o Senado tem até 15/12 para definir a alíquota de referência da CBS, que substitui PIS e Cofins em janeiro de 2027. O TCU calculou 11,3%; o relator, Eduardo Braga, quer reduzi-la.",
+      "A votação final do Orçamento 2027 está marcada para 17/12 (receitas e despesas de R$ 7,45 trilhões, salário mínimo de R$ 1.741). A LDO 2027 é exigência constitucional para o recesso, e a CMO previa votar o relatório final até 9/12.",
+      "A matéria diz que o período legislativo termina em 22/12, não em 18/12 como constava na pauta da tarefa; a antecipação para 18/12 não foi vista na fonte.",
+      "Seis MPs vencem em dezembro. Maioridade penal (PEC 32/2015), voto distrital misto e a promulgação da PEC da Segurança Pública estão sem data."
+     ],
+     "next": "15/12 (CBS), 17/12 (Orçamento 2027) e a data de início do recesso.",
+     "gap": "O recesso antecipado para 18/12 não foi confirmado; a fonte lida indica 22/12, e o texto é de 1º/12, podendo estar desatualizado.",
+     "flag": "fonte única",
+     "src": [
+      [
+       "Congresso em Foco (1º/12/2026)",
+       "https://www.congressoemfoco.com.br/noticia/132012/congresso-entra-no-ultimo-mes-de-votacoes-veja-as-pendencias"
+      ]
+     ],
+     "ed": "manha",
+     "add": "2026-12-09"
+    }
+   ]
+  },
+  {
+   "id": "jogos",
+   "name": "Jogos",
+   "title": "Jogos",
+   "items": [
+    {
+     "t": "Xbox estaria perto de vender a Arkane Lyon, segundo a The Verge",
+     "s": "Relato não confirmado: comprador não identificado e venda permitiria terminar Marvel’s Blade.",
+     "pub": "2026-12-01",
+     "d": [
+      "A Game Developer (1/12) e a PC Gamer (2/12) repercutem relato da The Verge de que a Xbox está perto de fechar a venda da Arkane Lyon a um comprador não identificado. Segundo a The Verge, não seria a Ubisoft, antes citada como interessada.",
+      "A Game Developer diz que o acordo supostamente garantiria o lançamento de Marvel’s Blade no primeiro dia no Game Pass; a PC Gamer diz que o jogo teria sido adiado para 2028, também segundo a The Verge. A Game Developer menciona ainda a possibilidade de venda à atual gestão do estúdio, liderada por Dinga Bakaba.",
+      "Contexto: a Arkane Austin foi fechada em 2024; a Xbox começou novas demissões em junho de 2026. Uma lei francesa obriga empresas com mais de mil funcionários a buscar comprador antes de fechar uma unidade, e o anúncio só deve sair depois da consulta ao conselho sindical.",
+      "O sindicato francês STJV e trabalhadores acusam a Xbox de sabotar Blade com um congelamento de contratações de 19 meses (a PC Gamer cita o STJV); a Microsoft não é citada comentando. Uma Arkane independente perderia o apoio de equipes da ZeniMax (testes, marketing, jurídico, publicação)."
+     ],
+     "why": "Pouco impacto direto para você; é mais um dado sobre a reestruturação da Xbox, que importa para quem acompanha a tese de MSFT, mas sem efeito material nos números.",
+     "next": "Anúncio oficial da venda após a consulta sindical; comprador e condições.",
+     "gap": "A matéria original da The Verge não foi lida (bloqueada); o prazo de consulta sindical até meados de dezembro não consta nas duas matérias lidas, então ficou de fora.",
+     "flag": "não confirmado",
+     "src": [
+      [
+       "Game Developer",
+       "https://www.gamedeveloper.com/business/report-a-mysterious-buyer-is-set-to-acquire-arkane-lyon-from-xbox"
+      ],
+      [
+       "PC Gamer",
+       "https://www.pcgamer.com/games/sim/xbox-has-reportedly-found-a-buyer-for-arkane-allowing-it-to-finish-blade/"
+      ]
+     ],
+     "ed": "manha",
+     "add": "2026-12-09"
+    }
+   ]
+  },
+  {
+   "id": "tech",
+   "name": "Tecnologia",
+   "title": "Tecnologia",
+   "items": [
+    {
+     "t": "Linux 7.5 deve ganhar QUIC dentro do kernel",
+     "s": "Implementação do protocolo QUIC entrou na árvore de rede (net-next) e deve ser enviada na janela de merge do 7.5, no fim de dezembro.",
+     "pub": "2026-12-01",
+     "d": [
+      "O código-base e os subcomponentes principais do QUIC foram colocados na árvore net-next, de rede, em 30/11, segundo o Phoronix. A entrada no kernel principal depende da janela de merge do 7.5, em fins de dezembro; a versão estável do 7.5 é esperada por volta do fim de fevereiro.",
+      "O que é QUIC: protocolo de transporte moderno, criptografado por padrão, pensado para menor latência que o TCP. É a base do HTTP/3. Hoje costuma rodar no espaço do usuário, dentro de bibliotecas de cada aplicação.",
+      "O que muda ao ter QUIC no kernel: ele funciona pela API de sockets padrão, com despacho de conexões por ALPN. A matéria aponta como ganhos possíveis menos chamadas de sistema, cópia zero e, no futuro, offload de criptografia em hardware. Outros subsistemas do kernel, como compartilhamento SMB e NFS, poderiam usá-lo.",
+      "Usos já em andamento, segundo a matéria: Samba trabalha em cliente e servidor, o caminho QUIC do kernel está sendo integrado ao cURL para HTTP/3 e já existe um servidor HTTP/3 que usa o código. A matéria não traz benchmarks nem nomeia o autor do código.",
+      "Calendário (LWN, 07/12): Torvalds disse que a janela de merge do 7.5 será bem tranquila, porque ele vai demorar por compromissos de família, mas que isso não autoriza pull requests atrasados. Pediu que os mantenedores enviem tudo antes do Natal e depois “fechem a loja”."
+     ],
+     "why": "Se entrar, apps e servidores no Linux poderão falar HTTP/3 pelo kernel, e isso pode aparecer em backends de jogos online e em ferramentas como o cURL. Sem números publicados, o ganho real de desempenho ainda é incerto.",
+     "next": "Pull request de rede do 7.5 na janela de merge, no fim de dezembro, e eventual objeção de Torvalds.",
+     "gap": "Não confirmei na fonte quem escreveu o código nem há medições de desempenho; as duas páginas vieram de cópia em cache.",
+     "flag": "fonte única",
+     "src": [
+      [
+       "Phoronix: Linux 7.5 To Introduce An In-Kernel QUIC Implementation",
+       "https://www.phoronix.com/news/Linux-7.5-Networking-QUIC"
+      ],
+      [
+       "LWN: Kernel prepatch 7.4-rc6",
+       "https://lwn.net/Articles/1111669/"
+      ]
+     ],
+     "ed": "manha",
+     "add": "2026-12-09"
+    }
+   ]
+  },
+  {
+   "id": "portfolio",
+   "name": "Portfólio",
+   "title": "Portfólio",
+   "items": [
+    {
+     "t": "Vale projeta produção estável de minério em 2027",
+     "s": "Guidance de 325–340 Mt de minério, capex de US$ 5,3–5,7 bi e custos em queda, segundo reportagem sobre o Vale Day.",
+     "pub": "2026-12-01",
+     "d": [
+      "Segundo a GMK Center (2/12, citando o Mining.com), a Vale projeta para 2027 produção de minério de ferro de 325–340 milhões de toneladas, incluindo 32–36 Mt de pelotas e briquetes. Para 2026 espera cerca de 335 Mt, o piso da faixa anterior (335–345 Mt).",
+      "Custo caixa C1: US$ 23,5/t em 2026 e US$ 22–23,5/t em 2027, chegando a US$ 20/t a partir de 2030. Custo all-in (com entrega): US$ 61/t em 2026 e US$ 58–64/t em 2027, caindo a US$ 50/t em 2030.",
+      "Capex total de 2027: US$ 5,3–5,7 bi, contra cerca de US$ 5,4 bi em 2026; em minério de ferro, US$ 4 bi em 2026 e US$ 3,8 bi por ano a partir de 2027. A fatia do minério no Ebitda cai de 69% (2026) para 58% (2036) e 55% (2040).",
+      "Analistas citados: o Itaú BBA vê como pontos positivos custos menores de minério e níquel e mais cobre; o UBS classificou o guidance como misto, com números modestos em minério apesar de planos confiantes nos metais não ferrosos. A matéria não traz volumes de níquel e cobre.",
+      "Contexto: em 25/11 a Vale fechou em queda de 5,51% (R$ 55,19) no décimo pregão seguido de baixa, e o CFO disse ser improvável um dividendo extra neste ano (Rio Times; a causa da queda não foi apontada). O índice da CNN Brasil lista, em 1/12, a manchete “Vale atualiza estimativas de produção e custos”, sem números."
+     ],
+     "why": "O guidance aponta volume de minério estável e custo unitário um pouco menor em 2027, com capex no mesmo patamar de 2026; o peso crescente de cobre e níquel é o que muda no longo prazo. A leitura do mercado ainda é incerta, pois os números vieram por uma fonte só.",
+     "next": "Comunicado oficial da Vale sobre o Vale Day e a reação das ações; resultado do 4T26 (guidance de dividendos).",
+     "gap": "O comunicado da Vale com o guidance não foi localizado; os números vêm só da GMK Center (via Mining.com), e a CNN Brasil abriu só como índice de manchetes, sem corpo de matéria.",
+     "flag": "fonte única",
+     "src": [
+      [
+       "GMK Center",
+       "https://gmk.center/en/news/vale-expects-stable-iron-ore-output-in-2027/?category=state"
+      ],
+      [
+       "Rio Times (contexto de 25/11; não é nível 2)",
+       "https://riotimesonline.com/vale-shares-fall-dividend-2027-outlook"
+      ],
+      [
+       "CNN Brasil (índice de manchetes)",
+       "https://www.cnnbrasil.com.br/tudo-sobre/vale/"
+      ]
+     ],
+     "ed": "manha",
+     "add": "2026-12-09"
+    },
+    {
+     "t": "Prysmian vai comprar a canadense Deca Cables",
+     "s": "Aquisição amplia a fábrica da Prysmian no Canadá; fechamento previsto para o 1º semestre de 2027.",
+     "pub": "2026-12-01",
+     "d": [
+      "A Prysmian anunciou em 1/12 acordo para adquirir a Deca Cables, fabricante canadense de cabos de eletrificação com uma fábrica em Trenton (Ontário), fundada em 1986 e antes de controle familiar.",
+      "A Deca tem 125 funcionários e receita esperada de cerca de CA$ 190 milhões (€ 122 milhões) no ano fiscal de fevereiro/2026 a janeiro/2027. Com a operação, a Prysmian prevê cerca de 1.000 funcionários no Canadá.",
+      "O fechamento é mirado para o 1º semestre de 2027, sujeito a aprovações regulatórias e condições usuais. O preço e o Ebitda não constam do comunicado lido; a empresa cita sinergias comerciais e operacionais sem quantificá-las.",
+      "O CEO Massimo Battaini diz que a compra amplia a capacidade industrial e de serviço no Canadá e cita o modelo de fábrica única da Encore Wire (adquirida antes) como referência."
+     ],
+     "why": "É aquisição pequena perto do porte da Prysmian (PRYMY), reforçando a posição na América do Norte; sem preço divulgado, não dá pra medir o efeito nos números.",
+     "next": "Aprovações regulatórias e fechamento (1S27); eventual divulgação do preço.",
+     "gap": "O preço da transação não aparece no comunicado e não foi verificado em outra fonte.",
+     "src": [
+      [
+       "Prysmian (comunicado)",
+       "https://www.prysmian.com/en/media/press-releases/prysmian-acquire-electrification-player-deca-cables-presence-canada",
+       "primária"
+      ]
+     ],
+     "ed": "manha",
+     "add": "2026-12-09"
+    }
+   ]
+  }
+ ]
+}

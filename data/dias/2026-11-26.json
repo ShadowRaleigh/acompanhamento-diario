@@ -1,0 +1,36 @@
+{
+ "data": "2026-11-26",
+ "edicoes": [],
+ "secoes": [
+  {
+   "id": "tech",
+   "name": "Tecnologia",
+   "title": "Tecnologia",
+   "items": [
+    {
+     "t": "“Skills” para agentes de IA devem ir ao Linux 7.5",
+     "s": "Sasha Levin quer enviar a Torvalds um diretório agents/skills com instruções para agentes de IA sobre processos do kernel.",
+     "pub": "2026-11-26",
+     "d": [
+      "Sasha Levin (NVIDIA, co-mantenedor dos kernels LTS) pediu a retirada do seu branch “agents” do linux-next, dizendo que ele contém a série de skills que pretende enviar a Linus. O Phoronix espera o envio na janela de merge do 7.5, no fim de dezembro.",
+      "O branch cria a infraestrutura em um novo diretório agents/skills na árvore do kernel: documentação dentro do repositório que orienta agentes de IA nos processos de desenvolvimento.",
+      "As skills iniciais cobrem: definir tags “Fixes:”, definir tags de stable, achar outras ocorrências de um bug corrigido, escrever mensagens de commit e escrever testes KUnit.",
+      "Contexto: Levin já havia usado IA para achar patches a portar para os kernels stable/LTS. A matéria não relata objeções; ainda depende de Torvalds aceitar o pull request."
+     ],
+     "why": "Mostra que o fluxo de contribuição ao kernel está passando a incluir agentes de IA com regras oficiais, o que importa se você contribuir ou usar agentes em código C.",
+     "next": "Pull request de Levin na janela de merge do 7.5 e a reação de Torvalds.",
+     "gap": "Não li o branch nem a discussão original na lista de e-mail do kernel; a página veio de cópia em cache.",
+     "flag": "fonte única",
+     "src": [
+      [
+       "Phoronix: Linux AI Agent Skills Ready",
+       "https://www.phoronix.com/news/Linux-AI-Agent-Skills-Ready"
+      ]
+     ],
+     "ed": "manha",
+     "add": "2026-12-09"
+    }
+   ]
+  }
+ ]
+}

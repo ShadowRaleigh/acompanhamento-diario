@@ -1,0 +1,35 @@
+{
+ "data": "2026-11-17",
+ "edicoes": [],
+ "secoes": [
+  {
+   "id": "ia",
+   "name": "IA",
+   "title": "Inteligência artificial",
+   "items": [
+    {
+     "t": "OpenAI lança GPT-6.2 Astra e Sol com preço de API menor",
+     "s": "Astra tem API 20% mais barata que a anterior; Sol mantém preço; OpenAI reporta ganhos em benchmarks (registro).",
+     "pub": "2026-11-17",
+     "d": [
+      "Em 17/11 a OpenAI lançou o GPT-6.2 Astra (trabalho profissional exigente) e o GPT-6.2 Sol (uso cotidiano), disponíveis para Plus, Pro, Enterprise e Edu. Preço de API por milhão de tokens: Astra US$ 8 de entrada, US$ 0,40 em cache e US$ 40 de saída (20% abaixo do antecessor); Sol US$ 2, US$ 0,10 e US$ 10, inalterado em relação ao GPT-6.1 Sol.",
+      "Pelos números da própria OpenAI, o Astra supera o GPT-6 Astra em 5,2 pontos no Agents’ Last Exam por menos de um terço do custo. No índice da Artificial Analysis, o Claude Fable 5.2 marca 65, o GPT-6.2 Astra 62, o Gemini 4 Carbon 60, o Claude Opus 5.5 59 e o Sol 57; a Artificial Analysis diz que modelos da OpenAI dominam a fronteira custo-desempenho.",
+      "Ressalvas de terceiros: a Artificial Analysis aponta alucinação alta no teste AA-Omniscience (59% no Astra e 55% no Sol em esforço máximo); a Epoch AI vê o Astra empatado com o Fable 5.2 em seu índice geral, mas atrás em tarefas de pesquisa reais; a Vals AI coloca Astra em 7º e Sol em 9º.",
+      "A OpenAI diz que o Astra é o primeiro modelo lançado externamente a atingir o nível Alto de risco de autoaperfeiçoamento e que ambos atingem o nível Crítico em cibersegurança, com salvaguardas mais rígidas."
+     ],
+     "why": "Referência de preços para quem compara custo de API entre fornecedores; o Anthropic (ANT) aparece à frente no índice citado, o que importa para a tese.",
+     "gap": "Não li comunicado da OpenAI nem as páginas da Artificial Analysis, Epoch e Vals; os números são os relatados pelo The Decoder.",
+     "flag": "fonte única",
+     "src": [
+      [
+       "The Decoder",
+       "https://the-decoder.com/openai-launches-gpt-6-2-astra-and-sol-with-lower-api-prices-and-some-benchmark-gains/"
+      ]
+     ],
+     "ed": "manha",
+     "add": "2026-12-09"
+    }
+   ]
+  }
+ ]
+}

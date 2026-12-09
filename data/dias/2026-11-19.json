@@ -1,0 +1,23 @@
+{
+ "data": "2026-11-19",
+ "edicoes": [],
+ "secoes": [
+  {
+   "id": "portfolio",
+   "name": "Portfólio",
+   "title": "Portfólio",
+   "items": [],
+   "more": {
+    "label": "Mais manchetes (não checadas)",
+    "rows": [
+     [
+      "Micron confirma balanço do 1T fiscal para 17/12",
+      "Comunicado de agenda.",
+      "https://investors.micron.com/news/press-release/2026/Micron-Technology-to-Report-Fiscal-First-Quarter-Results-on-December-17-2026",
+      "Micron (RI)"
+     ]
+    ]
+   }
+  }
+ ]
+}

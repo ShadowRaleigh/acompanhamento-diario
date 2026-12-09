@@ -3,6 +3,23 @@
  "edicoes": [],
  "secoes": [
   {
+   "id": "jogos",
+   "name": "Jogos",
+   "title": "Jogos",
+   "items": [],
+   "more": {
+    "label": "Mais manchetes (não checadas)",
+    "rows": [
+     [
+      "Silver Palace 1.0 lança em 14/12",
+      "RPG de ação gratuito para PC, PS5 e celulares.",
+      "https://www.gematsu.com/2026/12/silver-palace-version-1-0-burned-to-cinders-launch-trailer-details",
+      "Gematsu"
+     ]
+    ]
+   }
+  },
+  {
    "id": "ia",
    "name": "IA",
    "title": "Inteligência artificial",
@@ -29,6 +46,27 @@
      ],
      "ed": "manha",
      "add": "2026-12-08"
+    },
+    {
+     "t": "Desenvolvedores chineses miram o Gemini 4 para destilação",
+     "s": "Segundo a The Information, via The Decoder, Google bloqueia contas suspeitas após Anthropic e OpenAI endurecerem defesas.",
+     "pub": "2026-12-05",
+     "d": [
+      "Em 05/12 o The Decoder, citando a The Information, relatou que desenvolvedores de IA chineses tentam copiar o Gemini 4 Carbon e o Neon por destilação (treinar um modelo com as respostas de outro), depois que Anthropic e OpenAI reforçaram defesas. Duas pessoas ligadas às discussões internas do Google dizem que o DeepMind viu padrões de acesso incomuns, bloqueia contas suspeitas e prepara mais proteções; um porta-voz diz que bloqueia até contas corporativas quando há evidência. Funcionários de empresas chinesas disseram à The Information que os resultados contra o Gemini foram pequenos até agora.",
+      "Anthropic diz ter reduzido em 90 a 99% a extração de tokens de raciocínio do Claude e banido dezenas de milhares de contas. A OpenAI diz que, em testes internos automatizados, a extração de raciocínio protegido caiu para 0,2% no GPT-6.2 Astra, de 54% no GPT-6 Astra.",
+      "Contexto: relatório do Google Threat Intelligence Group em setembro descreveu campanhas com mais de 100 milhões de prompts; em fevereiro, outra de mais de 100 mil prompts para extrair o raciocínio do Gemini. Reportagem anterior da The Information, citada pelo The Decoder, diz que pesquisadores da DeepSeek estimam que sem destilação a distância para os modelos dos EUA poderia subir para nove meses, de três a seis."
+     ],
+     "why": "Destilação é também uma técnica de eficiência (modelos pequenos aprendendo com grandes); aqui aparece como disputa de proteção de propriedade intelectual entre laboratórios.",
+     "gap": "Não li a reportagem original da The Information nem comunicados de Anthropic, OpenAI ou Google; os números são atribuídos às empresas via The Decoder.",
+     "flag": "fonte única",
+     "src": [
+      [
+       "The Decoder",
+       "https://the-decoder.com/chinese-ai-developers-target-googles-gemini-4-for-distillation-after-anthropic-and-openai-lock-down-their-models/"
+      ]
+     ],
+     "ed": "manha",
+     "add": "2026-12-09"
     }
    ]
   }

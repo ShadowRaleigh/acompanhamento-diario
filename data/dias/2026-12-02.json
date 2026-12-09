@@ -1,0 +1,41 @@
+{
+ "data": "2026-12-02",
+ "edicoes": [],
+ "secoes": [
+  {
+   "id": "jogos",
+   "name": "Jogos",
+   "title": "Jogos",
+   "items": [],
+   "more": {
+    "label": "Mais manchetes (não checadas)",
+    "rows": [
+     [
+      "Dan Houser prepara segundo jogo AAA, publicado pela Smilegate",
+      "Ação e aventura satírica em mundo aberto.",
+      "https://gameinformer.com/2026/12/02/rockstar-games-co-founder-dan-houser-is-working-on-triple-a-open-world-satirical-action",
+      "Game Informer"
+     ],
+     [
+      "CEO da Twitch, Dan Clancy, vai deixar o cargo",
+      "Sai quando houver sucessor.",
+      "https://pcgamer.com/hardware/streaming/twitch-ceo-dan-clancy-is-stepping-down",
+      "PC Gamer"
+     ],
+     [
+      "Panzer Dragoon II Zwei: Remake sai em 21/01/2027",
+      "PS5, Xbox Series, Switch 2 e PC.",
+      "https://www.gematsu.com/2026/12/panzer-dragoon-ii-zwei-remake-launches-january-21-2027-for-ps5-xbox-series-switch-2-and-pc",
+      "Gematsu"
+     ],
+     [
+      "Marvel's Iron Man anunciado para PS5, Xbox Series e PC",
+      "Da EA Motive, sem data.",
+      "https://www.gematsu.com/2026/12/marvels-iron-man-announced-for-ps5-xbox-series-and-pc",
+      "Gematsu"
+     ]
+    ]
+   }
+  }
+ ]
+}

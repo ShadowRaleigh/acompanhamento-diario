@@ -3,6 +3,36 @@
  "edicoes": [],
  "secoes": [
   {
+   "id": "mundo",
+   "name": "Mundo",
+   "title": "Mundo",
+   "items": [
+    {
+     "t": "Mercosul: Lula acusa sócios de violar o tratado e propõe rever regras",
+     "s": "Na cúpula de Montevidéu, Lula criticou negociações individuais; Milei defendeu o direito de negociar sozinho.",
+     "pub": "2026-12-04",
+     "d": [
+      "Na 69ª cúpula do Mercosul, em Montevidéu (04/12), Lula disse que a linha vermelha está sendo cruzada por sócios que negociam acordos com terceiros por conta própria, o que, segundo ele, viola o artigo 1º do Tratado de Assunção e a Decisão 32 de 2000. Não citou país; a matéria diz que a fala se aplica à Argentina, que fechou acordo comercial com os EUA no início de 2026, ainda pendente de aprovação do Congresso.",
+      "Lula alertou para triangulação comercial e disse que as respostas dos sócios ao convite de Brasil para discutir o futuro do bloco foram decepcionantes. Afirmou que acordos individuais com EUA, Emirados e outros violam a letra e o espírito do Mercosul.",
+      "Resposta brasileira: Lula disse que toda ação tem reação e que o Brasil negociará com terceiros, mantendo portas abertas. Propõe rever as regras de origem, reforçar o controle aduaneiro e avaliar retirar da Tarifa Externa Comum linhas cobertas por acordos individuais. Também criticou restrições da UE a carne, frango, mel, aço e açúcar.",
+      "Outros lados: Javier Milei, que assume a presidência rotativa por seis meses, disse que a Argentina tem direito de negociar individualmente e não aceita vetos; argumentou que o Tratado fixa política comercial comum como meta, sem exigir negociações conjuntas. Yamandú Orsi (Uruguai) defendeu acordos conjuntos onde houver consenso e alternativas onde não houver. Paraguai e Bolívia estiveram presentes, sem declarações reportadas."
+     ],
+     "why": "Mudanças em regras de origem e na Tarifa Externa Comum podem afetar custos de importação e a cadeia de exportadores brasileiros, mas nada foi formalizado ainda.",
+     "next": "Se o Brasil apresentará formalmente a revisão das regras de origem e como a Argentina conduzirá a presidência rotativa.",
+     "gap": "Não houve segunda redação lida nem o texto do discurso ou da declaração final da cúpula.",
+     "flag": "fonte única",
+     "src": [
+      [
+       "Agência Brasil",
+       "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/lula-acusa-paises-do-mercosul-de-violar-acordo-e-ameaca-revisar-regras"
+      ]
+     ],
+     "ed": "manha",
+     "add": "2026-12-09"
+    }
+   ]
+  },
+  {
    "id": "jogos",
    "name": "Jogos",
    "title": "Jogos",
@@ -31,7 +61,24 @@
      "ed": "manha",
      "add": "2026-12-08"
     }
-   ]
+   ],
+   "more": {
+    "label": "Mais manchetes (não checadas)",
+    "rows": [
+     [
+      "Mais de 83% dos lançamentos de novembro na Steam não passaram de 10 jogadores simultâneos",
+      "Dados da Alinea Analytics; ver Em profundidade.",
+      "https://automaton-media.com/articles/newsjp/20261204-482680/",
+      "Automaton"
+     ],
+     [
+      "Bazzite corrige suporte ao Easy Anti-Cheat v2 para Fortnite no Linux",
+      "Atualização rápida da distribuição.",
+      "https://www.gamingonlinux.com/2026/12/bazzite-linux-gets-a-quick-fortnite-update-release-to-support-easy-anti-cheat-v2/",
+      "GamingOnLinux"
+     ]
+    ]
+   }
   }
  ]
 }

@@ -1,0 +1,36 @@
+{
+ "data": "2026-04-02",
+ "edicoes": [],
+ "secoes": [
+  {
+   "id": "jogos",
+   "name": "Jogos",
+   "title": "Jogos",
+   "items": [
+    {
+     "t": "C# 15 ganha tipos union, em preview no .NET 11",
+     "s": "Um union declara um valor que é exatamente um de um conjunto fechado de tipos, com checagem de exaustividade no switch.",
+     "pub": "2026-04-02",
+     "d": [
+      "Post de Bill Wagner no blog .NET (2/4/2026): C# 15 introduz tipos union, disponíveis em preview a partir do .NET 11 Preview 2. Para usar, é preciso o SDK .NET 11 Preview, target net11.0 e LangVersion preview.",
+      "Como funciona, em palavras: você declara com a palavra union um tipo como Pet formado por Cat, Dog e Bird, que podem ser não relacionados por herança. O compilador cria conversões implícitas de cada caso para o union e recusa tipos fora do conjunto. Um switch que trate os três casos é exaustivo sem default, e adicionar um quarto tipo gera aviso em todo switch que não o trate.",
+      "Limitações citadas: o valor fica em uma propriedade Value do tipo object?, então tipos de valor sofrem boxing; bibliotecas podem usar um tipo com o atributo Union para evitar isso. UnionAttribute e IUnion ainda não vêm no runtime no Preview 2 e precisam ser declarados no projeto. Membros comuns acessíveis direto no union ainda não existem.",
+      "Hierarquias fechadas e enums fechados são só propostas, sem versão comprometida. A API pode mudar com o feedback."
+     ],
+     "why": "Útil para modelar estados de jogo, comandos e eventos com checagem do compilador, mas ainda é preview e o boxing pesa em código de loop quente.",
+     "next": "Previews seguintes do .NET 11, que devem incluir os tipos do runtime.",
+     "gap": "Não verifiquei se a unidade de Godot ou Unity suportará C# 15 e .NET 11.",
+     "src": [
+      [
+       "Blog .NET (Microsoft): C# 15 union types",
+       "https://devblogs.microsoft.com/dotnet/csharp-15-union-types/",
+       "primária"
+      ]
+     ],
+     "ed": "manha",
+     "add": "2026-12-09"
+    }
+   ]
+  }
+ ]
+}

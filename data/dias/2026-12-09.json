@@ -1,0 +1,1032 @@
+{
+ "data": "2026-12-09",
+ "edicoes": [
+  {
+   "tipo": "manha",
+   "hora": "10:27",
+   "tldr": [
+    "Nvidia: os EUA acusaram três pessoas de desviar cerca de US$ 2,5 bilhões em servidores com GPUs da empresa para a Megaspeed. O 10-Q atrasado vence hoje e Huang fala à Câmara amanhã, então o risco regulatório segue aberto.",
+    "Fed decide às 16h, com alta de 25 pontos-base esperada, e o Copom por volta das 18h30, com Selic prevista em 13,75%. A sinalização para 2027 deve pesar mais nas ações de tecnologia que a decisão em si.",
+    "A Câmara aprovou por 318 a 153 a urgência do projeto que taxa big techs, primeira peça do pacote fiscal, e o mérito pode ser votado hoje. A comissão especial aprovou a PEC da maioridade penal por 22 a 7.",
+    "Publicar na Steam ficou mais lento e exigente: revisão de até 12 dias úteis, checklist de build e requisitos mínimos obrigatórios. Quem planeja lançar precisa de mais folga no cronograma.",
+    "Warframe: Tau sai hoje e Silksong ganha expansão gratuita na sexta. O Godot 4.8 chegou ao RC 3 e passa a exigir .NET 10 no build com C#.",
+    "Synopsys: o guidance do 1T27 veio acima do consenso e a ação subiu cerca de 6% a 7% após o balanço, segundo Yahoo e Fool."
+   ],
+   "rodape": "Edição atrasada e com cobertura reduzida: nesta sessão as páginas só abriram a partir de links da busca e a cota de buscas acabou no meio da varredura, então muitos itens têm fonte única. Ficaram sem cobertura a rede de segurança (Techmeme e Hacker News), P&D e laboratórios e o ranking de mais desejados da Steam; IA e Linux ficaram rasos. Não abriram: BBC, The Guardian, DW, G1, Poder360, Banco Central, Fed, STF, RI da Costco, PR Newswire, o 8-K da Tesla na SEC e The Next Web; a Agência Brasil limitou acessos."
+  }
+ ],
+ "secoes": [
+  {
+   "id": "fundo",
+   "name": "Em profundidade",
+   "title": "Em profundidade",
+   "items": [
+    {
+     "t": "Nvidia sob três frentes: o indiciamento que cita a Megaspeed, o 10-Q atrasado e o depoimento de Huang",
+     "s": "Um caso criminal contra intermediários, um prazo regulatório que vence hoje e o escrutínio do Congresso se somam em torno da Nvidia, que não é ré.",
+     "pub": "2026-12-08",
+     "p": [
+      "O que aconteceu. Em 8 de dezembro, o Departamento de Justiça tornou pública uma acusação ampliada em Nova York contra três homens: Shuwei “Sam” Shao, dono de empresas na China e foragido; Yih-Shyan “Wally” Liaw, americano, cofundador e ex-executivo de um fabricante de servidores; e Ruei-Tsang “Steven” Chang, de Taiwan, também foragido. Eles respondem por conspiração para violar a lei de controle de exportações, contrabando e fraude contra os EUA. Segundo o texto, a Megaspeed, de Singapura, se apresenta como nuvem, mas facilita o desvio de tecnologia à China. Nem a Nvidia nem a Megaspeed são acusadas. As acusações são alegações, e os réus têm presunção de inocência.",
+      "O histórico. Liaw e Chang já haviam sido acusados em março por um desvio de cerca de US$ 2,5 bilhões em servidores com GPUs Nvidia. Em 17 de novembro, Justiça e Comércio disseram que investigam a Megaspeed desde 2024; em 2025, o Comércio pediu à Nvidia registros de vendas à empresa, que entrou na lista de “venda proibida” da Nvidia em junho. A Nvidia a suspendera como fornecedora em fevereiro de 2025, segundo o TechCrunch. Em 3 de dezembro, no Senado, Huang disse que a Nvidia estudou as implantações e que a Megaspeed, até onde acreditava, não desviou chips.",
+      "Como funciona. Os EUA restringem a exportação de GPUs avançadas de IA para a China. Como a venda direta é barrada, o risco está nos intermediários: o chip vai a um montador de servidores, depois a um distribuidor ou nuvem num terceiro país, e dali ao destino final. O comunicado descreve empresas de fachada e servidores fictícios mostrados em inspeções. Huang atribuiu o problema a “fontes de vazamentos” depois da venda. Em paralelo, a Nvidia pediu prazo extra para o 10-Q (aviso NT 10-Q, usado quando o relatório trimestral não sai a tempo) e revelou “material weakness”: falha nos controles internos que cria possibilidade razoável de erro relevante nas demonstrações, sem equivaler a erro já confirmado.",
+      "Quem ganha, quem perde, quem discorda. Os procuradores apresentam o caso como ameaça à segurança nacional. Parlamentares como a senadora Warren questionaram Huang sobre as notícias públicas; o deputado Meeks falou em investigação ampla. Huang rejeita contrabando consentido e defende que um desacoplamento da China cederia parte do mercado mundial. O TechCrunch, em análise de 7 de dezembro, liga um acordo “não público” da compra da Mellanox ao avanço chinês; a ligação é inferência do veículo, e a Nvidia diz que o compromisso era o plano desde o início.",
+      "O que muda pro Z. Para NVDA, o risco regulatório e de governança passa a ter três vetores simultâneos, e a tese de demanda na China fica mais sensível a regra nova. Fatores incertos: qualquer envolvimento direto da empresa, que o processo não alega, e o teor dos controles. AMD e MSFT ficam expostas por reflexo: a primeira se vender GPUs a nuvens intermediárias; a segunda como grande compradora e operadora de nuvem. Nada aqui, por si, indica recomendação.",
+      "O que vem a seguir. O prazo do 10-Q vence hoje (9/12); a sessão fechada de Huang no Comitê de Inteligência da Câmara está marcada para 10/12 (o TrendForce citou 9/12 como possível); Lutnick depõe no Senado em 17/12, segundo o TrendForce."
+     ],
+     "d": [
+      "US$ 2,5 bilhões: valor do desvio alegado em servidores com GPUs Nvidia (acusação de março, citada no comunicado de 8/12)",
+      "3 réus, 3 acusações; penas máximas de 20 anos (lei de exportação) e 5 anos (cada uma das outras duas)",
+      "US$ 4,6 bilhões: compras da Megaspeed junto à Nvidia, segundo o TechCrunch de 3/12 sobre a audiência do Senado",
+      "Fevereiro e junho de 2025: suspensão de fornecimento e inclusão na lista de venda proibida",
+      "9/12 prazo do 10-Q; 10/12 sessão de Huang na Câmara; 17/12 Lutnick no Senado"
+     ],
+     "gap": "A matéria do The Next Web (fragilidades materiais e investigação do conselho) não abriu, então o 10-Q e as fragilidades vêm do contexto do briefing, e não há confirmação de que o 10-Q foi protocolado.",
+     "src": [
+      [
+       "DOJ, comunicado de 08/12",
+       "https://www.justice.gov/opa/pr/three-defendants-charged-superseding-indictment-conspiring-divert-us-technology-china",
+       "primária"
+      ],
+      [
+       "DOJ e Commerce, declaração conjunta de 17/11",
+       "https://www.justice.gov/opa/pr/joint-statement-department-commerce-and-department-justice-megaspeed-investigation",
+       "primária"
+      ],
+      [
+       "TechCrunch, 08/12",
+       "https://techcrunch.com/2026/12/08/us-charges-three-men-with-diverting-nvidia-gpus-to-sell-to-megaspeed/"
+      ],
+      [
+       "Tom's Hardware, 08/12",
+       "https://www.tomshardware.com/tech-industry/big-tech/chinese-electronics-ceo-indicted-over-claims-he-worked-with-megaspeed-to-finance-nvidia-chip-smuggling-unsealed-indictment-the-first-to-directly-allege-megaspeed-involved-in-export-control-dodging"
+      ],
+      [
+       "TechCrunch, 07/12 (análise)",
+       "https://techcrunch.com/2026/12/07/nvidias-secret-deal-with-beijing-regulators-helped-chinese-ai-labs-catch-up/"
+      ],
+      [
+       "TechCrunch, 03/12",
+       "https://techcrunch.com/2026/12/03/nvidia-ceo-jensen-huang-blamed-supply-chain-leakages-for-chip-smuggling/"
+      ],
+      [
+       "TrendForce, 04/12",
+       "https://www.trendforce.com/news/2026/12/04/news-nvidias-huang-acknowledges-chip-smuggling-to-china-for-the-first-time-key-takeaways-from-congressional-testimony"
+      ]
+     ],
+     "ed": "manha"
+    },
+    {
+     "t": "Publicar na Steam ficou mais difícil: fila de revisão, regras novas e uma loja com 74 mil lançamentos no ano",
+     "s": "Mais envios, revisão mais lenta e checklist mais rígido: o que mudou na porta de entrada da Steam e o que isso pede de um dev solo.",
+     "pub": "2026-12-08",
+     "p": [
+      "O que aconteceu: em 4 de novembro, a Valve anunciou um checklist mais rígido para enviar builds à revisão (segundo o Automaton West) e, em 7 de dezembro, o Automaton relatou que agora também é preciso declarar os requisitos mínimos de sistema, que antes podiam ficar em branco. Na mesma semana, a Alinea Analytics divulgou que a Steam teve 11.127 lançamentos em novembro, e a Valve cancelou a Steam Next Fest de fevereiro, o que o Automaton liga aos atrasos de revisão.",
+      "Por que aconteceu: o volume de envios disparou. Segundo a Alinea, via Automaton, foram cerca de 74 mil jogos até o fim de novembro de 2026, com projeção de 80 mil no ano, contra cerca de 47 mil em 2025. O Automaton atribui parte da alta às ferramentas de IA, que baixaram a barreira de criação; é leitura do veículo, não dado medido. A revisão, que mira 3 a 5 dias úteis, chegou a 12 dias úteis, principalmente por re-revisões de builds com problemas básicos. O checklist busca fazer o jogo passar na primeira tentativa.",
+      "Como funciona: antes do lançamento, a Valve revisa o build e a página da loja. Pelo anúncio de novembro, é preciso jogar a versão mais recente pela Steam por ao menos 5 minutos, conferir redistribuíveis e conquistas, gravar um save na nuvem se houver Steam Cloud e enviar pelo menos 5 screenshots categorizadas como gameplay. Desde janeiro de 2026, o formulário de IA exige declarar só conteúdo gerado que chega ao jogador ou ao marketing; assistentes de código ficam fora (PC Gamer e VGC).",
+      "Quem ganha, quem perde, quem discorda: devs preparados ganham previsibilidade. Quem erra o checklist volta ao fim da fila. O caso Food Devils mostra o risco: o diretor do estúdio alega atraso de quase um mês, classificação adulta indevida e queda de 98,8% nas visualizações da página inicial. São alegações dele, sem resposta da Valve nem confirmação independente. Em outra frente, a Wolfire e uma classe de desenvolvedores acusam a Valve de comissão abusiva e de cláusula de preço; o júri começa em 17 de maio de 2027, segundo o GamingOnLinux.",
+      "O que muda pro Z e o que vem a seguir: em C/C#, o trabalho é medir requisitos mínimos reais em hardware fraco, montar o checklist cedo e enviar o build com folga de várias semanas, já que 12 dias úteis foram vistos. Só 17% dos lançamentos de novembro passaram de 10 jogadores simultâneos, então wishlists e eventos contam, e o cancelamento de fevereiro reduz uma vitrine. A Valve prometeu mais documentação de checklists; o julgamento antitruste é em maio de 2027."
+     ],
+     "d": [
+      "11.127 lançamentos na Steam em novembro de 2026, contra cerca de 1.900 num mês de 2021 (Alinea, via Automaton)",
+      "Cerca de 74 mil jogos em 2026 até novembro, projeção de 80 mil no ano; cerca de 47 mil em 2025",
+      "Cerca de 83% dos lançamentos de novembro não passaram de 10 jogadores simultâneos",
+      "Revisão: meta de 3 a 5 dias úteis, atrasos de até 12 dias úteis",
+      "Julgamento antitruste contra a Valve: 17 de maio de 2027, cerca de 3 semanas"
+     ],
+     "gap": "A documentação oficial do Steamworks (anúncio de 4/11 e página de revisão) não foi localizada, então os requisitos vêm do Automaton; a nota de 7/12 vem de um relato de dev, sem texto da Valve, e o caso Food Devils são alegações sem resposta da Valve.",
+     "src": [
+      [
+       "Automaton (7/12/2026)",
+       "https://automaton-media.com/articles/newsjp/20261207-483198"
+      ],
+      [
+       "Automaton West (4/11/2026)",
+       "https://automaton-media.com/en/news/valve-updates-conditions-for-submitting-game-builds-on-steam-amidst-rise-in-submissions-and-long-review-wait-times/"
+      ],
+      [
+       "Automaton (4/12/2026)",
+       "https://automaton-media.com/articles/newsjp/20261204-482680/"
+      ],
+      [
+       "Automaton (3/12/2026)",
+       "https://automaton-media.com/articles/newsjp/20261203-482522/"
+      ],
+      [
+       "GamingOnLinux (8/12/2026)",
+       "https://www.gamingonlinux.com/2026/12/valves-steam-antitrust-lawsuit-heads-to-trial-on-may-17-2027/"
+      ],
+      [
+       "PC Gamer (jan/2026)",
+       "https://www.pcgamer.com/software/ai/steam-updates-ai-disclosure-form-to-specify-that-its-focused-on-ai-generated-content-that-is-consumed-by-players-not-efficiency-tools-used-behind-the-scenes/"
+      ],
+      [
+       "VGC (jan/2026)",
+       "https://www.videogameschronicle.com/news/valve-has-significantly-rewritten-steams-rules-for-how-developers-much-disclose-ai-use"
+      ]
+     ],
+     "ed": "manha"
+    }
+   ]
+  },
+  {
+   "id": "mundo",
+   "name": "Mundo",
+   "title": "Mundo",
+   "items": [
+    {
+     "t": "Putin diz que a Rússia tomará toda a região de Zaporizhzhia",
+     "s": "Em reunião com o chefe do Estado-Maior, Putin afirmou que a Rússia acabará dominando Zaporizhzhia e que o restante de Donetsk segue como prioridade.",
+     "pub": "2026-12-09",
+     "d": [
+      "Em reunião televisionada em Moscou, na quarta-feira (09/12), Putin disse ao chefe do Estado-Maior, Valery Gerasimov, que acredita que a Rússia acabará tomando toda a região de Zaporizhzhia; segundo ele, tomar o resto de Donetsk continua sendo prioridade. Putin também defendeu manter os ataques a instalações do complexo militar-industrial e à logística da Ucrânia.",
+      "Gerasimov afirmou, no mesmo encontro, que a Ucrânia controla cerca de 8% da região de Donetsk e que as forças russas estão perto da cidade de Zaporizhzhia (cerca de 700 mil habitantes antes da guerra) e se preparam para assaltá-la.",
+      "Números citados pela matéria: a Rússia vem avançando cerca de 1.000 km² por mês e tomou mais de 8.000 km² neste ano, mais do que em cada um dos dois anos anteriores. A origem exata desses números não é detalhada no texto.",
+      "Contexto: em setembro de 2022 a Rússia declarou anexadas as regiões de Zaporizhzhia e Donetsk (e outras duas), mas nunca controlou nenhuma delas por inteiro. A matéria não traz reação de Kiev nem de governos ocidentais."
+     ],
+     "next": "Se a ofensiva sobre a cidade de Zaporizhzhia começar e como Kiev e aliados responderão às declarações.",
+     "gap": "Não houve segunda redação lida nem transcrição oficial do Kremlin, e a matéria não traz reação da Ucrânia.",
+     "flag": "fonte única",
+     "src": [
+      [
+       "Al Jazeera (com material da Reuters)",
+       "https://www.aljazeera.com/news/2026/12/9/putin-says-russia-will-take-all-of-zaporizhzhia-donetsk-regions"
+      ]
+     ],
+     "ed": "manha"
+    },
+    {
+     "t": "Coreia do Norte dispara mísseis balísticos de curto alcance",
+     "s": "O lançamento ocorreu dias após a volta de Kim Jong Un de visita de Estado à China.",
+     "pub": "2026-12-09",
+     "d": [
+      "Em 09/12, o Estado-Maior Conjunto da Coreia do Sul disse ter detectado vários mísseis balísticos de curto alcance disparados da região de Pyongyang rumo ao Mar do Leste (Mar do Japão). A guarda costeira do Japão informou que um possível míssil balístico já havia caído; a agência Kyodo relatou que um segundo parecia ter caído fora da zona econômica exclusiva japonesa. A matéria não informa número exato de mísseis nem alcance.",
+      "O disparo vem dias depois de Kim voltar da primeira visita de Estado plena à China; a mídia estatal norte-coreana disse que ela elevou as relações a um patamar superior.",
+      "Contexto: a Coreia do Norte inscreveu em lei o status de potência nuclear e chama o arsenal de permanente, apesar das sanções da ONU. Em setembro, Kim Yo Jong chamou de idiotas quem espera desnuclearização. Analistas citados dizem que Pyongyang exige, na prática, reconhecimento americano como condição para negociar.",
+      "Kim ignorou os acenos de Donald Trump neste ano; Trump disse que um encontro depende de Xi Jinping. Kim enviou tropas e armas à Rússia na guerra da Ucrânia, o que, segundo a matéria, ajudou a enfraquecer as sanções."
+     ],
+     "next": "Reação de Seul, Tóquio e Washington e eventual reunião do Conselho de Segurança da ONU.",
+     "gap": "Não houve segunda redação lida e não foi lida nenhuma nota oficial de Seul ou Tóquio; a matéria não traz reações oficiais.",
+     "flag": "fonte única",
+     "src": [
+      [
+       "Al Jazeera",
+       "https://www.aljazeera.com/news/2026/12/9/north-korea-fires-possible-ballistic-missile-into-the-sea"
+      ]
+     ],
+     "ed": "manha"
+    },
+    {
+     "t": "Guerra no Irã: míssil houthi atinge torre em Riad e Araghchi visita Bagdá",
+     "s": "Ataque à Kingdom Tower deixou 13 feridos; no Irã, Mojtaba Khamenei fala em tentativa de semear discórdia e Araghchi pede papel do Iraque na redução de tensões.",
+     "pub": "2026-12-09",
+     "d": [
+      "Os houthis do Iêmen dispararam mísseis contra Riad e um projétil atingiu a Kingdom Tower. A Defesa Civil saudita informou 13 feridos (sete sauditas e seis estrangeiros residentes) e danos materiais. O porta-voz da coalizão, Turki al-Maliki, disse que a defesa aérea interceptou dois mísseis balísticos e que uma torre sofreu danos, sem nomeá-la. O príncipe Alwaleed bin Talal confirmou o ataque e disse ter mandado iniciar os reparos no dia seguinte.",
+      "Contexto: na terça (08/12) o porta-voz militar houthi, Yahya Saree, pediu a evacuação da torre e a chamou de alvo legítimo. Em 06/12 um drone houthi causou danos leves à Faisaliah Tower, sem feridos; em 03/12 estilhaços de uma interceptação feriram ao menos quatro pessoas; em novembro houve ataques ao prédio do PIF e a um edifício da Aramco. A matéria liga a escalada à retomada dos combates, no verão, entre os houthis e o governo iemenita apoiado pela Arábia Saudita. A matéria não traz declaração houthi sobre este ataque específico.",
+      "No Irã, o líder supremo Mojtaba Khamenei disse que Israel e EUA tentam semear discórdia entre os iranianos e pediu vigilância contra agentes e elementos, pagos ou involuntários, que a incitem. O chanceler Abbas Araghchi, em Bagdá, disse que o Iraque pode ter papel importante para reduzir tensões regionais e evitar escalada.",
+      "As novas sanções dos EUA, citadas no título do blog ao vivo, não aparecem detalhadas no texto lido, por isso não são descritas aqui."
+     ],
+     "next": "Resposta saudita aos ataques e o conteúdo das novas sanções americanas.",
+     "gap": "O texto do blog ao vivo não trouxe detalhes das sanções dos EUA nem do contexto da guerra no Irã, e não houve segunda redação lida.",
+     "flag": "fonte única",
+     "src": [
+      [
+       "Al Jazeera (AFP e Reuters)",
+       "https://www.aljazeera.com/news/2026/12/9/houthi-strike-on-riyadhs-kingdom-tower-injures-13-damages-site"
+      ],
+      [
+       "Al Jazeera (blog ao vivo)",
+       "https://www.aljazeera.com/news/liveblog/2026/12/9/iran-war-live-us-tightens-sanctions-houthi-missile-hits-tower-in-riyadh"
+      ]
+     ],
+     "ed": "manha"
+    },
+    {
+     "t": "Líbano: apoiadores do Hezbollah encerram nove dias de protestos",
+     "s": "Estradas de Beirute foram reabertas após o maior dia de bloqueios, em meio à disputa sobre julgamento de militantes do grupo.",
+     "pub": "2026-12-09",
+     "d": [
+      "Na quarta (09/12), no nono dia, apoiadores do Hezbollah fecharam em boa parte as vias de Beirute e de outras áreas, no maior dia de ação desde o início dos protestos. Após cerca das 11h locais, os organizadores anunciaram o fim das manifestações, agradeceram aos participantes pela disciplina e pela postura pacífica e disseram que novas ações seriam anunciadas depois.",
+      "Gatilho citado: na terça, o presidente Joseph Aoun assinou decreto que respalda a decisão do governo de julgar ativistas do Hezbollah em um caso de explosivos contrabandeados, encaminhado ao Conselho Judicial.",
+      "Reações: os ex-primeiros-ministros Najib Mikati, Fouad Siniora e Tammam Salam, após encontro com Aoun, condenaram tentativas de ataque a prédios do governo e apoiaram levar o caso à Justiça. Gebran Bassil, do Movimento Patriótico Livre, disse no X que impor bloqueio geral e fechar estradas é repressão e golpe. O correspondente da Al Jazeera Ali Hashem disse que nenhum dos lados parecia querer confronto real e que o secretário-geral Naim Qassem chama o episódio de luta por existência.",
+      "Efeitos: trânsito paralisado, estradas fechadas também em Tiro e Baalbek, escolas e universidades fechadas nessas cidades e provas canceladas na Universidade Americana de Beirute. A matéria não traz número de manifestantes, feridos ou presos."
+     ],
+     "next": "Novos atos anunciados pelos organizadores e andamento do caso no Conselho Judicial.",
+     "gap": "Só uma redação lida (sem segunda fonte) e nenhuma declaração direta do Hezbollah além das mencionadas pela Al Jazeera.",
+     "flag": "fonte única",
+     "src": [
+      [
+       "Al Jazeera",
+       "https://www.aljazeera.com/news/2026/12/9/beirut-roads-reopen-after-ninth-and-largest-day-of-hezbollah-protests"
+      ]
+     ],
+     "ed": "manha"
+    }
+   ]
+  },
+  {
+   "id": "brasil",
+   "name": "Brasil",
+   "title": "Brasil",
+   "items": [
+    {
+     "t": "Câmara aprova urgência do PL que taxa big techs",
+     "s": "Urgência do PL 6155/2026 passou por 318 a 153; votação do mérito em plenário prevista para 09/12.",
+     "pub": "2026-12-08",
+     "d": [
+      "Na terça (08/12) o plenário da Câmara aprovou, por 318 votos a 153, a urgência do PL 6155/2026, parte do pacote fiscal apresentado pelo governo na véspera. O pedido veio do líder do governo, Paulo Pimenta (PT-RS); o relator é Claudio Cajado (PP-BA). A votação do mérito foi indicada para quarta (09/12).",
+      "Segundo a Agência Brasil, o projeto cria a Cide-Digital, de 5% sobre a receita bruta obtida no Brasil com publicidade digital, exploração econômica de dados de usuários e intermediação digital de bens, serviços e conteúdos. Pimenta disse que o alvo são empresas com faturamento acima de R$ 3 bilhões; o texto da agência não nomeia empresas e traz o corte de faturamento de forma incompleta.",
+      "O pacote traz ainda CSLL de bancos de 20% para 25% e IR mínimo de 10% para produtores rurais com renda anual acima de R$ 600 mil. O governo estima R$ 18 bilhões em receitas novas com essas três medidas em 2027. Outra matéria da Agência Brasil, de 07/12, fala em cerca de R$ 22 bilhões de receitas em 2027 e em cerca de R$ 7 bilhões só da Cide; as duas cifras não são conciliadas nos textos lidos.",
+      "Pimenta afirmou que o governo quer tributar empresas que faturam mais de R$ 3 bilhões; segundo a Agência Brasil, o governo diz que as big techs não pagam imposto no país. Jandira Feghali (PCdoB-RJ) disse que o projeto taxa o andar de cima. Pedro Lupion (Republicanos-PR) chamou a proposta de mais um tarifaço no bolso de quem produz e disse que o governo quer tributar investimento. O presidente da Câmara, Hugo Motta (Republicanos-PB), disse que as medidas terão total prioridade na pauta.",
+      "A matéria não traz reação de empresas de tecnologia, bancos ou do agronegócio."
+     ],
+     "why": "A Cide pode encarecer plataformas digitais que operam no Brasil. A matéria só descreve o alcance por tipo de atividade (publicidade, dados, intermediação digital de bens, serviços e conteúdos) e por faturamento; não diz quais empresas são alcançadas, então o texto não detalha se lojas de jogos ou serviços de nuvem entram.",
+     "next": "Votação do mérito do PL 6155/2026 no plenário da Câmara (09/12) e depois tramitação no Senado; regras finais da Cide e lista de alcançados.",
+     "gap": "O texto do PL 6155/2026 em si não foi lido, então a definição legal de quem paga a Cide e o valor exato do corte de faturamento não foram confirmados.",
+     "flag": "fonte única",
+     "src": [
+      [
+       "Agência Brasil (08/12)",
+       "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/pacote-fiscal-camara-aprova-urgencia-para-pl-que-taxa-big-techs"
+      ],
+      [
+       "Agência Brasil (07/12), pacote fiscal",
+       "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/pacote-fiscal-preve-aperto-em-limite-de-gastos-e-tributos-bancos"
+      ],
+      [
+       "Ministério do Planejamento e Orçamento (07/12)",
+       "https://www.gov.br/planejamento/pt-br/assuntos/noticias/2026/nova-etapa-de-plano-fiscal-equilibra-contas-e-amplia-investimentos-sem-cortar-direitos",
+       "primária"
+      ]
+     ],
+     "ed": "manha"
+    },
+    {
+     "t": "Comissão especial da Câmara aprova PEC da maioridade penal por 22 a 7",
+     "s": "A PEC 32/2015 reduz a maioridade penal para 16 anos; faltam os destaques na comissão e depois 308 votos em dois turnos no plenário.",
+     "pub": "2026-12-08",
+     "d": [
+      "Segundo a Agência Brasil (08/12), a comissão especial aprovou por 22 votos a 7 o relatório de Mendonça Filho (PL-PE), que reduz a maioridade penal para 16 anos em todos os crimes, com cumprimento de pena em unidades separadas das de adultos.",
+      "O relatório propõe tirar jovens de 16 e 17 anos do ECA e permitir condenação à prisão por qualquer crime, sem o teto de três anos de internação. Prevê presídios separados dos adultos, com regras mais brandas definidas em lei em até 180 dias, e permite usar unidades de internação como presídios. Também aumenta recursos do Fundo Nacional de Segurança Pública e do Funpen.",
+      "Mendonça Filho diz que hoje a punição depende mais da idade que da gravidade do crime e cita um caso de estupro coletivo em Copacabana; ele também reconhece que a mudança, sozinha, não resolve a segurança pública.",
+      "Críticos ouvidos nas seis audiências públicas, segundo O Tempo, afirmam que a Constituição não permite a mudança, que o Brasil tem compromissos internacionais de proteção a adolescentes e que não há prova de que a medida reduza a violência.",
+      "Próximos passos: destaques na comissão; plenário da Câmara só se Hugo Motta pautar, com 308 votos em dois turnos; depois o Senado, onde uma PEC semelhante foi retirada de pauta à espera da Câmara. Se promulgada, o Congresso teria até 180 dias para a lei complementar."
+     ],
+     "next": "Votação dos destaques na comissão e decisão de Hugo Motta sobre pautar a PEC em plenário antes do recesso.",
+     "gap": "A matéria da Agência Brasil de 08/12 foi lida na varredura, mas não pôde ser reaberta na checagem (limite de acessos do serviço); não houve segunda redação lida sobre o placar.",
+     "flag": "fonte única",
+     "src": [
+      [
+       "Agência Brasil",
+       "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/comissao-aprova-reducao-da-maioridade-penal-para-16-anos"
+      ],
+      [
+       "O Tempo (2/12/2026)",
+       "https://www.otempo.com.br/politica/2026/12/2/vista-coletiva-adia-votacao-do-relatorio-de-mendonca-filho-que-reduz-maioridade-penal"
+      ]
+     ],
+     "ed": "manha"
+    },
+    {
+     "t": "Senado aprova penas maiores para celulares em presídios e MP da defesa civil",
+     "s": "PL 2.905/2022 vai à sanção; MP 1.398/2026 (R$ 300 mi) vai à promulgação.",
+     "pub": "2026-12-08",
+     "d": [
+      "Em 8/12 o Plenário aprovou o PL 2.905/2022, que segue à sanção. Facilitar a entrada de celulares ou rádios em presídios passa de 3 meses a 1 ano de detenção para 4 a 6 anos de reclusão. Posse ou uso de aparelho por preso em regime fechado, hoje falta grave, vira crime com pena de até 4 anos. Diretores e agentes que não impedirem o acesso: pena máxima de 1 para 4 anos. Milícia privada: de 4 a 8 para 6 a 12 anos.",
+      "O texto prevê também bloqueio de sinal nos presídios, cadastro biométrico, revista invertida, detectores e inspeção por imagem de visitantes, e destruição de aparelhos apreendidos. É substitutivo da Câmara ao PLS 179/2005 (Demóstenes Torres). Na CCJ o relator foi Hamilton Mourão (Republicanos-RS), que retirou o trecho que tornava a milícia privada crime hediondo; na Comissão de Segurança Pública, a relatoria foi de Flávio Bolsonaro (PL-RJ).",
+      "No mesmo dia o Senado aprovou, sem alterações, a MP 1.398/2026, crédito extraordinário de R$ 300 milhões ao Ministério da Integração para gestão de riscos e desastres (socorro, abrigo, alimentação, limpeza e remoção de escombros). Editada em 21/10, foi aprovada na Câmara em 17/11; relatores: Ricardo Barros (CMO) e Tereza Cristina (Senado). Segue à promulgação.",
+      "As matérias não registram placar nem divergências no Plenário."
+     ],
+     "next": "Sanção presidencial do PL 2.905/2022 e promulgação da MP 1.398/2026.",
+     "gap": "Placar das votações não informado nas matérias.",
+     "src": [
+      [
+       "Agência Senado (PL 2.905/2022)",
+       "https://www12.senado.leg.br/noticias/materias/2026/12/08/senado-aprova-aumento-de-penas-para-uso-de-celulares-em-presidios"
+      ],
+      [
+       "Agência Senado (MP 1.398/2026)",
+       "https://www12.senado.leg.br/noticias/materias/2026/12/08/mp-que-destina-r-300-milhoes-a-acoes-de-defesa-civil-vai-a-promulgacao"
+      ]
+     ],
+     "ed": "manha"
+    }
+   ]
+  },
+  {
+   "id": "jogos",
+   "name": "Jogos",
+   "title": "Jogos",
+   "items": [
+    {
+     "t": "Warframe: Tau, expansão gratuita, tem lançamento marcado para 09/12",
+     "s": "Digital Extremes marcou Tau para 9 de dezembro em PC, consoles e mobile, junto com Kullervo Prime.",
+     "pub": "2026-12-09",
+     "d": [
+      "O comunicado da Digital Extremes (publicado em 27/11/2026) diz que Tau é uma atualização gratuita com lançamento em 9 de dezembro de 2026, em todas as plataformas do jogo (PC, consoles e mobile). O PC Gamer também lista Tau em 9/12 no calendário de dezembro.",
+      "Conteúdo novo: Fornax, uma cidade em anéis que é o primeiro sistema de hubs sociais interligados do jogo (três hubs, a pé numa “Night Walk” ou de carro no minijogo Highway Network); os modos Racket (recuperar dinheiro roubado e devolvê-lo a bairros extorquidos) e Mayhem (destruição contra operações de máfia); quatro tipos de missão existentes remixados, com novos tipos de dano Tau combináveis; mini-chefes Hokra Brothers na Steel Path; e a história paralela Fornax Informer, no estilo de um Syndicate.",
+      "Kullervo Prime chega em 9/12 com mais armadura e energia que o Warframe base, mais as armas Rauta Prime (escopeta) e Vitrica Prime (lâmina pesada). Dá para obter de graça jogando ou desbloquear direto no Warframe Market; o comunicado não informa preço.",
+      "Também entra uma coleção TennoGen Tau (skins feitas pela comunidade). Fora do escopo da atualização: Warframe concorre a Best Community Support no The Game Awards (10/12), e quem assistir 30 minutos com Twitch vinculada ganha o Warframe Caliban.",
+      "Como jogar: o jogo base é gratuito; o comunicado remete a warframe.com/tau e não traz requisitos de sistema, tamanho de download nem passos de instalação."
+     ],
+     "why": "Se você joga Warframe, o conteúdo é gratuito e já está disponível hoje; vale acompanhar como a Digital Extremes montou hubs sociais interligados, que é um tema de design de sistemas online.",
+     "next": "The Game Awards em 10/12 (categoria Best Community Support); pré-venda de ingressos da TennoCon 2027 em 10/02/2027.",
+     "gap": "Não confirmei, em fonte ao vivo, que a atualização já foi ao ar hoje (a cópia do comunicado lida é de 08/12 à noite), nem o preço do Kullervo Prime Access; o PC Gamer só resume Tau em uma linha.",
+     "src": [
+      [
+       "Digital Extremes (comunicado, via Games Press)",
+       "https://www.gamespress.com/Warframe-Tau-Arrives-Free-for-All-Platforms-Dec-9",
+       "primária"
+      ],
+      [
+       "PC Gamer (calendário de dezembro)",
+       "https://www.pcgamer.com/games/pc-game-release-dates-december-2026/"
+      ]
+     ],
+     "ed": "manha"
+    },
+    {
+     "t": "Drunken Goddess Reflux lidera a Steam e passa de 500 mil cópias no 1º dia",
+     "s": "Jogo indie japonês de bebida e sobrevivência chega ao topo da Steam, segundo a publicadora; pico de 109.939 jogadores simultâneos, segundo o SteamDB.",
+     "pub": "2026-12-09",
+     "d": [
+      "A Automaton relata que Drunken Goddess Reflux (título japonês: Pukey Goddess Short Trick) vendeu mais de 500 mil cópias, número atribuído à publicadora Alliance Arts, e chegou ao 1º lugar da lista de mais vendidos da Steam em um dia de lançamento.",
+      "O pico de jogadores simultâneos foi de 109.939, segundo o SteamDB, conforme a matéria. A Steam mostra avaliação “Extremamente positiva” com mais de 8.000 análises.",
+      "É um jogo de bebida no estilo roleta-russa: o jogador disputa com a demônia do álcool Femme Soule, num bar do inferno, escolhendo copos de doses diferentes; há mecânicas como se ferir para ficar sóbrio e sete finais. A direção é de Fuyuki Hayashi, com a WHO YOU.",
+      "Segundo a matéria, música e visual dos personagens se espalharam nas redes sociais após a revelação, no fim de abril. A matéria não cita streamers nem campanha específica.",
+      "Pequena inconsistência: o título da matéria fala em ranking de receita global, o texto fala em lista de mais vendidos (Top Seller). O preço do jogo não aparece na matéria."
+     ],
+     "why": "O caso mostra, só com o que a matéria sustenta, que um indie com conceito de uma frase (roleta-russa de bebida contra um personagem marcante) e música e personagens que circularam nas redes meses antes do lançamento pode chegar ao topo da Steam. Preço e como o jogo foi divulgado além da revelação de abril não constam na matéria, então não dá para tirar lição sobre eles.",
+     "next": "Dados do SteamDB nos próximos dias: se os jogadores simultâneos e a posição nas vendas se sustentam depois do pico de lançamento.",
+     "gap": "Não verifiquei o número de cópias nem o ranking diretamente na Steam ou no SteamDB; o preço não consta na matéria e não foi checado.",
+     "flag": "fonte única",
+     "src": [
+      [
+       "Automaton",
+       "https://automaton-media.com/en/indie-games/drinking-survival-game-drunken-goddess-reflux-rises-to-top-of-steam-global-revenue-charts-sells-over-500000-copies-on-launch-day/"
+      ]
+     ],
+     "ed": "manha"
+    },
+    {
+     "t": "Camouflaj, de Batman: Arkham Shadow, volta a ser independente",
+     "s": "Estúdio perdeu a maior parte da equipe em demissões da Meta em janeiro e lança Lumines Arise VR no Quest 3 em 14/12.",
+     "pub": "2026-12-09",
+     "d": [
+      "A VGC relata que a Camouflaj opera como estúdio independente desde abril de 2026, tendo negociado com a Meta para manter o nome e a tecnologia principal.",
+      "Em janeiro de 2026, a maior parte da equipe foi demitida numa reestruturação maior da Meta, que havia comprado o estúdio em 2022.",
+      "O primeiro projeto como independente é uma versão de Lumines Arise para Quest 3, com lançamento em 14/12/2026 na Meta Horizon Store e via Meta Horizon+, com as 36 fases e todos os movimentos da versão de PS5 e PC, feita com o estúdio Enhance.",
+      "Contexto: a Camouflaj fez Iron Man VR (2020) e Batman: Arkham Shadow (2024), que levou o prêmio de melhor jogo de VR no The Game Awards. O fundador Ryan Paton disse que sentia ter “assuntos inacabados” e agradeceu à Meta; o estúdio diz trabalhar em vários títulos, de VR e não VR."
+     ],
+     "why": "Mais um sinal de que estúdios de VR de grande porte estão migrando de plataforma própria da Meta para operação independente; para quem desenvolve para Quest, o catálogo e o apoio da Meta ficam menos previsíveis.",
+     "next": "Lançamento de Lumines Arise VR em 14/12 e o anúncio dos próximos títulos do estúdio.",
+     "gap": "Não li um comunicado do próprio estúdio ou da Meta; os dados vêm só da VGC.",
+     "flag": "fonte única",
+     "src": [
+      [
+       "VGC",
+       "https://www.videogameschronicle.com/news/after-meta-laid-off-most-of-its-staff-batman-arkham-shadow-studio-camouflaj-is-now-indie-and-releasing-lumines-arise-vr/"
+      ]
+     ],
+     "ed": "manha"
+    },
+    {
+     "t": "Steam Beta passa a usar troca de chaves pós-quântica (ML-KEM)",
+     "s": "Atualização do cliente Steam Beta de 08/12 adota ML-KEM nas conexões persistentes; matéria liga o movimento a alerta da NSA e a avanços de IA.",
+     "pub": "2026-12-09",
+     "d": [
+      "A atualização do Steam Beta datada de 08/12/2026 passou a usar algoritmos criptográficos atualizados e suporta trocas de chaves pós-quânticas ML-KEM nas conexões persistentes do cliente, segundo a nota da Valve citada pelo GamingOnLinux (matéria de 09/12). A Valve descreve a mudança como parte de um trabalho contínuo de atualização da criptografia do Steam.",
+      "O que é: quando seu cliente fala com os servidores, os dois lados precisam combinar uma chave secreta temporária sem que quem espia a conexão a descubra. Isso hoje usa matemática que um computador quântico grande, se existir, poderia quebrar. ML-KEM é um padrão novo de troca de chaves desenhado para resistir a esse tipo de computador. Na prática, o cliente e o servidor passam a combinar a chave por esse método novo.",
+      "Por que agora, segundo a matéria: um alerta urgente da NSA pedindo transição mais rápida para criptografia pós-quântica, e avanços recentes de pesquisa com IA que levantaram dúvidas sobre a segurança de parte dos sistemas atuais. A matéria diz que empresas de IA teriam afirmado algo talvez um pouco exagerado, mas que compartilharam informação suficiente para várias empresas atualizarem sua criptografia.",
+      "Ligação com o que o briefing publicou em 05/12 e 08/12: a matéria não cita OpenAI nem Anthropic nem detalha qualquer falha específica; só fala de forma genérica em “AI companies” e em problemas nos métodos atuais. A conexão com aqueles itens é plausível, mas é inferência nossa, não está na fonte.",
+      "A mesma atualização traz correções não relacionadas: chat de voz, desempenho de inicialização com muitos jogos, Steam Input, Remote Play e inicialização no Linux com xdg-dbus-proxy. É versão beta, ainda não é o cliente estável."
+     ],
+     "why": "Nada muda no seu trabalho de publicação; a troca ocorre no cliente e nos servidores da Valve, sem ação sua. Serve de sinal de que plataformas grandes estão migrando para criptografia pós-quântica, o que pode chegar depois a SDKs e serviços online de jogos.",
+     "next": "Se o ML-KEM chega ao cliente Steam estável e se a Valve publica nota técnica própria.",
+     "gap": "Não li a nota original da Valve (post do Steam Beta), só a citação no GamingOnLinux; a matéria não permite confirmar a ligação com OpenAI e Anthropic.",
+     "flag": "fonte única",
+     "src": [
+      [
+       "GamingOnLinux",
+       "https://www.gamingonlinux.com/2026/12/valve-readies-up-steam-for-the-post-quantum-world/"
+      ]
+     ],
+     "ed": "manha"
+    },
+    {
+     "t": "Ação antitruste contra a Valve vai a júri em 17/05/2027",
+     "s": "Juiz marcou o julgamento do caso de desenvolvedoras e publicadoras (Wolfire e classe) sobre comissão de 30% e cláusula de paridade de preço.",
+     "pub": "2026-12-08",
+     "d": [
+      "Por ordem judicial de 01/12/2026, o juiz federal Jamal N. Whitehead marcou o início do júri para 17/05/2027, com duração estimada de cerca de três semanas; audiência pré-julgamento em 03/05 e seleção do júri em 14/05/2027. A matéria diz que as datas podem mudar e que um acordo antes do júri é possível.",
+      "Como se chegou aqui: o caso começou em abril de 2021, quando a Wolfire Games (Overgrowth) processou a Valve, e evoluiu para ação antitruste mais ampla com uma classe certificada de desenvolvedores e publicadoras.",
+      "O que se discute: (1) a comissão típica de 30% da Valve sobre vendas; (2) uma cláusula chamada “Platform Most Favoured Nation”, que, segundo a ação, impede quem vende de oferecer preços menores ou condições melhores em lojas concorrentes (paridade de preço). A tese dos autores é que isso reduz a concorrência entre lojas e mantém a comissão alta.",
+      "O julgamento de maio trata só das reivindicações de desenvolvedoras e publicadoras; as ações de consumidores seguem em processo separado, sem cronograma. A matéria não relata a defesa da Valve."
+     ],
+     "why": "Se for publicar na Steam, o resultado pode afetar a comissão e a liberdade de vender mais barato em outras lojas. Não muda nada agora; é um caso a acompanhar.",
+     "next": "Audiência pré-julgamento em 03/05/2027, júri em 17/05/2027, e qualquer acordo antes.",
+     "gap": "Não li a ordem judicial nem a resposta da Valve; datas vêm só do GamingOnLinux.",
+     "flag": "fonte única",
+     "src": [
+      [
+       "GamingOnLinux",
+       "https://www.gamingonlinux.com/2026/12/valves-steam-antitrust-lawsuit-heads-to-trial-on-may-17-2027/"
+      ]
+     ],
+     "ed": "manha"
+    },
+    {
+     "t": "Cygames proíbe IA para auxiliar decisões em Shadowverse: Worlds Beyond",
+     "s": "Regra vale para ranqueadas e torneios; punições e detecção reforçadas.",
+     "pub": "2026-12-09",
+     "d": [
+      "Em 09/12/2026 a Cygames anunciou a proibição, em partidas ranqueadas e de torneio, de usar ferramentas externas para receber ajuda nas decisões e de automatizar jogadas. Em 06/12 a empresa já havia dito que apurava o caso.",
+      "O estopim foi um jogador que disse ter usado IA para chegar ao topo do ranqueado em várias classes; bots já eram vetados pelos termos de uso.",
+      "Conversar, comentar ou transmitir ao vivo não conta como ferramenta externa, mas pode ser vetado em torneios. A empresa fala em medidas preventivas e investigação posterior, com penalidades, sem detalhar quais, e não revelará os métodos de detecção.",
+      "A partir de 2027, cada torneio online terá a continuidade avaliada, por falta de garantia de monitoramento suficiente."
+     ],
+     "next": "Decisão sobre torneios online em 2027.",
+     "gap": "Não li o comunicado original da Cygames, só a cobertura da Automaton.",
+     "flag": "fonte única",
+     "src": [
+      [
+       "Automaton",
+       "https://automaton-media.com/articles/newsjp/20261209-483703/"
+      ]
+     ],
+     "ed": "manha"
+    },
+    {
+     "t": "Godot 4.8 RC 3 sai com correções de regressão; versão estável é descrita como iminente",
+     "s": "O terceiro release candidate traz 9 correções e a equipe fala em estável “iminente”, sem data.",
+     "pub": "2026-12-08",
+     "d": [
+      "O RC 3 foi publicado em 8/12/2026 e, segundo o post, reúne principalmente correções de regressão: 9 correções feitas por 8 contribuidores, desde o RC 2.",
+      "As correções tocam GDScript (lambdas órfãs são desvinculadas quando o script é destruído), GUI (arredondamento do tamanho de janela no macOS e arrastar em ScrollContainer com toque emulado), importação (categorias de MeshLibrary), plataformas (crash no Android com entrada de teclado e um include no Windows) e renderização (StreamedTexture2D não é mais liberado durante reload, shaders são recompilados quando o cache falha, correção de Metal).",
+      "O arquivo de versões mostra a sequência do ciclo: dev1 em 6/7/2026, beta1 em 15/10, RC 1 em 27/11, RC 2 em 4/12 e RC 3 em 8/12. A série 4.7 está estável desde 18/6/2026 e chegou à 4.7.2 em 18/8.",
+      "O post chama o RC 3 de último snapshot antes da versão estável “iminente” e diz que a equipe está confiante no estado da engine, mas não informa data. Ele também afirma que a equipe está mais rigorosa com o que entra na fase de RC.",
+      "O que o 4.8 traz de principal: a página do RC 3 não descreve novos recursos; remete ao post do beta 1 e a um changelog comparando com o 4.7. Esse post de beta não foi lido."
+     ],
+     "why": "Para C#: segundo a página, o build .NET (mono) exige .NET 10 ou superior, e o mínimo subiu de .NET 8 para .NET 10. Quem tem projeto em C# no Godot precisa de SDK compatível antes de migrar; a página não diz mais nada sobre mudanças específicas de C#.",
+     "next": "Lançamento da versão 4.8 estável, que o post não data.",
+     "gap": "Não li o post do 4.8 beta 1 nem o changelog interativo, então os recursos principais do 4.8 não foram verificados; as páginas vieram de cópia em cache de 8/12 e os últimos 47 mil caracteres do arquivo de versões não foram lidos.",
+     "src": [
+      [
+       "Godot Engine: Release candidate: Godot 4.8 RC 3",
+       "https://godotengine.org/article/release-candidate-godot-4-8-rc-3/",
+       "primária"
+      ],
+      [
+       "Godot Engine: arquivo de versões",
+       "https://godotengine.org/download/archive/",
+       "primária"
+      ]
+     ],
+     "ed": "manha"
+    }
+   ],
+   "more": {
+    "label": "Mais manchetes (não checadas)",
+    "rows": [
+     [
+      "The Precinct chega ao Switch 2 em 17/12",
+      "Já lançado em PS5, Xbox Series e PC.",
+      "https://www.gematsu.com/2026/12/the-precinct-coming-to-switch-2-on-december-17",
+      "Gematsu"
+     ],
+     [
+      "Corpse Party II ganha versão Switch 2 e é adiado para 22/07/2027",
+      "Adiamento mundial.",
+      "https://www.gematsu.com/2026/12/corpse-party-ii-darkness-distortion-adds-switch-2-version-delayed-to-july-22-2027",
+      "Gematsu"
+     ]
+    ]
+   },
+   "agenda": {
+    "label": "Lança nos próximos 7–14 dias",
+    "note": "Entre parênteses, a origem da data. A ficha da Steam de Attack on Titan 3 não abriu e a busca da loja mostra 09/12.",
+    "rows": [
+     [
+      "09/12",
+      "Warframe: Tau, expansão gratuita em todas as plataformas (comunicado da Digital Extremes). Professor Layton and the New World of Steam (Steam; o Gematsu diz 10/12)."
+     ],
+     [
+      "10/12",
+      "The Game Awards. Attack on Titan 3 (SteamDB). Stage Tour, PS5, Xbox Series, Switch 2 e PC (Gematsu, SteamDB). Citystate Metropolis, PC (SteamDB)."
+     ],
+     [
+      "11/12",
+      "Path of Exile 2 1.0, que passa a ser gratuito (GamingOnLinux). Hollow Knight: Silksong, expansão gratuita Sea of Sorrow (Gematsu, SteamDB)."
+     ],
+     [
+      "14/12",
+      "Silver Palace, PS5, PC e celulares (Gematsu). Lumines Arise VR no Quest 3 (VGC)."
+     ],
+     [
+      "15/12",
+      "Palworld 1.1 “Side by Side” (Gematsu). Defilade, Sandcastle e Sanitarium Enhanced, PC (SteamDB)."
+     ],
+     [
+      "17/12",
+      "The Precinct no Switch 2 (Gematsu)."
+     ]
+    ]
+   }
+  },
+  {
+   "id": "lancamentos",
+   "name": "Lançamentos",
+   "title": "Lançamentos e mais aguardados",
+   "items": [
+    {
+     "t": "Indies mais aguardados",
+     "s": "Por seguidores no SteamDB: Citystate Metropolis (10/12), Defilade (15/12) e Sandcastle (15/12).",
+     "d": [
+      "10/12: Citystate Metropolis. PC. 45.146 seguidores no SteamDB.",
+      "15/12: Defilade. PC. 41.257 seguidores.",
+      "15/12: Sandcastle. PC. 13.777 seguidores.",
+      "10/12: Abyssal Lapidary. PC. 9.735 seguidores (a busca da Steam mostra 09/12).",
+      "10/12: Meltdown Crew. PC. 5.452 seguidores.",
+      "14/12: Standard Procedures. PC. 3.377 seguidores.",
+      "15/12: Sanitarium Enhanced. PC. 961 seguidores.",
+      "11/12: Hollow Knight: Silksong, expansão gratuita Sea of Sorrow (Team Cherry). Data no Gematsu e no SteamDB.",
+      "Desenvolvedora, publisher e gênero desses jogos não foram verificados: as fichas da Steam não abriram nesta edição."
+     ],
+     "src": [
+      [
+       "SteamDB: próximos lançamentos",
+       "https://steamdb.info/upcoming/",
+       "primária"
+      ],
+      [
+       "Steam: populares em breve",
+       "https://store.steampowered.com/search/?filter=popularcomingsoon",
+       "primária"
+      ]
+     ],
+     "pub": "2026-12-09",
+     "ed": "manha"
+    },
+    {
+     "t": "Mais desejados sem data",
+     "s": "O ranking de mais desejados da Steam não abriu nesta edição; a lista abaixo é a da edição anterior, sem reconferência.",
+     "d": [
+      "Sem data na última conferência: Blight: Survival, Deadlock, Light No Fire, Total War: Warhammer 40,000.",
+      "Ananta aparece como 14/01/2027 na busca da Steam e 15/01/2027 no PlayStation Blog; a diferença não foi verificada."
+     ],
+     "src": [
+      [
+       "Steam: populares em breve",
+       "https://store.steampowered.com/search/?filter=popularcomingsoon",
+       "primária"
+      ]
+     ],
+     "pub": "2026-12-09",
+     "ed": "manha"
+    },
+    {
+     "t": "Estúdios que você acompanha",
+     "s": "Novidades de Digital Extremes, Team Cherry e CD Projekt Red; Soulframe não pôde ser conferido.",
+     "d": [
+      "Digital Extremes: Warframe: Tau, expansão gratuita, tem lançamento hoje, com Kullervo Prime (comunicado). A página de notícias do Soulframe não abriu.",
+      "Team Cherry: Silksong recebe a expansão gratuita Sea of Sorrow em 11/12.",
+      "CD Projekt Red: a DLC “Songs of the Past” de The Witcher 3 está anunciada para 2027 (PC, Xbox Series e PS5), segundo a GamesRadar de 27/05; o post oficial não foi lido.",
+      "Valve: troca de chaves pós-quântica no Steam Beta e julgamento antitruste marcado para 17/05/2027 (ver Jogos). Nada novo sobre Deadlock.",
+      "FromSoftware: só um boato de revelação no The Game Awards (Notebookcheck, não confirmado).",
+      "Sem novidades: Kojima Productions, Sandfall Interactive, Red Hook, Motion Twin, id Software e Bethesda, Klei, Krafton e Unknown Worlds, Rockstar e Take-Two."
+     ],
+     "src": [
+      [
+       "Digital Extremes (comunicado)",
+       "https://www.gamespress.com/Warframe-Tau-Arrives-Free-for-All-Platforms-Dec-9",
+       "primária"
+      ],
+      [
+       "SteamDB: Silksong",
+       "https://steamdb.com/en/home/silksong-sea-of-sorrow-december-11",
+       "primária"
+      ],
+      [
+       "GamesRadar",
+       "https://www.gamesradar.com/games/the-witcher/new-the-witcher-3-dlc-announced-as-songs-of-the-past-confirms-were-returning-to-geralts-adventure-in-2027/"
+      ]
+     ],
+     "pub": "2026-12-09",
+     "ed": "manha"
+    },
+    {
+     "t": "Grandes lançamentos (AAA e AA)",
+     "s": "Mais próximos: Professor Layton (09/12), Attack on Titan 3 e Stage Tour (10/12), Path of Exile 2 1.0 (11/12).",
+     "d": [
+      "09/12: Professor Layton and the New World of Steam. PS5, Switch 2, Switch e PC. Aventura. Data na ficha da Steam; o Gematsu diz 10/12.",
+      "10/12: Attack on Titan 3. PC e consoles. Gênero não verificado. Data no SteamDB (15.380 seguidores); a busca da Steam mostra 09/12.",
+      "10/12: Stage Tour (RedOctane Games). PS5, Xbox Series, Switch 2 e PC. Jogo de ritmo com instrumentos. Data no Gematsu e no SteamDB (13.281 seguidores).",
+      "11/12: Path of Exile 2 1.0 (Grinding Gear Games). PC confirmado; consoles não vistos na fonte. RPG de ação, passa a gratuito. Data no GamingOnLinux.",
+      "14/12: Silver Palace (Silver Studio, Elementa). PS5, PC, iOS e Android. RPG de ação gratuito. Data no Gematsu.",
+      "15/12: Palworld 1.1 “Side by Side” (Pocketpair), atualização. PS5, Xbox e PC. Data no Gematsu."
+     ],
+     "src": [
+      [
+       "Steam: Professor Layton",
+       "https://store.steampowered.com/app/3384600/Professor_Layton_and_the_New_World_of_Steam/",
+       "primária"
+      ],
+      [
+       "SteamDB: próximos lançamentos",
+       "https://steamdb.info/upcoming/",
+       "primária"
+      ],
+      [
+       "Steam: populares em breve",
+       "https://store.steampowered.com/search/?filter=popularcomingsoon",
+       "primária"
+      ]
+     ],
+     "pub": "2026-12-09",
+     "ed": "manha"
+    },
+    {
+     "t": "Por gênero",
+     "s": "Só os jogos com gênero visto em fonte; os demais ficam em “não verificado”.",
+     "d": [
+      "Aventura: Professor Layton and the New World of Steam (09/12).",
+      "RPG de ação: Path of Exile 2 1.0 (11/12), Silver Palace (14/12).",
+      "Ritmo: Stage Tour (10/12).",
+      "Plataforma e exploração: Hollow Knight: Silksong, Sea of Sorrow (11/12).",
+      "Sobrevivência: Palworld 1.1 (15/12).",
+      "Gênero não verificado: Attack on Titan 3, Citystate Metropolis, Defilade, Sandcastle, Abyssal Lapidary, Meltdown Crew, Standard Procedures, Sanitarium Enhanced."
+     ],
+     "src": [
+      [
+       "PC Gamer: calendário de dezembro",
+       "https://www.pcgamer.com/games/pc-game-release-dates-december-2026/"
+      ],
+      [
+       "SteamDB: próximos lançamentos",
+       "https://steamdb.info/upcoming/",
+       "primária"
+      ]
+     ],
+     "pub": "2026-12-09",
+     "ed": "manha"
+    }
+   ]
+  },
+  {
+   "id": "tech",
+   "name": "Tecnologia",
+   "title": "Tecnologia",
+   "items": [
+    {
+     "t": "WD lança o TrackFlex: HDD que alterna entre CMR e UltraSMR",
+     "s": "Um comando padrão troca o modo de gravação do disco; UltraSMR rende até 25% mais capacidade, mas a troca exige esvaziar o disco.",
+     "pub": "2026-12-08",
+     "d": [
+      "A Western Digital anunciou em 8/12/2026 o TrackFlex, tecnologia de HDDs para data centers. O disco sai de fábrica na capacidade cheia do UltraSMR e um comando padrão o coloca em CMR; o mesmo comando volta ao UltraSMR. Segundo a WD, o modo UltraSMR dá até 25% mais capacidade sem mais energia, racks ou espaço (exemplo da empresa: quatro discos guardando o que cinco guardariam).",
+      "Amostras para clientes a partir do fim de dezembro de 2026 e remessas em escala em meados de 2027. O comunicado não traz capacidades em TB. O Tom’s Hardware (9/12, Shane Downing) diz que os discos atuais ePMR UltraSMR da WD têm 32 a 40 TB e que a tecnologia seguirá para HAMR.",
+      "Como funciona, em linguagem clara: no CMR cada trilha do prato pode ser regravada sozinha, então escrever em qualquer ponto é simples e rápido. No SMR (gravação em telhas) as trilhas se sobrepõem parcialmente, como telhas de um telhado, o que permite mais trilhas por prato e mais capacidade; o preço é que os dados precisam ser escritos em sequência dentro de cada zona, e regravar no meio exige reescrever o resto da zona, o que deixa a escrita mais lenta e pede software que gerencie isso. O UltraSMR é a versão da WD desse conceito.",
+      "A troca apaga o disco: o Tom’s Hardware afirma que os dados precisam ser retirados antes de mudar a configuração e que a mudança exige formatação completa. Estimativa dele: UltraSMR para CMR leva cerca de 1 hora por TB (mais de um dia por disco nos modelos de 32 a 40 TB), e o sentido inverso é quase imediato. Se faltar luz no meio, o processo retoma sem risco aos dados, segundo a matéria.",
+      "Divergência entre fontes: o comunicado da WD fala em migração de dados “gerenciada” na transição, mas não diz se há apagamento; essa informação vem só do Tom’s. Os layouts citados pelo Tom’s são 100% CMR, 100% UltraSMR e 1% CMR / 99% UltraSMR (compatível com formatos SMR gerenciados pelo host); no SATA, o comando é o MUTATE EXT do ACS-5."
+     ],
+     "why": "Pouco impacto direto pra você: é produto de nuvem e IA, não de consumo. Serve de referência pra entender por que discos “mais baratos” de alta capacidade podem ter escrita lenta.",
+     "next": "Amostragem a clientes no fim de dezembro e remessas em escala em meados de 2027.",
+     "gap": "Não há medições independentes de desempenho nem preços; a informação de que a troca apaga o disco vem só do Tom’s Hardware, não do comunicado.",
+     "src": [
+      [
+       "Western Digital (comunicado)",
+       "https://www.westerndigital.com/company/newsroom/press-releases/2026/2026-12-08-wd-introduces-trackflex-technology",
+       "primária"
+      ],
+      [
+       "Tom’s Hardware",
+       "https://www.tomshardware.com/pc-components/hdds/wds-new-trackflex-hard-drives-switch-between-performance-killing-smr-or-faster-cmr-recording-with-just-one-command-up-to-25-percent-more-capacity-but-every-switch-erases-the-drive"
+      ]
+     ],
+     "ed": "manha"
+    },
+    {
+     "t": "Memória: NAND spot despenca enquanto DRAM de contrato sobe",
+     "s": "Wafer TLC de 512 Gb cai 20,46% na semana no mercado spot; Samsung teria subido contratos de DRAM do 4T em cerca de 20%.",
+     "pub": "2026-12-09",
+     "d": [
+      "A TrendForce (9/12) informa que o preço spot do wafer NAND TLC de 512 Gb caiu 20,46% na semana até 7/12, para média de US$ 10,069. Na semana anterior (matéria de 2/12) havia caído 8,18%, para US$ 12,659. Motivos citados: demanda final fraca, pessimismo para 2027, e comerciantes, módulos e distribuidores vendendo estoque para levantar caixa. A TrendForce diz que a queda dificilmente se estabiliza no curto prazo.",
+      "No DRAM spot, o DDR4 1Gx8 3200MT/s teve média de US$ 40,80 em 8/12, queda de 1,85% frente a US$ 41,57 em 2/12; DDR5 teve correções leves. Atribuição da TrendForce: conferência de estoque de fim de ano e demanda de consumo fraca.",
+      "Em paralelo, a TrendForce (8/12) relata que a Samsung teria elevado os preços de DRAM do 4T26 em cerca de 20% sobre o 3T (faixa de 15% a mais de 20% nos principais produtos), com HBM e DRAM de servidor puxando. É rumor: vem do jornal coreano ETNews (7/12), com fontes anônimas, e a Samsung não divulgou preços de contrato. A Samsung só disse esperar demanda forte por memória de IA; a TrendForce nota que os ~20% batem com a alta de preço médio de DRAM que a própria Samsung informou no balanço do 3T.",
+      "Preço spot é o de negociação imediata, em lotes avulsos, entre traders, distribuidoras e módulos; reflete estoque e caixa de curto prazo. Preço de contrato é o acordado entre fabricante e grandes clientes (servidores, celulares, PCs) por trimestre ou mais, com volumes e fornecimento garantidos. Podem divergir porque o spot é um mercado pequeno e raso, sensível a revenda de estoque e DRAM/NAND de consumo, enquanto o contrato segue a demanda de grandes compradores, hoje de IA. Além disso são produtos diferentes: a alta de contrato citada é de DRAM (com HBM e servidor), a queda forte é de wafer NAND; e a própria matéria nota que o DRAM legado (DDR4) cede.",
+      "Ressalva: a matéria sobre a Samsung também cita que o 4T é o quarto trimestre seguido de alta, segundo o ETNews, e que a escassez deve durar até 2027 por limite de equipamentos; isso é opinião de observadores citados, não dado."
+     ],
+     "why": "Pra Micron (MU), que divulga balanço em 17/12: o que isso sugere é que a demanda de IA segue sustentando preços de contrato de DRAM, enquanto o NAND e o DRAM de consumo mostram fraqueza no spot. O que não sugere: spot e contrato de uma concorrente não medem a receita, a margem ou a projeção da Micron, que depende do seu mix (HBM, DRAM, NAND) e dos contratos próprios.",
+     "next": "Balanço da Micron em 17/12 (data informada na tarefa, não vista nas fontes lidas): mix de DRAM x NAND, margens e projeção; novas leituras semanais de spot da TrendForce.",
+     "gap": "A data do balanço da Micron em 17/12 veio do pedido, não das fontes lidas; a alta de ~20% da Samsung não foi confirmada por fonte primária nem lida no ETNews original.",
+     "flag": "rumor",
+     "src": [
+      [
+       "TrendForce (spot 9/12)",
+       "https://www.trendforce.com/news/2026/12/09/insights-memory-spot-price-update-512gb-tlc-nand-wafer-spot-prices-tumble-20-46-amid-inventory-sell-offs"
+      ],
+      [
+       "TrendForce (Samsung, via ETNews)",
+       "https://www.trendforce.com/news/2026/12/08/news-samsung-reportedly-raises-4q-dram-prices-by-around-20-qoq-with-hbm-and-server-dram-leading-gains"
+      ],
+      [
+       "TrendForce (spot 2/12)",
+       "https://www.trendforce.com/news/2026/12/02/insights-memory-spot-price-update-512gb-tlc-wafer-spot-prices-fall-8-18-on-weak-nand-demand-outlook-for-the-coming-quarter/"
+      ]
+     ],
+     "ed": "manha"
+    },
+    {
+     "t": "AMD diz ter pouca exposição à China em IA e mantém alta acima de 80% em 2027",
+     "s": "Em conferência, a CFO afirmou que GPU de data center na China é imaterial e reiterou a projeção; falas chegam de segunda mão.",
+     "pub": "2026-12-08",
+     "d": [
+      "A CFO da AMD, Jean Hu, falou na conferência da UBS em Scottsdale (Arizona) na semana anterior à matéria, sem data exata. Segundo a TrendForce, citando CNBC (7/12) e transcrição do Investing.com, a receita de GPUs de data center na China foi “imaterial” no 2T26 e no 3T26 e deve continuar assim no 4T26 e em 2027.",
+      "China e Hong Kong somaram cerca de 22% da receita de 2025 da AMD, mas Hu explicou que a conta usa o endereço de cobrança do cliente, e muitos são fabricantes globais de PCs, consoles e servidores que vendem pro mundo todo.",
+      "Hu reiterou crescimento de receita total acima de 80% em 2027, com GPUs de data center crescendo mais que CPUs de servidor (que devem dobrar), e disse que a AMD trabalha com parceiros nas restrições de oferta. Pela CNBC (via TrendForce): no 1S26 a AMD obteve licenças dos EUA para vender GPUs MI325 a certos clientes chineses e enviou só uma pequena fração do volume autorizado; em 2025 teve cerca de US$ 440 milhões em encargos por exigências de licença do MI308.",
+      "A comparação com a Nvidia é contexto da TrendForce, apoiado em Reuters (8/12) sobre depoimento ao Congresso do conselheiro jurídico da Nvidia, Tim Teter, com versões conflitantes sobre quem supervisiona a conformidade de exportação. A Nvidia anunciou em 23/11 a busca por diretor de conformidade; a AMD, segundo a CNBC, tem um desde 2022. Nem Reuters nem CNBC foram lidas; o lado da Nvidia não foi ouvido na matéria."
+     ],
+     "why": "Pra sua carteira (AMD e NVDA): a fala reduz a incerteza sobre risco de exportação à China no caso da AMD, mas é declaração da própria empresa; a meta de 80%+ para 2027 é projeção, não resultado.",
+     "next": "Próximo balanço da AMD e novas regras de licença de exportação dos EUA.",
+     "gap": "Não li as fontes originais (CNBC, Investing.com, Reuters), nem comunicado da AMD; tudo vem da TrendForce em segunda mão.",
+     "flag": "fonte única",
+     "src": [
+      [
+       "TrendForce",
+       "https://www.trendforce.com/news/2026/12/08/news-amd-sees-less-china-ai-exposure-than-nvidia-cites-pc-and-gaming-sales-maintains-80-2027-growth-outlook"
+      ]
+     ],
+     "ed": "manha"
+    }
+   ],
+   "more": {
+    "label": "Mais manchetes (não checadas)",
+    "rows": [
+     [
+      "Intel Core Ultra 9 4950K aparece em vazamento do Geekbench AI",
+      "Nova Lake de 28 núcleos; vazamento, sem confirmação da Intel; matéria não lida.",
+      "https://www.tomshardware.com/pc-components/cpus/intel-core-ultra-9-4950k-shows-off-its-large-npu-in-geekbench-ai-leak-28-core-nova-lake-cpu-surfaces-in-benchmark-rankings-ahead-of-release",
+      "Tom's Hardware"
+     ],
+     [
+      "Raspberry Pi ganha modo de suspensão",
+      "Só o título foi visto.",
+      "https://theregister.com/personal-tech/2026/12/08/raspberry-pi-can-now-enter-suspended-animation/5315242",
+      "The Register"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "ia",
+   "name": "IA",
+   "title": "Inteligência artificial",
+   "items": [
+    {
+     "t": "Earshot: transcrição de voz no navegador com modelo de 290 MB",
+     "s": "Robert Wittams portou o Cohere Transcribe 2 Nano para ONNX com 4 bits, e ele roda no navegador.",
+     "pub": "2026-12-08",
+     "d": [
+      "Simon Willison registrou em 08/12 o Earshot, projeto de Robert Wittams que roda transcrição de voz em tempo real dentro do navegador, sem enviar áudio a servidor. Segundo Willison, a demo no Hugging Face Spaces carregou e transcreveu em tempo real no Safari de um iPhone.",
+      "O modelo de origem é o Cohere Transcribe 2 Nano, que ocupa cerca de 933 MB; Willison diz que isso é grande demais para rodar com conforto em WebAssembly. Wittams converteu o modelo para ONNX e o quantizou em 4 bits, chegando a cerca de 290 MB (redução de aproximadamente 69%). Willison diz que Wittams usou o Opus 5.5 para ajudar no porte.",
+      "Quantização em 4 bits: os pesos do modelo são números que normalmente ocupam 16 bits cada; a quantização os arredonda para apenas 16 valores possíveis (4 bits), guardando uma escala para reconstruir o valor aproximado. O arquivo encolhe e a conta fica mais barata, em troca de uma pequena perda de precisão. ONNX é um formato aberto de modelo de IA, independente do framework de treino (PyTorch etc.), que permite rodar o mesmo arquivo em vários motores, inclusive no navegador via WebAssembly.",
+      "A fonte não informa a perda de qualidade (taxa de erro de palavras) após a quantização, nem a latência medida; a conta de tamanho (933 para 290 MB) é a única métrica citada."
+     ],
+     "why": "É um exemplo direto de inferência local eficiente: quantização agressiva mais formato portátil colocam um modelo de fala no celular, o que também serve de referência para jogos ou ferramentas offline.",
+     "next": "Conferir a medição de erro de palavras do modelo quantizado e se a Cohere comenta o porte.",
+     "gap": "Não li o post de Wittams nem o modelo e a demo no Hugging Face (links na página de Willison), nem fonte da Cohere; a perda de qualidade pela quantização não foi verificada.",
+     "flag": "fonte única",
+     "src": [
+      [
+       "Simon Willison’s Weblog",
+       "https://simonwillison.net/2026/Dec/8/earshot/"
+      ]
+     ],
+     "ed": "manha"
+    }
+   ]
+  },
+  {
+   "id": "portfolio",
+   "name": "Portfólio",
+   "title": "Portfólio",
+   "items": [
+    {
+     "t": "Mercado em resumo",
+     "s": "S&P 500 +0,48% e Nasdaq +0,84% na terça; hoje saem as decisões do Fed (16h) e do Copom (por volta das 18h30).",
+     "pub": "2026-12-09",
+     "d": [
+      "Fechamento de 08/12 (FMP): S&P 500 a 7.257,08 (+0,48%) e Nasdaq a 24.026,11 (+0,84%). Jornal do Comércio e Gazeta do Povo atribuem a alta à recuperação das big techs depois da queda de segunda, em dia de espera pelo Fed.",
+      "Carteira em 08/12 (Twelve Data): DDOG +8,15%, SNPS +4,98%, RKLB +4,86%, MSFT +3,99% e NET +3,78% nas altas; AMD −2,27%, MU −1,91%, KRYS −1,72%, GOOGL −1,11% e VRTX −1,11% nas quedas. NVDA fechou a US$ 129,86 (−0,77%) e TSLA a US$ 364,70 (−0,93%).",
+      "Fed: decisão e projeções às 16h de Brasília, coletiva de Kevin Warsh às 16h30. Segundo o Kiplinger, o mercado precifica alta de 25 pontos-base, para 4,00%–4,25% (cerca de 95% no CME FedWatch); a atenção está nas projeções para 2027.",
+      "Copom: comunicado por volta das 18h30. A expectativa é de Selic mantida em 13,75% (mediana do Focus citada por Rankia e Investidor10, que não são redações de nível 2).",
+      "Hoje cedo, intradiário de cerca de 10h15: dólar a R$ 5,69 (−0,60%), euro a R$ 6,19 (−0,41%), ouro a US$ 3.779,73 (+0,45%), prata a US$ 45,39 (+0,08%), Brent a US$ 91,07 (+0,35%) e Bitcoin a US$ 49.541,75 (+4,68%). O Ibovespa caiu 0,68% na terça, a 167.726 pontos, na sexta queda seguida (Gazeta do Povo), e o Fool aponta pré-mercado negativo nos EUA (S&P 500 −0,5%)."
+     ],
+     "why": "O grosso da carteira é tecnologia, que costuma reagir mais ao caminho dos juros em 2027 do que aos 25 pontos-base já esperados para hoje.",
+     "next": "Fed às 16h, Copom por volta das 18h30 e inflação ao consumidor dos EUA na quinta, 10h30.",
+     "gap": "Fed, Banco Central, BLS e IBGE não foram lidos diretamente; as causas dos movimentos de dólar, euro, ouro e prata não foram apuradas.",
+     "src": [
+      [
+       "Kiplinger",
+       "https://www.kiplinger.com/investing/live/december-fed-meeting-2026-updates-and-commentary"
+      ],
+      [
+       "Jornal do Comércio",
+       "https://www.jornaldocomercio.com/economia/2026/12/1273324-bolsas-de-ny-fecham-em-alta-com-alivio-de-tecnologia-em-dia-de-espera-por-decisao-do-fed.html"
+      ],
+      [
+       "Gazeta do Povo",
+       "https://www.gazetadopovo.com.br/economia/nasdaq-sobe-084-e-wall-street-fecha-em-alta-com-recuperacao-das-big-techs/"
+      ]
+     ],
+     "ed": "manha"
+    },
+    {
+     "t": "Atualização: Synopsys (SNPS) sobe após o balanço; guidance do 1T27 acima do consenso",
+     "s": "Ação fechou 08/12 em US$ 419,81 (+4,98%) antes do balanço; depois dele, a projeção para o trimestre ficou bem acima do consenso.",
+     "pub": "2026-12-08",
+     "d": [
+      "Fato novo em relação ao que o briefing já publicou: a comparação com o consenso. Segundo o Investing.com (reproduzido pelo Yahoo Finance), o EPS não-GAAP do 4T26 foi de US$ 4,42 contra US$ 4,12 esperados, e a receita de US$ 2,612 bi contra US$ 2,56 bi.",
+      "O guidance do 1T27 é o destaque: receita de US$ 2,825–2,875 bi (ponto médio US$ 2,85 bi) contra US$ 2,64 bi do consenso, e EPS não-GAAP de US$ 5,24–5,30 contra US$ 4,47. Para o ano fiscal de 2027, o ponto médio de receita (US$ 11,15 bi) e de EPS (US$ 19,08) ficou menos acima do consenso: US$ 10,96 bi e US$ 18,80.",
+      "Reação: o artigo diz que as ações subiam cerca de 7% após o balanço. Pelo conector de cotações (Twelve Data), SNPS fechou em 08/12 a US$ 419,81, alta de 4,98% no pregão regular; o balanço saiu depois do fechamento, então esse movimento não inclui a reação ao resultado. O Motley Fool (opinião/relato atribuído, e-mail de 09/12) diz que a ação subia mais de 6% no pré-mercado.",
+      "Contexto: o resultado anual (receita de US$ 9,774 bi, com US$ 3,030 bi vindos da Ansys) e o backlog recorde de cerca de US$ 14 bi, alta de mais de US$ 3 bi no trimestre, já constavam do briefing; a CFO Shelagh Glaser citou o backlog como sinal de momentum. O lucro GAAP do trimestre caiu para US$ 162 milhões (US$ 0,84 por ação), contra US$ 448,7 milhões um ano antes.",
+      "O Fool menciona um acordo de mais de US$ 1 bi com a Amazon; essa informação não foi confirmada em nenhuma fonte lida (o Investing.com não cita a Amazon)."
+     ],
+     "why": "SNPS está na sua carteira: o guidance de curto prazo acima do consenso melhora o quadro de receita e lucro, mas a parte do movimento que ocorreu depois do balanço ainda não aparece em fechamento oficial. A diferença entre o GAAP e o não-GAAP segue sendo ponto de atenção.",
+     "next": "Fechamento de 09/12 (primeira sessão regular após o balanço) e a teleconferência de resultados, que pode esclarecer a Amazon e a composição do guidance.",
+     "gap": "Não foi possível abrir o comunicado primário no PR Newswire (acesso negado pela ferramenta), então os números vêm da cópia do Investing.com no Yahoo; o acordo com a Amazon não foi confirmado e fica atribuído ao Motley Fool, cujo e-mail não foi reaberto aqui.",
+     "flag": "fonte única",
+     "src": [
+      [
+       "Yahoo Finance (reprodução do Investing.com, 08/12/2026)",
+       "https://finance.yahoo.com/markets/stocks/articles/synopsys-surges-6-7-strong-214223267.html"
+      ],
+      [
+       "Twelve Data (fechamento de 08/12, via conector)",
+       "https://twelvedata.com"
+      ]
+     ],
+     "ed": "manha"
+    },
+    {
+     "t": "Atualização: NVDA — EUA acusam três de desviar servidores com GPUs Nvidia para a Megaspeed; 10-Q vence hoje",
+     "s": "Nova acusação em Nova York cita a Megaspeed como destino; a Nvidia não é ré, e o prazo do 10-Q é hoje.",
+     "pub": "2026-12-08",
+     "d": [
+      "Em 8/12, o DOJ divulgou acusação ampliada contra Shuwei Shao (foragido), Yih-Shyan Liaw (aguarda julgamento) e Ruei-Tsang Chang (foragido) por conspiração para violar a lei de exportações, contrabando e fraude contra os EUA; o comunicado cita a Megaspeed, de Singapura, como facilitadora do desvio à China.",
+      "Liaw e Chang já respondiam, desde março, por um desvio de cerca de US$ 2,5 bilhões em servidores com GPUs Nvidia. O processo não acusa a Nvidia nem a Megaspeed; a Megaspeed segue sob investigação criminal anunciada em 17/11 por Justiça e Comércio. O Tom’s Hardware chama a alegação de a mais direta até agora contra a Megaspeed.",
+      "O TechCrunch (8/12) não traz resposta da Nvidia ou da Megaspeed ao caso. Em 3/12, no Senado, Huang disse que a Nvidia não vendeu a quem sabia que desviaria e que a Megaspeed, a seu ver, não desviou chips.",
+      "Pelo briefing, o prazo estendido do 10-Q vence hoje (9/12) e Huang tem sessão fechada na Câmara em 10/12. Não verificado: não há confirmação de que o 10-Q foi protocolado."
+     ],
+     "why": "A tese de NVDA ganha risco de governança e regulação sem que o processo alegue conduta da empresa; AMD e MSFT sofrem por reflexo (exportações e nuvem). O que decide é o conteúdo do 10-Q e eventual endurecimento de regras, ainda incertos.",
+     "next": "10-Q (prazo 9/12); sessão de Huang no Comitê de Inteligência da Câmara (10/12); depoimento de Lutnick no Senado (17/12, segundo o TrendForce).",
+     "gap": "Se o 10-Q foi protocolado, e a matéria do The Next Web sobre as fragilidades materiais não abriu.",
+     "src": [
+      [
+       "DOJ, comunicado de 08/12",
+       "https://www.justice.gov/opa/pr/three-defendants-charged-superseding-indictment-conspiring-divert-us-technology-china",
+       "primária"
+      ],
+      [
+       "DOJ e Commerce, declaração conjunta de 17/11",
+       "https://www.justice.gov/opa/pr/joint-statement-department-commerce-and-department-justice-megaspeed-investigation",
+       "primária"
+      ],
+      [
+       "TechCrunch, 08/12",
+       "https://techcrunch.com/2026/12/08/us-charges-three-men-with-diverting-nvidia-gpus-to-sell-to-megaspeed/"
+      ],
+      [
+       "Tom's Hardware, 08/12",
+       "https://www.tomshardware.com/tech-industry/big-tech/chinese-electronics-ceo-indicted-over-claims-he-worked-with-megaspeed-to-finance-nvidia-chip-smuggling-unsealed-indictment-the-first-to-directly-allege-megaspeed-involved-in-export-control-dodging"
+      ],
+      [
+       "TechCrunch, 03/12",
+       "https://techcrunch.com/2026/12/03/nvidia-ceo-jensen-huang-blamed-supply-chain-leakages-for-chip-smuggling/"
+      ]
+     ],
+     "ed": "manha"
+    }
+   ],
+   "radar": {
+    "label": "Também no radar",
+    "rows": [
+     [
+      "DDOG",
+      "+8,15% em 08/12, a maior alta da carteira; causa não apurada."
+     ],
+     [
+      "MSFT",
+      "+3,99% em 08/12, no movimento de recuperação de tecnologia citado pela Gazeta do Povo."
+     ],
+     [
+      "COST",
+      "Balanço do 1T fiscal esperado para 10/12 após o fechamento; o RI não abriu."
+     ],
+     [
+      "ANT",
+      "Fechou a US$ 116,80 (+0,97%); sem notícia nova lida na janela."
+     ],
+     [
+      "Sem novidades",
+      "GOOGL, AMZN, INTC, ASML, RKLB, MOG.A, HWM, ERJ, GLW, Q, EME, FIX, STRL, FPS, NET, MELI, WMT, TOST, KRYS, VRTX."
+     ]
+    ]
+   },
+   "week": [
+    [
+     "Qua 09/12",
+     "Fed às 16h (coletiva às 16h30). Copom por volta das 18h30. Prazo estendido do 10-Q da Nvidia."
+    ],
+    [
+     "Qui 10/12",
+     "Inflação ao consumidor dos EUA (novembro), 10h30. Huang em sessão fechada no House Intelligence Committee. Balanço da Costco após o fechamento (data vista só em agregador, não conferida no RI)."
+    ],
+    [
+     "Sex 11/12",
+     "IPCA de novembro e IBC-Br de outubro, 9h."
+    ],
+    [
+     "Ter 15/12",
+     "HEICO divulga o 4T fiscal após o fechamento, com teleconferência em 16/12 (espelho de comunicado, não conferido no RI)."
+    ],
+    [
+     "Qui 17/12",
+     "Balanço da Micron (RI). Secretário Lutnick no Senado dos EUA, segundo a TrendForce."
+    ]
+   ]
+  },
+  {
+   "id": "fool",
+   "name": "Motley Fool",
+   "title": "Motley Fool",
+   "items": [
+    {
+     "t": "Sem recomendação nova do Stock Advisor; e-mails tratam de Synopsys e do pré-mercado",
+     "s": "Chegaram o “Latest News from My Stocks” (08/12, 20h59) e o “Breakfast News” (09/12, 9h30).",
+     "pub": "2026-12-09",
+     "d": [
+      "O “Latest News” diz que não há recomendações novas para os ativos da carteira. A recomendação de Anthropic (ANT) de 03/12 aparece só na lista de recentes.",
+      "Synopsys: o Fool relata alta de mais de 6% no pré-mercado, backlog recorde de cerca de US$ 14 bilhões e um acordo de mais de US$ 1 bilhão com a Amazon; esse acordo não foi visto em outra fonte.",
+      "Pré-mercado de 09/12 segundo o e-mail: S&P 500 −0,5%, Nasdaq-100 −1,0%, Dow −0,3%.",
+      "Há um título pago, “Nvidia Chip-Smuggling Case Widens”, sem conteúdo no e-mail; o assunto está em Portfólio."
+     ],
+     "gap": "Só os e-mails foram lidos; os artigos do Fool não foram abertos.",
+     "ed": "manha"
+    },
+    {
+     "t": "Rocket Lab: o Fool defende que “supervalorizada” não basta para decidir",
+     "s": "O Breakfast News revisita o histórico da RKLB nas carteiras do Fool e sugere tratar o valuation como aviso de risco.",
+     "pub": "2026-12-09",
+     "flag": "opinião do Fool",
+     "d": [
+      "O Fool lembra que recomendou a ação em março de 2023 a US$ 4,29 e de novo em maio de 2025 a US$ 25,17, e que em agosto de 2025 avisou que ela poderia cair até 60%.",
+      "O e-mail descreve a trajetória de cerca de US$ 4 a um pico de US$ 150 e de volta a US$ 54, e conclui por manter a posição pequena."
+     ],
+     "why": "Não há fato novo da empresa: é tese e histórico do Fool. RKLB fechou 08/12 a US$ 57,14 (+4,86%).",
+     "ed": "manha"
+    }
+   ]
+  },
+  {
+   "id": "acompanhar",
+   "name": "Vale acompanhar",
+   "title": "Vale acompanhar",
+   "items": [
+    {
+     "t": "Nvidia: 10-Q vence hoje, sem protocolo confirmado até a manhã",
+     "s": "Desfecho parcial: na terça os EUA divulgaram o indiciamento que cita a Megaspeed; o 10-Q atrasado ainda não apareceu nas fontes lidas.",
+     "next": "10-Q até o fim de 09/12; sessão fechada de Huang na Câmara em 10/12.",
+     "pub": "2026-12-09",
+     "ed": "manha"
+    },
+    {
+     "t": "IA e criptografia: sem confirmação oficial nova",
+     "s": "Nada novo da NSA ou dos laboratórios nas fontes lidas; a Valve já pôs troca de chaves pós-quântica no Steam Beta.",
+     "next": "Qualquer detalhe público sobre qual criptografia é afetada.",
+     "pub": "2026-12-09",
+     "ed": "manha"
+    },
+    {
+     "t": "Fed e Copom decidem hoje",
+     "s": "Alta de 25 pontos-base esperada nos EUA e Selic mantida em 13,75% no Brasil; o que pesa é a sinalização para 2027.",
+     "next": "16h e 18h30 de hoje; inflação dos EUA em 10/12 e IPCA em 11/12.",
+     "pub": "2026-12-09",
+     "ed": "manha"
+    },
+    {
+     "t": "Pacote fiscal no Congresso",
+     "s": "A urgência do PL que taxa big techs passou por 318 a 153; o mérito pode ir a plenário ainda hoje.",
+     "next": "Votação do PL 6155/2026 e Orçamento de 2027, previsto para 17/12.",
+     "pub": "2026-12-09",
+     "ed": "manha"
+    },
+    {
+     "t": "Godot 4.8 estável",
+     "s": "O RC 3 saiu em 08/12 só com correções e o projeto chama a versão final de iminente.",
+     "next": "Anúncio no blog do Godot, possivelmente ainda nesta semana.",
+     "pub": "2026-12-09",
+     "ed": "manha"
+    }
+   ]
+  }
+ ]
+}
