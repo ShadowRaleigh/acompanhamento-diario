@@ -21,7 +21,7 @@ from pathlib import Path
 
 RAIZ = Path(__file__).resolve().parent.parent
 DIAS = RAIZ / "data" / "dias"
-ORDEM = ["fundo", "mundo", "jogos", "lancamentos", "tech", "ia", "portfolio", "fool", "acompanhar"]
+ORDEM = ["fundo", "mundo", "brasil", "jogos", "lancamentos", "tech", "ia", "portfolio", "fool", "acompanhar"]
 DATA_RE = re.compile(r"^\d{4}-\d{2}-\d{2}$")
 TIPOS = ("manha", "noite", "avulso")
 
