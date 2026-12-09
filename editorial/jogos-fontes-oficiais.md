@@ -18,9 +18,9 @@ Não abre (não insista): X/Twitter, Instagram, Threads, Reddit, feeds do YouTub
 ## Estúdios e publishers que o Z acompanha
 
 Prioridade (qualquer anúncio, data, adiamento ou jogo novo destes vira candidata com nota alta):
-Valve (Deadlock, qualquer jogo novo ou continuação, mudanças na Steam), FromSoftware, Kojima Productions, Team Cherry, Sandfall Interactive (Clair Obscur: Expedition 33), Digital Extremes (Warframe, appid 230410; Soulframe), Red Hook Studios (Darkest Dungeon), Motion Twin (Dead Cells), id Software e Bethesda, Klei (Oxygen Not Included), Krafton e Unknown Worlds (Subnautica), Rockstar e Take-Two.
+Valve (Deadlock, qualquer jogo novo ou continuação, mudanças na Steam), FromSoftware, Kojima Productions, Team Cherry, Sandfall Interactive (Clair Obscur: Expedition 33), Digital Extremes (Warframe, appid 230410; Soulframe), Red Hook Studios (Darkest Dungeon), Motion Twin (Dead Cells), id Software e Bethesda, Klei (Oxygen Not Included), Krafton e Unknown Worlds (Subnautica), Rockstar e Take-Two, CD Projekt Red (The Witcher 4, novidades de Cyberpunk e a DLC nova de The Witcher 3 que o Z ouviu estar prevista para 2027: confirmar em fonte oficial).
 
-Grandes guarda-chuvas: Xbox (Xbox Game Studios, Bethesda, Activision, Blizzard), PlayStation Studios, Nintendo, EA, Ubisoft, Square Enix, Capcom, Bandai Namco, Sega/Atlus, Warner Bros. Games, Konami, Koei Tecmo, CD Projekt, Paradox, Embracer, NetEase, Level Infinite, 2K.
+Grandes guarda-chuvas: Xbox (Xbox Game Studios, Bethesda, Activision, Blizzard), PlayStation Studios, Nintendo, EA, Ubisoft, Square Enix, Capcom, Bandai Namco, Sega/Atlus, Warner Bros. Games, Konami, Koei Tecmo, Paradox, Embracer, NetEase, Level Infinite, 2K.
 
 Médias e independentes: Gearbox Publishing, Devolver Digital, Annapurna Interactive, Kepler Interactive, Team17, Raw Fury, tinyBuild, Hooded Horse, Focus Entertainment, 11 bit studios, Coffee Stain, Playstack, Humble Games, Supergiant, Re-Logic.
 
