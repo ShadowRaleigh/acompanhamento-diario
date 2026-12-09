@@ -43,7 +43,6 @@
 
     {"id": "SP500", "nome": "S&P 500", "grupo": "indices", "fonte": "fmp", "simbolo": "^GSPC", "moeda": "pts"},
     {"id": "NASDAQ", "nome": "Nasdaq Composite", "grupo": "indices", "fonte": "fmp", "simbolo": "^IXIC", "moeda": "pts"},
-    {"id": "EWZ", "nome": "Brasil (ETF EWZ)", "grupo": "indices", "fonte": "td", "simbolo": "EWZ", "moeda": "USD", "proxy": "ETF de ações brasileiras em dólar; o Ibovespa em si não está nos planos gratuitos"},
 
     {"id": "USDBRL", "nome": "Dólar / real", "grupo": "cambio", "fonte": "td", "simbolo": "USD/BRL", "moeda": "BRL"},
     {"id": "EURBRL", "nome": "Euro / real", "grupo": "cambio", "fonte": "td", "simbolo": "EUR/BRL", "moeda": "BRL"},
