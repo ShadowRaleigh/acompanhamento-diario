@@ -281,18 +281,9 @@ th:first-child,td:first-child{text-align:left}
   th,td{padding:8px 8px}
 }
 
-/* telas largas: a página para de esticar e as três colunas dividem uma largura fixa */
+/* telas largas: só o cabeçalho fica centralizado; a barra lateral encosta na esquerda e o leitor vai até a margem direita */
 :root{--larg:1720px;--borda:max(24px,calc((100vw - var(--larg))/2))}
 #topo{padding-left:var(--borda);padding-right:var(--borda)}
-#regua{margin-left:-10px}
-#corpo{width:100%;max-width:calc(var(--larg) + 48px);margin:0 auto;padding:0 24px}
-#lado{padding-left:0;padding-right:16px;width:228px}
-#secoes{margin-left:-10px}
-body.v-dia #meio{flex:1 1 520px;max-width:780px}
-body.v-dia #direita{flex:1 1 520px}
-.lei{max-width:660px}
-@media (max-width:780px){
-  #corpo{padding:0}
-  #lado{padding-left:16px;width:100%}
-  #regua{margin-left:0}
-}
+body.v-dia #meio{flex:4 1 440px}
+body.v-dia #direita{flex:5 1 440px}
+.lei h1,.lei .abre,.lei .txt,.lei ul,.pv,.cxs,.outros{max-width:none}

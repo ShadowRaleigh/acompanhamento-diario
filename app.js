@@ -152,10 +152,11 @@ function vai(d, it) { location.hash = 'dia/' + d + (it ? '/' + it.id.split(':')[
 function desenha() {
   document.body.className = 'v-' + S.vista + (S.vista === 'dia' && S.aberto ? ' leitor' : '');
   navs();
-  $('ticker').hidden = !(S.cot && S.vista !== 'mercado');
-  $('busca-caixa').style.display = S.vista === 'dia' ? '' : 'none';
+  $('ticker').hidden = !S.cot;
+  $('busca-caixa').style.visibility = S.vista === 'dia' ? '' : 'hidden';
   if (S.vista === 'dia') return vistaDia();
-  $('regua').className = 'vazia'; limpa($('regua'));
+  /* a régua e a faixa ficam em todas as seções, para o conteúdo não mudar de altura */
+  if (S.dias.length) { var jan = janelaDias(); Promise.all(jan.filter(temDia).map(carregaDia)).then(function () { if (S.vista !== 'dia') regua(jan); }); }
   if (S.vista === 'lancamentos') vistaLanc();
   else if (S.vista === 'mercado') vistaMercado();
   else vistaCalendario();
@@ -178,14 +179,18 @@ function vistaDia() {
     limpa($('direita')); paineis(); return;
   }
   $('topo-sub').textContent = porExtenso(S.dia);
-  var fim = S.dias[S.dias.length - 1] > hojeISO() ? S.dias[S.dias.length - 1] : hojeISO();
-  if (S.dia < soma(fim, -9)) fim = soma(S.dia, 4) > fim ? fim : soma(S.dia, 4);
-  var janela = []; for (var i = 9; i >= 0; i--) janela.push(soma(fim, -i));
+  var janela = janelaDias();
   Promise.all(janela.filter(temDia).concat(temDia(S.dia) ? [S.dia] : []).map(carregaDia)).then(function () {
     regua(janela);
     if (S.busca) resultadoBusca(); else listaDia();
     leitor(); paineis();
   });
+}
+function janelaDias() {
+  var ult = S.dias[S.dias.length - 1], fim = ult > hojeISO() ? ult : hojeISO(), ref = S.dia || ult, janela = [];
+  if (ref < soma(fim, -9)) fim = soma(ref, 4) > fim ? fim : soma(ref, 4);
+  for (var i = 9; i >= 0; i--) janela.push(soma(fim, -i));
+  return janela;
 }
 function regua(janela) {
   var r = limpa($('regua')); r.className = '';
@@ -198,7 +203,7 @@ function regua(janela) {
     var rot = WDL[D.getDay()] + ', ' + D.getDate() + ' de ' + MES[D.getMonth()] + (tem ? ', ' + eds.length + (eds.length === 1 ? ' edição' : ' edições') + (naoLidas ? ', ' + naoLidas + ' por ler' : '') : ', sem edição');
     var kids = [el('span', { class: 'wd', text: WD[D.getDay()] }), el('span', { class: 'n', text: String(D.getDate()) }),
       el('span', { class: 'ps' }, [pm, pn, el('span', { text: naoLidas ? naoLidas + ' por ler' : '' })])];
-    r.appendChild(tem ? el('a', { class: 'rd' + (d === S.dia ? ' sel' : ''), href: '#dia/' + d, 'aria-label': rot, 'aria-current': d === S.dia ? 'date' : null }, kids)
+    r.appendChild(tem ? el('a', { class: 'rd' + (d === S.dia && S.vista === 'dia' ? ' sel' : ''), href: '#dia/' + d, 'aria-label': rot, 'aria-current': d === S.dia ? 'date' : null }, kids)
       : el('span', { class: 'rd sem', 'aria-label': rot }, kids));
   });
   r.appendChild(el('a', { class: 'mes', href: '#calendario', 'aria-label': 'Abrir o calendário do mês' }, [icone('calendario', 16), 'Mês']));
@@ -483,7 +488,7 @@ function ticker() {
     tk.appendChild(el('span', { 'aria-hidden': k ? 'true' : null }, [c.simbolo + ' ', el('b', { text: num(c.preco, 2) }), ' ', el('span', { class: varCls(c.variacao_pct), text: varTxt(c.variacao_pct) })]));
   });
   tk.style.animationDuration = Math.max(40, acoes.length * 3.2) + 's';
-  $('ticker').hidden = S.vista === 'mercado';
+  $('ticker').hidden = false;
 }
 function carregaVivo() {
   return json('data/config.json').then(function (cfg) {
