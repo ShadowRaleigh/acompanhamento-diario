@@ -4,7 +4,8 @@
 Uso: python3 scripts/gravar.py edicao.json
 
 A edição tem: data (AAAA-MM-DD), tipo ("manha" | "noite" | "avulso"), hora, tldr (lista),
-rodape, secoes (lista de {id, name, title, items, more, agenda, radar, week}).
+rodape, secoes (lista de {id, items, more, week}) e coletado_ate. O formato completo está em
+editorial/edicao.md.
 Cada item pode trazer "pub" (data de publicação da notícia). Notícia publicada no dia da
 edição ou na véspera fica na edição (é a janela normal entre dois briefings) e guarda o pub.
 Notícia mais antiga que isso vai para o arquivo do dia em que foi publicada, marcada com
@@ -21,7 +22,11 @@ from pathlib import Path
 
 RAIZ = Path(__file__).resolve().parent.parent
 DIAS = RAIZ / "data" / "dias"
-ORDEM = ["fundo", "mundo", "brasil", "jogos", "lancamentos", "tech", "ia", "portfolio", "fool", "acompanhar"]
+ORDEM = ["fundo", "mundo", "brasil", "jogos", "lancamentos", "tecnologia", "tech", "ia", "financas", "portfolio", "fool", "acompanhar"]
+NOMES = {"mundo": "Mundo", "brasil": "Brasil", "jogos": "Jogos", "tecnologia": "Tecnologia", "financas": "Finanças", "acompanhar": "Vale acompanhar"}
+SUBS = {"jogos": ("noticias", "lancamentos", "estudios", "desenvolvimento", "plataformas"),
+        "tecnologia": ("hardware", "software", "pesquisa", "ia"),
+        "financas": ("portfolio", "mercado", "fool")}
 DATA_RE = re.compile(r"^\d{4}-\d{2}-\d{2}$")
 TIPOS = ("manha", "noite", "avulso")
 
@@ -58,8 +63,8 @@ def secao(doc, modelo):
     for s in doc["secoes"]:
         if s["id"] == modelo["id"]:
             return s
-    s = {"id": modelo["id"], "name": modelo.get("name") or modelo["id"],
-         "title": modelo.get("title") or modelo.get("name") or modelo["id"], "items": []}
+    nome = modelo.get("name") or NOMES.get(modelo["id"]) or modelo["id"]
+    s = {"id": modelo["id"], "name": nome, "title": modelo.get("title") or nome, "items": []}
     doc["secoes"].append(s)
     return s
 
@@ -75,6 +80,14 @@ def validar_item(it, onde):
     for f in it.get("src", []):
         if not (isinstance(f, list) and len(f) >= 2 and str(f[1]).startswith(("http://", "https://"))):
             erro(onde + ": fonte inválida em " + it["t"] + ": " + json.dumps(f, ensure_ascii=False))
+    if "peso" in it and it["peso"] not in (1, 2):
+        erro(onde + ": peso tem que ser 1 (destaque) ou 2: " + it["t"])
+    if it.get("sub") and onde in SUBS and it["sub"] not in SUBS[onde]:
+        erro(onde + ": sub tem que ser um de " + ", ".join(SUBS[onde]) + ": " + it["t"])
+    if onde in SUBS and not it.get("sub"):
+        erro(onde + ": falta sub em " + it["t"])
+    if it.get("fio") and not re.match(r"^[a-z0-9]+(-[a-z0-9]+)*$", it["fio"]):
+        erro(onde + ": fio tem que ser um identificador como nvidia-10q: " + it["t"])
     if "pub" in it and not DATA_RE.match(str(it["pub"])):
         erro(onde + ": pub tem que ser AAAA-MM-DD: " + it["t"])
 
@@ -172,6 +185,10 @@ def main():
     (RAIZ / "data" / "index.json").write_text(
         json.dumps({"dias": dias, "atualizado": dia + " " + ed.get("hora", "")}, ensure_ascii=False) + "\n",
         encoding="utf-8")
+
+    if ed.get("coletado_ate"):
+        (RAIZ / "data" / "estado_resumo.json").write_text(
+            json.dumps({"coletado_ate": ed["coletado_ate"], "edicao": dia + " " + tipo}, ensure_ascii=False) + "\n", encoding="utf-8")
 
     print("OK %s %s: %d itens novos, %d atualizados, %d repetidos ignorados, %d gravados em outros dias, %d manchetes. Dias tocados: %s" % (
         dia, tipo, cont["novos"], cont["atualizados"], cont["repetidos"], cont["outros_dias"], cont["manchetes"],
