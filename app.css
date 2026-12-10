@@ -287,3 +287,9 @@ th:first-child,td:first-child{text-align:left}
 body.v-dia #meio{flex:4 1 440px}
 body.v-dia #direita{flex:5 1 440px}
 .lei h1,.lei .abre,.lei .txt,.lei ul,.pv,.cxs,.outros{max-width:none}
+
+/* dentro de cada painel o texto tem largura de leitura e fica no meio; o painel em si continua indo até a borda */
+.lei{max-width:780px;margin-left:auto;margin-right:auto}
+@media (min-width:781px){
+  body.v-dia #meio .abas,body.v-dia #meio .prog,body.v-dia #meio .blocos{padding-left:max(22px,calc((100% - 800px)/2));padding-right:max(22px,calc((100% - 800px)/2))}
+}
