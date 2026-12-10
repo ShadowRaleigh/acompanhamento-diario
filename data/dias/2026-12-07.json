@@ -108,6 +108,35 @@
       "Sandcastle em 15/12 e três datas para 2027.",
       "https://www.gamingonlinux.com/2026/12/heres-everything-from-the-wholesome-snack-2026-event/",
       "GamingOnLinux"
+     ],
+     [
+      "UK government ask for input on how they \"can best support\" game devs, \"including small and independent studios\", as part of freshly launched inquiry",
+      "Manchete não checada.",
+      "https://www.rockpapershotgun.com/uk-government-ask-for-input-on-how-they-can-best-support-game-devs-including-small-and-independent-studios-as-part-of-freshly-launched-inquiry",
+      "Rock Paper Shotgun"
+     ],
+     [
+      "More than 200 game studios have closed in the past four years, with 89% in North America and Europe",
+      "Manchete não checada.",
+      "https://www.gamesindustry.biz/more-than-200-studios-have-closed-in-the-past-four-years-with-89-in-north-america-and-europe",
+      "GamesIndustry.biz"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "tecnologia",
+   "name": "Tecnologia",
+   "title": "Tecnologia",
+   "items": [],
+   "more": {
+    "label": "Mais manchetes (não checadas)",
+    "rows": [
+     [
+      "OpenAI’s chief scientist: “We must establish a stopping point”",
+      "Jakub Pachocki, da OpenAI, defende coordenação entre laboratórios para desacelerar; lido só o início.",
+      "https://www.technologyreview.com/2026/12/07/1151253/openais-chief-scientist-we-must-establish-a-stopping-point",
+      "MIT Technology Review"
      ]
     ]
    }

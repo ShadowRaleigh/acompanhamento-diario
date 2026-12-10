@@ -80,6 +80,18 @@
       "Só agora virou notícia",
       "https://www.pcgamer.com/games/survival-crafting/pubg-creators-studio-quietly-filed-for-bankruptcy-and-ceased-operations-in-august/",
       "PC Gamer"
+     ],
+     [
+      "Portal 2 and other multiplayer Source 1 games affected by remote code execution exploit, with Portal 2's co-op disabled entirely for now",
+      "Falha de execução remota em jogos Source 1; manchete não checada.",
+      "https://www.rockpapershotgun.com/portal-2-and-other-multiplayer-source-1-games-affected-by-remote-code-execution-exploit-with-portal-2s-co-op-disabled-entirely-for-now",
+      "Rock Paper Shotgun"
+     ],
+     [
+      "Following Crusader Kings 3's AI controversy, devs of several other Paradox games like Stellaris, Victoria 3 and Afterworld detail how and why they're using it",
+      "Manchete não checada.",
+      "https://www.rockpapershotgun.com/following-crusader-king-3s-ai-controversy-devs-of-several-other-paradox-games-like-stellaris-victoria-3-and-afterworld-detail-how-and-why-theyre-using-it",
+      "Rock Paper Shotgun"
      ]
     ]
    },
@@ -98,6 +110,54 @@
      [
       "15/12",
       "Palworld 1.1 “Side by Side” (PC)."
+     ]
+    ]
+   }
+  },
+  {
+   "id": "tecnologia",
+   "name": "Tecnologia",
+   "title": "Tecnologia",
+   "items": [
+    {
+     "t": "Samsung teria subido o preço da DRAM em cerca de 20% no quarto trimestre",
+     "sub": "hardware",
+     "peso": 2,
+     "fio": "memoria-precos",
+     "pub": "2026-12-08",
+     "s": "Seria o quarto aumento trimestral seguido, puxado por HBM e memória de servidor, o que sustenta a receita das fabricantes de memória.",
+     "d": [
+      "Segundo o ETNews, citado pela TrendForce, os reajustes ficam entre 15% e mais de 20% e os contratos com grandes clientes já foram fechados.",
+      "Sequência do ano, pela mesma fonte: cerca de 100% no primeiro trimestre, 30% no segundo e 20% no terceiro.",
+      "A TrendForce calcula alta de 24,5% na receita global de DRAM no terceiro trimestre.",
+      "Micron subiu 11,12% em 09/12, segundo o e-mail diário do Fool; a CNBC atribui o movimento à expectativa de volta das recompras quando caem restrições ligadas ao CHIPS Act."
+     ],
+     "why": "Micron está na carteira e divulga balanço em 17/12; preço de contrato em alta é o principal motor do resultado dela. A edição de 09/12 registrava o contraste com a NAND à vista em queda.",
+     "next": "Balanço da Micron em 17/12.",
+     "gap": "A Samsung não confirmou os preços. A data do balanço da Micron vem da edição de 09/12.",
+     "flag": "fonte única",
+     "src": [
+      [
+       "TrendForce",
+       "https://www.trendforce.com/news/2026/12/08/news-samsung-reportedly-raises-4q-dram-prices-by-around-20-qoq-with-hbm-and-server-dram-leading-gains"
+      ],
+      [
+       "CNBC",
+       "https://www.cnbc.com/investingclub/2026/12/09/the-fed-comes-out-more-hawkish-plus-were-making-2-price-target-hikes.html"
+      ]
+     ],
+     "ed": "noite",
+     "add": "2026-12-10"
+    }
+   ],
+   "more": {
+    "label": "Mais manchetes (não checadas)",
+    "rows": [
+     [
+      "[News] U.S. Curbs Hit ASIC Firms as TSMC Reportedly Halts Certain China-Bound Shipments, 1Q27 Wafer Starts at Risk",
+      "TSMC teria suspendido embarques a clientes chineses de ASIC; matéria não lida.",
+      "https://www.trendforce.com/news/2026/12/08/news-new-u-s-curbs-hit-taiwans-asic-design-houses-as-tsmc-reportedly-pauses-chinese-shipments-wafer-starts-at-risk-in-1q27",
+      "TrendForce"
      ]
     ]
    }

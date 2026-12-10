@@ -1,0 +1,944 @@
+{
+ "data": "2026-12-10",
+ "edicoes": [
+  {
+   "tipo": "noite",
+   "hora": "19:32",
+   "tldr": [
+    "A Nvidia entregou o 10-Q atrasado revelando investigações da SEC, da Justiça e do Comércio e risco de multa por entregas em Taiwan, e Huang prometeu ao Congresso manter a propriedade dos sistemas vendidos a nuvens regionais; a ação caía 5,5% no fim da tarde e o modelo de receita da empresa pode mudar.",
+    "As bolsas americanas recuavam perto de 3% depois de o Fed subir os juros e projetar mais duas altas em 2027, com inflação de 3,7% em 12 meses; no Brasil o dólar fechou a R$ 5,78 e o Ibovespa caiu 1,5%, o que pesa sobre uma carteira concentrada em tecnologia.",
+    "A Nscale pausou as obras do data center em que a Anthropic se comprometeu com até US$ 45 bilhões por falta de financiamento, primeiro sinal concreto de aperto de dinheiro na infraestrutura de IA e motivo da queda das empresas de nuvem.",
+    "O Senado aprovou a PEC e o projeto do ajuste fiscal com economia cerca de R$ 20 bilhões menor, e os textos voltaram à Câmara para votação ainda na quinta; se passarem, big techs pagam 5% sobre a receita no Brasil e LCI e LCA perdem a isenção total.",
+    "Gadi Eisenkot virou primeiro-ministro de Israel por 58 a 50 e encerrou o ciclo de Netanyahu, o que troca o comando do país em meio às guerras em curso com um governo sem maioria.",
+    "The Game Awards começa às 21h30 de Brasília, já com o remake de KOTOR vazado, e a sexta traz Silksong: Sea of Sorrow e Path of Exile 2 1.0; os anúncios desta noite entram na edição da manhã."
+   ],
+   "rodape": "Não havia edição da manhã de 10/12 gravada, então esta noite cobre o que foi coletado desde as 5h25. O resultado das votações na Câmara e The Game Awards ficaram depois do fim da coleta (18h25); não foram feitas consultas extras na web nem a varredura das fontes oficiais dos estúdios, o coletor só traz cotação de parte da carteira e não houve novidade vista sobre o Godot 4.8. Os e-mails do Fool traziam chamadas promocionais para clicar, que foram ignoradas."
+  }
+ ],
+ "secoes": [
+  {
+   "id": "mundo",
+   "name": "Mundo",
+   "title": "Mundo",
+   "items": [
+    {
+     "t": "Israel: Eisenkot vence voto de confiança e substitui Netanyahu",
+     "peso": 1,
+     "fio": "israel-governo-eisenkot",
+     "pub": "2026-12-10",
+     "s": "O Knesset aprovou o novo governo por 58 a 50, com 12 abstenções, e encerrou o ciclo de Netanyahu, que agora lidera a oposição.",
+     "d": [
+      "Gadi Eisenkot, 66 anos, ex-chefe do Estado-Maior e líder do partido Yashar, tomou posse logo após a votação desta quinta, num parlamento de 120 cadeiras.",
+      "Gabinete anunciado: Avigdor Lieberman na Defesa, Yair Lapid nas Relações Exteriores e Yair Golan na Segurança Interna; Eisenkot acumula o Ministério do Interior.",
+      "Netanyahu somou 19 anos no cargo, o período mais longo do país, e responde a três processos por fraude, suborno e quebra de confiança. Antes do voto, prometeu trabalhar para derrubar o governo.",
+      "Segundo a France 24, as eleições de outubro não deram maioria a nenhum bloco; o governo novo é minoritário e reúne partidos de orientações diferentes.",
+      "No discurso, Eisenkot defendeu a união do país e condenou os ataques a cidadãos árabes de Israel."
+     ],
+     "next": "Primeiras decisões do gabinete sobre Gaza e sobre a guerra com o Irã, e a estabilidade de um governo aprovado sem maioria absoluta.",
+     "gap": "Os textos lidos não detalham o programa do governo nem a posição dele sobre as frentes militares.",
+     "src": [
+      [
+       "Al Jazeera",
+       "https://www.aljazeera.com/news/2026/12/10/israels-gadi-eisenkot-wins-confidence-vote-ousting-netanyahu-as-pm?traffic_source=rss"
+      ],
+      [
+       "France 24",
+       "https://www.france24.com/en/middle-east/20261210-benjamin-netanyahu-israel-s-longest-serving-prime-minister-ousted-by-newcomer"
+      ]
+     ],
+     "ed": "noite"
+    }
+   ],
+   "more": {
+    "label": "Mais manchetes (não checadas)",
+    "rows": [
+     [
+      "Trump says US will extend trade truce with China",
+      "Trégua comercial venceria em 10 de janeiro; matéria não lida.",
+      "https://www.aljazeera.com/news/2026/12/10/trump-says-us-will-extend-trade-truce-with-china?traffic_source=rss",
+      "Al Jazeera"
+     ],
+     [
+      "Putin’s year-end news conference: What are the key takeaways?",
+      "Coletiva anual de fim de ano; matéria não lida.",
+      "https://www.aljazeera.com/news/2026/12/10/putins-year-in-review-in-russia-what-are-the-key-takeaways?traffic_source=rss",
+      "Al Jazeera"
+     ],
+     [
+      "Kash Patel made unannounced trip to Moscow, the first by an FBI director since 2013",
+      "Primeira ida de um diretor do FBI a Moscou desde 2013, segundo o título; não lida.",
+      "https://www.france24.com/en/europe/20261210-kash-patel-made-unannounced-trip-to-moscow-the-first-by-an-fbi-director-since-2013",
+      "France 24"
+     ],
+     [
+      "Global temperatures exceed 2 degrees for first time on record",
+      "Marca atingida em novembro, segundo o resumo coletado; não lida.",
+      "https://www.aljazeera.com/news/2026/12/10/global-temperatures-exceed-2-degrees-for-first-time-on-record?traffic_source=rss",
+      "Al Jazeera"
+     ],
+     [
+      "North Korea spends second day launching ballistic missiles",
+      "Segundo dia seguido de testes; continua o item de 09/12.",
+      "https://www.aljazeera.com/news/2026/12/10/north-korea-spends-second-day-launching-ballistic-missiles?traffic_source=rss",
+      "Al Jazeera"
+     ],
+     [
+      "US Secretary of State Rubio calls for immediate 90-day ceasefire in Sudan",
+      "Pedido veio após os Emirados deixarem o grupo que media o conflito; não lida.",
+      "https://www.aljazeera.com/news/2026/12/10/us-secretary-of-state-rubio-calls-for-immediate-90-day-ceasefire-in-sudan?traffic_source=rss",
+      "Al Jazeera"
+     ],
+     [
+      "CENTCOM chief’s secret note shows how badly US got Iran war planning wrong",
+      "Nota do chefe do Comando Central sobre o planejamento da guerra; não lida.",
+      "https://www.aljazeera.com/news-analysis/2026/12/10/centcom-chiefs-secret-note-reveals-how-us-got-iran-war-planning-all-wrong?traffic_source=rss",
+      "Al Jazeera"
+     ],
+     [
+      "Elon Musk’s Starlink found in Iranian military hands, FRANCE 24 reveals",
+      "Apuração própria da France 24; não lida.",
+      "https://www.france24.com/en/tv-shows/truth-or-fake/20261210-iran-war-elon-musk-s-starlink-found-in-iranian-military-hands-france-24-reveals",
+      "France 24"
+     ],
+     [
+      "House passes bill that would ban lawmakers from buying stocks",
+      "Projeto veta compra de ações por congressistas; não lida.",
+      "https://www.npr.org/2026/12/09/nx-s1-6070728/congress-stock-trading-ban",
+      "NPR"
+     ],
+     [
+      "Ukrainian strike on Russian city of Taganrog kills 14, authorities say",
+      "Manchete não checada.",
+      "https://www.bbc.co.uk/news/articles/cme87k3j64w9o?at_campaign=rss&at_medium=RSS",
+      "BBC"
+     ],
+     [
+      "US government shutdown looms as Senate holds out for sweeping funding deal",
+      "Manchete não checada.",
+      "https://www.ft.com/content/f16b0234-29bb-4843-ba09-9f56c5de5822?syn-25a6b1a6=1",
+      "Financial Times"
+     ],
+     [
+      "Senators Vent Frustration With the Iran War and Those Running It",
+      "Manchete não checada.",
+      "https://www.nytimes.com/2026/12/10/us/politics/senate-hearing-iran-war.html",
+      "The New York Times"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "brasil",
+   "name": "Brasil",
+   "title": "Brasil",
+   "items": [
+    {
+     "t": "Ajuste fiscal: Senado aprova a PEC e o projeto de receitas, com economia menor; Câmara pauta a votação final",
+     "peso": 1,
+     "fio": "pacote-fiscal",
+     "pub": "2026-12-10",
+     "s": "Em menos de 24 horas a Câmara aprovou a taxação das big techs e o Senado votou as duas peças do pacote, mas as concessões reduziram o corte de gastos e os textos ainda dependiam dos deputados na noite desta quinta.",
+     "p": [
+      "O que aconteceu. Na noite de quarta (9), a Câmara aprovou o PL 6155/2026, a parte de receitas do pacote: cria a Cide-Digital, de 5% sobre a receita bruta que as grandes empresas de tecnologia obtêm no Brasil, eleva a CSLL dos bancos e passa a cobrar 5% de Imposto de Renda sobre títulos hoje isentos, como LCI e LCA. Os deputados derrubaram a liberação dos cigarros eletrônicos, que o relator havia incluído. Nesta quinta (10), o Senado aprovou a PEC 26/2026, a parte de despesas, por 68 a 7 e 66 a 8, e em seguida o próprio PL, com mudanças.",
+      "O que a PEC faz. Quando a dívida pública subir em relação ao PIB, o crescimento real das despesas fica limitado a 1,8% ao ano (o arcabouço atual permite até 2,5%) e disparam cortes: 30% no custeio fora de saúde e educação, 30% no Fundo Eleitoral, além de reduções em emendas e benefícios tributários. O governo fala em pelo menos R$ 78 bilhões por ano. Segundo o JOTA, a negociação tirou cerca de R$ 20 bilhões dessa conta: o corte de emendas caiu de R$ 17,2 bilhões para R$ 5,7 bilhões, o trecho sobre o Fundeb saiu (R$ 7,5 bilhões) e o Fundo Partidário foi poupado.",
+      "O que mudou no PL. Os senadores ampliaram a lista de empresas que o Executivo pode proteger da Cide-Digital, com redução de 75% para quem prestar “serviços essenciais”; restringiram ao crédito rural a conversão de perdas bancárias em crédito tributário; e incluíram os Fiagros na alíquota de 5%. O impacto estimado caiu de R$ 18 bilhões para R$ 17,5 bilhões, de acordo com o JOTA. Por ter sido alterado, o texto voltou à Câmara.",
+      "O que falta e o que muda. Para votar a PEC direto no plenário, sem comissões, a Câmara a apensou à PEC 287/2016, a reforma da Previdência do governo Temer. As duas votações estavam previstas para a noite de quinta. O mercado leu o resultado como pacote desidratado e muito apoiado em arrecadação: o Ibovespa caiu 1,51% e o dólar subiu 1,68%. Se confirmado, o pacote se soma à primeira etapa, já sancionada (Lei Complementar 239/2026), que o governo estima em R$ 56 bilhões para 2027."
+     ],
+     "d": [
+      "Placar da PEC no Senado: 68 a 7 no primeiro turno e 66 a 8 no segundo; houve votos da oposição depois do acordo.",
+      "Cide-Digital: 5% sobre a receita bruta de grandes empresas de tecnologia no Brasil; o Senado abriu redução de 75% para “serviços essenciais”.",
+      "LCI, LCA, CRI, CRA, LIG e agora Fiagros: 5% de Imposto de Renda. Uma medida provisória com cobrança parecida caiu no Congresso em 2025.",
+      "O governo estima impacto de mais de R$ 640 bilhões entre 2027 e 2030 somando as medidas, segundo a Agência Câmara."
+     ],
+     "why": "A Cide-Digital pode alcançar empresas da sua carteira com operação no Brasil, como Alphabet, Microsoft, Amazon e Mercado Livre, a depender do critério de porte, e também lojas digitais de jogos; os 5% sobre LCI e LCA mexem na renda fixa hoje isenta.",
+     "next": "Resultado das votações da PEC e do PL na Câmara, previstas para a noite de 10/12; depois, promulgação e sanção. Orçamento de 2027 previsto para 17/12.",
+     "gap": "A coleta terminou às 18h25 e não traz o resultado da Câmara. Não foi verificado quais empresas entram no critério de “grande empresa de tecnologia” nem se lojas de jogos são alcançadas. O Seu Dinheiro fala em perda de R$ 13 bilhões na PEC, número diferente do JOTA; a matéria não foi lida.",
+     "src": [
+      [
+       "Agência Brasil",
+       "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/senado-aprova-pec-do-ajuste-fiscal-texto-segue-para-camara"
+      ],
+      [
+       "JOTA",
+       "https://www.jota.info/legislativo/senado-aprova-pec-do-ajuste-fiscal-e-texto-sera-votado-ainda-nesta-quinta-na-camara"
+      ],
+      [
+       "JOTA",
+       "https://www.jota.info/legislativo/senado-aprova-pl-do-ajuste-fiscal-que-volta-a-camara-veja-o-que-mudou"
+      ],
+      [
+       "Câmara dos Deputados",
+       "https://www.camara.leg.br/noticias/1328054-camara-aprova-projeto-do-ajuste-fiscal-que-taxa-big-techs-e-rejeita-liberacao-de-cigarros-eletronicos",
+       "primária"
+      ],
+      [
+       "Câmara dos Deputados",
+       "https://www.camara.leg.br/noticias/1328430-chega-a-camara-a-proposta-de-emenda-constitucional-do-novo-ajuste-fiscal",
+       "primária"
+      ],
+      [
+       "InfoMoney",
+       "https://www.infomoney.com.br/politica/camara-recorre-a-atalho-e-vai-usar-pec-de-temer-para-acelerar-ajuste-fiscal"
+      ],
+      [
+       "InfoMoney",
+       "https://www.infomoney.com.br/mercados/ibovespa-queda-101226-bc-cauteloso-e-ajustes-em-medidas-fiscais-inflacao-eua"
+      ]
+     ],
+     "ed": "noite"
+    },
+    {
+     "t": "Senado manda à sanção a regulação do streaming e fixa a CBS de 2027 em 10,5%",
+     "peso": 2,
+     "pub": "2026-12-09",
+     "s": "Plataformas de vídeo passam a ter cota de conteúdo nacional e contribuição de até 3% do faturamento; a alíquota de referência do novo tributo federal sobre consumo ficou abaixo do cálculo do TCU.",
+     "d": [
+      "Streaming (PL 2.331/2022): vale para vídeo sob demanda, TV linear pela internet e plataformas de compartilhamento como YouTube e TikTok, mesmo com sede no exterior.",
+      "Condecine nova: progressiva de zero a 3% do faturamento bruto no Brasil para streaming e TV por internet, e até 0,8% para plataformas de compartilhamento; isenção abaixo de R$ 4,8 milhões por ano.",
+      "Ficam fora jornalismo, esportes ao vivo, jogos eletrônicos, conteúdo religioso, videoaulas e vídeos amadores não remunerados. Sancionada a lei, as empresas terão 180 dias para se credenciar na Ancine.",
+      "CBS: 10,5% como alíquota de referência em 2027, aprovada em votação simbólica e sem necessidade de sanção; o TCU havia calculado 11,3%. O relator, Eduardo Braga, diz que a média efetiva fica perto de 7,1%.",
+      "A CBS substitui PIS, Cofins e parte do IPI."
+     ],
+     "why": "Jogos eletrônicos ficaram expressamente fora da regra do streaming. A CBS passa a valer em 2027 para bens e serviços em geral; vale acompanhar como chega a software e jogos vendidos no país.",
+     "next": "Sanção do projeto do streaming e promulgação da resolução da CBS.",
+     "gap": "Não foi lida a regra de cota de conteúdo nacional em detalhe nem a regulamentação da CBS para serviços digitais.",
+     "src": [
+      [
+       "Senado Federal",
+       "https://www12.senado.leg.br/noticias/materias/2026/12/09/senado-aprova-regulacao-do-streaming-que-vai-a-sancao",
+       "primária"
+      ],
+      [
+       "Agência Brasil",
+       "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/reforma-tributaria-senado-aprova-cbs-de-105-para-2027"
+      ],
+      [
+       "JOTA",
+       "https://www.jota.info/coberturas-especiais/pulso-da-reforma/senado-aprova-aliquota-de-105-para-a-cbs-em-2027"
+      ]
+     ],
+     "ed": "noite"
+    }
+   ],
+   "more": {
+    "label": "Mais manchetes (não checadas)",
+    "rows": [
+     [
+      "Após reeleição, Lula e Geraldo Alckmin são diplomados pelo TSE",
+      "Manchete não checada.",
+      "https://g1.globo.com/politica/noticia/2026/12/10/apos-reeleicao-lula-e-geraldo-alckmin-sao-diplomados-pelo-tse.ghtml",
+      "G1"
+     ],
+     [
+      "Saiba como votou cada senador nos 2 turnos da PEC do pacote fiscal",
+      "Manchete não checada.",
+      "https://www.poder360.com.br/poder-congresso/saiba-como-votou-cada-senador-nos-2-turnos-da-pec-do-pacote-fiscal",
+      "Poder360"
+     ],
+     [
+      "Ministério da Fazenda confirma permanência de chefes da Receita Federal e da PGFN na gestão Trabuco",
+      "Manchete não checada.",
+      "https://g1.globo.com/politica/noticia/2026/12/10/ministerio-da-fazenda-confirma-permanencia-de-chefes-da-receita-federal-e-da-pgfn-na-gestao-trabuco.ghtml",
+      "G1"
+     ],
+     [
+      "Governo federal prorroga desoneração de gasolina e etanol para o fim do ano",
+      "Manchete não checada.",
+      "https://www.poder360.com.br/poder-economia/governo-federal-prorroga-desoneracao-de-gasolina-e-etanol-para-o-fim-do-ano",
+      "Poder360"
+     ],
+     [
+      "Einstein confirma segundo ataque hacker em 2 meses",
+      "Manchete não checada.",
+      "https://www.poder360.com.br/poder-saude/einstein-confirma-segundo-ataque-hacker-em-2-meses",
+      "Poder360"
+     ],
+     [
+      "Comissão Mista de Orçamento aprova Lei de Diretrizes Orçamentárias de 2027",
+      "LDO de 2027 passou na comissão mista; matéria não lida.",
+      "https://www.camara.leg.br/noticias/1327882-comissao-mista-de-orcamento-aprova-lei-de-diretrizes-orcamentarias-de-2027",
+      "Câmara dos Deputados"
+     ],
+     [
+      "Regulação da IA deve ficar para 2027, avalia Reginaldo Lopes em debate sobre indústria",
+      "Avaliação do deputado em debate; matéria não lida.",
+      "https://www.jota.info/coberturas-especiais/regulacao-da-inteligencia-artificial/regulacao-da-ia-deve-ficar-para-2027-avalia-reginaldo-lopes-em-debate-sobre-industria",
+      "JOTA"
+     ],
+     [
+      "PF entrega relatório com informações complementares de ministros do STF e caso Master",
+      "Caso Master; matéria não lida.",
+      "https://www.jota.info/stf/do-supremo/pf-entrega-relatorio-com-informacoes-complementares-de-ministros-do-stf-e-caso-master",
+      "JOTA"
+     ],
+     [
+      "Dino pede que Fachin paute julgamento que discute implementação da escala 5×2",
+      "Escala 5×2 no STF; matéria não lida.",
+      "https://www.jota.info/trabalho/dino-pede-que-fachin-paute-julgamento-que-discute-implementacao-da-escala-5x2",
+      "JOTA"
+     ],
+     [
+      "Fachin arquiva inquérito contra Bolsonaro sobre vazamento de investigação sigilosa",
+      "Matéria não lida.",
+      "https://www.jota.info/stf/do-supremo/fachin-arquiva-inquerito-contra-bolsonaro-sobre-vazamento-de-investigacao-sigilosa",
+      "JOTA"
+     ],
+     [
+      "Lei de renegociação de dívidas rurais é sancionada com vetos",
+      "Vetos ainda serão analisados pelo Congresso; matéria não lida.",
+      "https://www.camara.leg.br/noticias/1327300-lei-de-renegociacao-de-dividas-rurais-e-sancionada-com-vetos",
+      "Câmara dos Deputados"
+     ],
+     [
+      "PF faz operação contra servidor do STF suspeito de lavar dinheiro de venda de sentenças no STJ",
+      "Matéria não lida.",
+      "https://www.jota.info/stf/do-supremo/pf-faz-operacao-contra-servidor-do-stf-suspeito-de-lavar-dinheiro-de-venda-de-sentencas-no-stj",
+      "JOTA"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "jogos",
+   "name": "Jogos",
+   "title": "Jogos",
+   "items": [
+    {
+     "t": "The Game Awards começa às 21h30 de Brasília; trailer do remake de KOTOR vaza antes",
+     "sub": "noticias",
+     "peso": 1,
+     "fio": "tga-2026",
+     "pub": "2026-12-10",
+     "s": "A cerimônia desta quinta deve concentrar os anúncios do fim do ano, e uma página da Microsoft Store já adiantou que o remake de Knights of the Old Republic segue vivo e fora da exclusividade do PS5.",
+     "d": [
+      "Horário: 16h30 em Los Angeles, 21h30 em Brasília, com transmissão em YouTube e Twitch, segundo a PC Gamer. A edição de 08/12 registrava divergência de horário entre as fontes.",
+      "KOTOR Remake: a página apareceu e foi retirada da Microsoft Store com trailer e imagens. O texto credita a Saber Interactive, em parceria com a Lucasfilm Games, e diz que o protagonista terá voz pela primeira vez.",
+      "A listagem cita Xbox Series, PC e nuvem e, segundo a VGC, indica Game Pass. O jogo foi anunciado em 2021 como exclusivo temporário de PS5, então com a Aspyr.",
+      "Outros vazamentos aparecem só em manchetes não lidas: imagens de um suposto Injustice 3 e trailers de jogos de marcas da Disney registrados antes do evento."
+     ],
+     "why": "É a principal vitrine de anúncios e datas do ano; o que sair hoje alimenta o calendário de lançamentos de 2027.",
+     "next": "Vencedores e anúncios entram na edição da manhã de 11/12.",
+     "gap": "Nada foi confirmado pela Saber, pela Lucasfilm ou pela Microsoft; plataformas e Game Pass vêm só da página vazada. A lista de indicados não foi relida.",
+     "flag": "não confirmado",
+     "src": [
+      [
+       "PC Gamer",
+       "https://www.pcgamer.com/gaming-industry/events-conferences/what-time-is-the-game-awards-2026"
+      ],
+      [
+       "Gematsu",
+       "https://www.gematsu.com/2026/12/star-wars-knights-of-the-old-republic-remake-microsoft-store-page-appears-with-trailer-screenshots"
+      ],
+      [
+       "VGC",
+       "https://www.videogameschronicle.com/news/star-wars-kotor-remake-trailer-leaks-ahead-of-the-game-awards-appears-to-be-coming-to-xbox-game-pass"
+      ]
+     ],
+     "ed": "noite"
+    },
+    {
+     "t": "Sexta tem Silksong: Sea of Sorrow e a versão 1.0 de Path of Exile 2",
+     "sub": "lancamentos",
+     "peso": 2,
+     "fio": "silksong-sea-of-sorrow",
+     "pub": "2026-12-10",
+     "s": "A expansão gratuita da Team Cherry sai em 11/12 ainda sem horário oficial, e Path of Exile 2 deixa o acesso antecipado às 16h de Brasília, já gratuito.",
+     "d": [
+      "Sea of Sorrow: a PC Gamer estima 12h de Brasília (7h no Pacífico), com base no padrão dos lançamentos anteriores da Team Cherry. É estimativa, não anúncio.",
+      "Por ser atualização gratuita, não há página própria na Steam nem pré-download.",
+      "Path of Exile 2 1.0: servidores abrem ao mesmo tempo no mundo todo, às 11h do Pacífico (16h de Brasília), com uma liga nova.",
+      "Pré-download só no cliente próprio de PC; na Steam o download começa na abertura e ocupa cerca de 150 GB."
+     ],
+     "why": "A Team Cherry está na sua lista de estúdios; Path of Exile 2 entra pela regra de jogo como serviço só em atualização grande.",
+     "next": "11/12: Silksong por volta de 12h (estimado) e Path of Exile 2 às 16h, horário de Brasília.",
+     "gap": "Horário da Silksong sem confirmação da Team Cherry; os horários de Path of Exile 2 vêm da PC Gamer, não foram conferidos no site do jogo.",
+     "src": [
+      [
+       "PC Gamer",
+       "https://www.pcgamer.com/games/action/silksong-sea-of-sorrow-release-date-launch-time"
+      ],
+      [
+       "PC Gamer",
+       "https://www.pcgamer.com/games/rpg/path-of-exile-2-launch-times"
+      ]
+     ],
+     "ed": "noite"
+    },
+    {
+     "t": "ESA pede ao Congresso dos EUA crédito tributário para o desenvolvimento de jogos",
+     "sub": "plataformas",
+     "peso": 2,
+     "pub": "2026-12-10",
+     "s": "A associação do setor quer pegar carona no incentivo a cinema e TV que avança na Câmara americana, com o argumento de manter empregos de desenvolvimento no país.",
+     "d": [
+      "A carta aberta do presidente da ESA, Stanley Pierre-Louis, foi enviada à comissão de Ways and Means da Câmara.",
+      "A comissão discutia nesta quinta o projeto bipartidário de incentivo a cinema, TV e entretenimento, que ganhou velocidade depois de Trump defendê-lo em novembro.",
+      "O pedido é por um incentivo semelhante ao do audiovisual; a carta usa as adaptações de Fallout, The Last of Us, Sonic e Mario como exemplo do peso cultural e econômico dos jogos."
+     ],
+     "why": "É regulação de jogos nos EUA: um crédito federal mudaria o custo de produzir lá e a disputa com países que já subsidiam estúdios.",
+     "next": "Tramitação do projeto do audiovisual antes da troca de legislatura, em janeiro.",
+     "gap": "A carta da ESA não foi lida na fonte; não há sinal, no texto lido, de que os jogos tenham sido incluídos no projeto.",
+     "flag": "fonte única",
+     "src": [
+      [
+       "Game Developer",
+       "https://www.gamedeveloper.com/business/the-esa-seeks-a-u-s-video-game-tax-credit"
+      ]
+     ],
+     "ed": "noite"
+    },
+    {
+     "t": "Valve libera o SteamOS 3.9.8 no canal estável",
+     "sub": "plataformas",
+     "peso": 2,
+     "pub": "2026-12-10",
+     "s": "A atualização melhora o ritmo de quadros com o limitador de taxa ligado e corrige uma série de falhas; a próxima versão grande é a 3.10.",
+     "d": [
+      "Ritmo de quadros mais regular com o limitador, com e sem VRR, e menos quadros perdidos por despertar lento da CPU em telas de taxa fixa.",
+      "Correções: cores saturadas demais em saída HDR10, jogos rodando abaixo da taxa em telas de 240 Hz ou mais, tela verde no Remote Play com placas Nvidia e bibliotecas LD_PRELOAD quebrando no gamescope.",
+      "Vem depois do 3.9.5, de outubro; o 3.10 teve prévia em novembro."
+     ],
+     "why": "Valve é prioridade na sua lista, e o SteamOS é plataforma de teste relevante para quem desenvolve pensando em Steam Deck e Linux.",
+     "gap": "Notas de versão vistas só pelo GamingOnLinux, não no site da Valve.",
+     "flag": "fonte única",
+     "src": [
+      [
+       "GamingOnLinux",
+       "https://www.gamingonlinux.com/2026/12/steamos-3-9-8-out-now-bringing-frame-timing-improvements"
+      ]
+     ],
+     "ed": "noite"
+    }
+   ],
+   "more": {
+    "label": "Mais manchetes (não checadas)",
+    "rows": [
+     [
+      "GTA 6 Online reportedly won't come until summer 2027 at the earliest, unlike GTA 5 and Red Dead Redemption 2's quick turnarounds",
+      "Rumor em manchete não checada.",
+      "https://www.eurogamer.net/gta-6-online-summer-2027",
+      "Eurogamer"
+     ],
+     [
+      "After half a decade in the making, the antitrust lawsuit against Valve over their alleged Steam monopoly is getting put to trial next year",
+      "Continua o item de 08/12; manchete não checada.",
+      "https://www.rockpapershotgun.com/after-half-a-decade-in-the-making-the-antitrust-lawsuit-against-valve-over-their-alleged-steam-monopoly-is-getting-put-to-trial-next-year",
+      "Rock Paper Shotgun"
+     ],
+     [
+      "Tencent injects Ubisoft with a near-$500 million shot in the arm",
+      "Tencent amplia participação na subsidiária da Ubisoft; matéria não lida.",
+      "https://www.gamedeveloper.com/business/tencent-infuses-ubisoft-with-nearly-500-million",
+      "Game Developer"
+     ],
+     [
+      "Control Resonant gets a free demo on Steam, plus a major update that adds photo mode and 'Story mode' difficulty",
+      "Atualização 1.5 e demo na Steam; matéria não lida.",
+      "https://www.pcgamer.com/games/action/control-resonant-gets-a-free-demo-on-steam-plus-a-major-update-that-adds-photo-mode-and-story-mode-difficulty",
+      "PC Gamer"
+     ],
+     [
+      "PlayStation Studios CTO warns that ballooning game budgets are becoming 'dangerous' for the industry",
+      "Matéria não lida.",
+      "https://www.pcgamer.com/software/ai/playstation-studios-cto-warns-that-ballooning-game-budgets-are-becoming-dangerous-for-the-industry",
+      "PC Gamer"
+     ],
+     [
+      "NVIDIA Reflex 2 released with THE FINALS as the first supported game",
+      "Reflex 2 estreia em The Finals; matéria não lida.",
+      "https://www.gamingonlinux.com/2026/12/nvidia-reflex-2-released-with-the-finals-as-the-first-supported-game",
+      "GamingOnLinux"
+     ],
+     [
+      "Arkheron devs kick off a last-ditch effort to save the game after player numbers spike following closure announcement",
+      "Continua o item de 08/12 sobre a Bonfire; matéria não lida.",
+      "https://www.pcgamer.com/games/action/arkheron-devs-kick-off-a-last-ditch-effort-to-save-the-game-after-player-numbers-spike-following-closure-announcement",
+      "PC Gamer"
+     ],
+     [
+      "Iraq bans Grand Theft Auto VI over ‘harmful’ content",
+      "Multa de até US$ 20 mil a lojistas, segundo o resumo; matéria não lida.",
+      "https://www.aljazeera.com/news/2026/12/10/iraq-bans-grand-theft-auto-vi?traffic_source=rss",
+      "Al Jazeera"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "tecnologia",
+   "name": "Tecnologia",
+   "title": "Tecnologia",
+   "items": [
+    {
+     "t": "Nscale pausa as obras do data center em que a Anthropic prometeu gastar até US$ 45 bilhões",
+     "sub": "ia",
+     "peso": 1,
+     "fio": "nscale-anthropic",
+     "pub": "2026-12-10",
+     "s": "Sem financiamento fechado, a empresa britânica começou a desmobilizar o campus Monarch, na Virgínia Ocidental; é o sinal mais concreto até aqui de que o dinheiro para infraestrutura de IA ficou escasso.",
+     "d": [
+      "A Nscale anunciou uma redução gradual dos trabalhos, com pausa temporária enquanto resolve o financiamento. Diz esperar fechar o dinheiro novo no primeiro trimestre de 2027.",
+      "O Monarch foi planejado para 8 GW até 2031. Cerca de um terço da capacidade inicial, de 1,38 GW, iria para a Anthropic, que se comprometeu a gastar até US$ 45 bilhões em aluguel de computação ali até 2033.",
+      "A Nscale é apoiada pela Nvidia, que vinha servindo de garantia em negócios do tipo e agora revê essa prática. No 10-Q, a Nvidia diz que parceiros de nuvem enfrentam atrasos para captar recursos, conseguir terreno e energia e concluir obras.",
+      "A abertura de capital da Nscale, antes prevista para novembro, ficou para 2027.",
+      "Reação: CoreWeave caía 5% e Nebius 9% durante o pregão, segundo a CNBC; o Motley Fool registrava a Anthropic em queda de 1,9% no meio do dia."
+     ],
+     "why": "Anthropic e Nvidia estão na carteira, e EMCOR, Comfort Systems, Sterling, Forgent, Prysmian e Corning dependem do ritmo de construção de data centers. A pausa não cancela o contrato, mas põe em dúvida o cronograma de capacidade.",
+     "next": "Fechamento do financiamento da Nscale, prometido para o 1T27, e qualquer comentário da Anthropic sobre capacidade alternativa.",
+     "gap": "Não há posicionamento da Anthropic nos textos lidos. Manchetes não lidas do Financial Times falam em possível venda do terreno; não foi verificado.",
+     "src": [
+      [
+       "TechCrunch",
+       "https://techcrunch.com/2026/12/10/nscales-anthropic-data-center-on-hold-as-nvidias-austerity-bites"
+      ],
+      [
+       "Motley Fool",
+       "https://www.fool.com/investing/2026/12/10/nscale-is-pausing-construction-of-a-data-center-that-anthropic-had-committed-usd45-billion-to-rent-compute-from-is-this-the-first-major-crack-in-the-ai-trade"
+      ],
+      [
+       "CNBC",
+       "https://www.cnbc.com/2026/12/10/the-stock-at-the-center-of-the-ai-collapse-is-cracking-options-traders-are-pouncing.html"
+      ]
+     ],
+     "ed": "noite"
+    },
+    {
+     "t": "Dario Amodei é a Pessoa do Ano da revista Time",
+     "sub": "ia",
+     "peso": 2,
+     "pub": "2026-12-10",
+     "s": "A escolha do presidente da Anthropic surpreendeu os mercados de previsão, que na véspera davam mais de 90% para o prefeito de Nova York.",
+     "d": [
+      "A Time anunciou a capa na manhã de quinta e descreve Amodei como um rosto da tecnologia que deve remodelar o mundo.",
+      "Em Kalshi e Polymarket, Amodei tinha menos de 10% meia hora antes do anúncio. Na quarta, as apostas em Zohran Mamdani saltaram de cerca de 30% para mais de 90% em vinte minutos, atribuídas a boatos de vazamento; capas que circularam eram falsas.",
+      "Uma fonte da Polymarket disse à CNBC que a revisão interna não achou nada suspeito nas negociações."
+     ],
+     "why": "É visibilidade para a Anthropic, que está na carteira, sem efeito direto sobre resultados.",
+     "flag": "fonte única",
+     "src": [
+      [
+       "CNBC",
+       "https://www.cnbc.com/2026/12/10/time-person-year-dario-amodei-prediction-markets.html"
+      ]
+     ],
+     "ed": "noite"
+    },
+    {
+     "t": "Controles de exportação de chips travam na Câmara dos EUA; ASML alerta para efeitos colaterais",
+     "sub": "hardware",
+     "peso": 2,
+     "fio": "chips-export-ndaa",
+     "pub": "2026-12-10",
+     "s": "A lei anual de defesa, que carrega três projetos contra a venda de chips e máquinas à China, não avançou na votação de quinta e pode morrer com a legislatura.",
+     "d": [
+      "A NDAA embute o MATCH Act, o AI Overwatch Act e o Chip Security Act. A Câmara não conseguiu avançar o texto, e no Senado a votação do pacote que o incluía falhou na quarta.",
+      "AI Overwatch: proíbe por ao menos 18 meses a exportação de chips da classe Blackwell à China; chips inferiores, como o H200, ficariam limitados a 50% do volume vendido a clientes americanos, e as licenças iriam ao Congresso 15 dias antes da aprovação.",
+      "MATCH: veta a venda de máquinas de litografia DUV à China e exige licença para manutenção de equipamentos lá.",
+      "A ASML disse à Bloomberg temer consequências não intencionais para a cadeia de semicondutores; autoridades holandesas prometem resistir às restrições, segundo o Tom's Hardware.",
+      "Se nada for aprovado até o fim deste Congresso, a tramitação recomeça em janeiro, sob maiorias democratas."
+     ],
+     "why": "ASML, Nvidia e AMD estão na carteira: o texto mexe na receita chinesa das três. O travamento adia o risco, não o elimina.",
+     "next": "Tentativa de acordo sobre a NDAA nos últimos dias da legislatura.",
+     "gap": "Os textos dos projetos não foram lidos; os detalhes vêm de TrendForce e Tom's Hardware, que citam Reuters, Bloomberg e ChosunBiz.",
+     "src": [
+      [
+       "CNBC",
+       "https://www.cnbc.com/2026/12/10/congress-tries-to-squeeze-chip-export-controls-through-year-end-logjam.html"
+      ],
+      [
+       "TrendForce",
+       "https://www.trendforce.com/news/2026/12/10/news-u-s-ndaa-heads-for-house-vote-eyes-18-month-blackwell-ban-on-china-and-tighter-curbs-on-asml"
+      ],
+      [
+       "Tom's Hardware",
+       "https://www.tomshardware.com/tech-industry/policy/asml-warns-of-unintended-consequences-if-us-passes-tighter-export-controls-proposed-rules-threaten-16-percent-of-companys-revenue-from-china"
+      ]
+     ],
+     "ed": "noite"
+    }
+   ],
+   "more": {
+    "label": "Mais manchetes (não checadas)",
+    "rows": [
+     [
+      "Critical Windows vulnerability is under mass exploitation by dozens of adversaries",
+      "Manchete não checada.",
+      "https://arstechnica.com/security/2026/12/critical-windows-vulnerability-is-under-mass-exploitation-by-dozens-of-adversaries",
+      "Ars Technica"
+     ],
+     [
+      "Unsealed texts show Alice Huang’s alleged role in smuggling Nvidia chips to China",
+      "Caso Nvidia; manchete não checada.",
+      "https://arstechnica.com/tech-policy/2026/12/unsealed-texts-show-alice-huangs-alleged-role-in-smuggling-nvidia-chips-to-china",
+      "Ars Technica"
+     ],
+     [
+      "Google will spin up quantum computer at MIT in 2028",
+      "Manchete não checada.",
+      "https://arstechnica.com/gadgets/2026/12/google-will-spin-up-quantum-computer-at-mit-in-2028",
+      "Ars Technica"
+     ],
+     [
+      "Open weight models have caught up with Anthropic Mythos, which was supposed to be the end of cybersecurity",
+      "Matéria não lida.",
+      "https://www.theregister.com/ai-and-ml/2026/12/10/open-weight-models-have-caught-up-with-anthropic-mythos-which-was-supposed-to-be-the-end-of-cybersecurity/5315745",
+      "The Register"
+     ],
+     [
+      "$107 million lawsuit claims Anthropic CEO Dario Amodei admitted to authorizing torrented music for use training AI",
+      "Processo de US$ 107 milhões contra a Anthropic; matéria não lida.",
+      "https://www.tomshardware.com/tech-industry/artificial-intelligence/lawsuit-claims-anthropic-ceo-dario-amodei-admitted-to-authorizing-torrented-music-for-use-training-ai-being-sued-for-usd107-million-over-700-works-identified-as-torrented-with-a-further-20-000-allegedly-illegally-used-for-ai-training",
+      "Tom's Hardware"
+     ],
+     [
+      "Senator Hawley introduces a data center moratorium bill, the first from a Republican",
+      "Primeiro projeto republicano de moratória de data centers; matéria não lida.",
+      "https://techcrunch.com/2026/12/09/senator-hawley-introduces-a-data-center-moratorium-bill-the-first-from-a-republican",
+      "TechCrunch"
+     ],
+     [
+      "Intel VP seems to confirm upcoming Nova Lake's compute tiles will use the latest 18A-P process – not long to wait now, folks",
+      "Nova Lake usaria o processo 18A-P; matéria não lida.",
+      "https://www.pcgamer.com/hardware/processors/intel-vp-seems-to-confirm-upcoming-nova-lakes-compute-tiles-will-use-the-latest-18a-p-process-not-long-to-wait-now-folks",
+      "PC Gamer"
+     ],
+     [
+      "Linux 7.5 To Introduce Initial Support For Apple M4 Pro/Max, M5 MacBook Air/Pro",
+      "Matéria não lida.",
+      "https://www.phoronix.com/news/Linux-7.5-Apple-DT-M4-M5",
+      "Phoronix"
+     ],
+     [
+      "Red Hat & IBM Report Finding More Than 1,000 Novel Vulnerabilities With AI",
+      "Matéria não lida.",
+      "https://www.phoronix.com/news/Red-Hat-1K-Plus-Vulnerabilities",
+      "Phoronix"
+     ],
+     [
+      "SpaceX wins 7-2 zoning vote for $50 billion, 6-gigawatt Colossus 3 AI data center in Arizona despite huge public opposition",
+      "Data center de 6 GW no Arizona; matéria não lida.",
+      "https://www.tomshardware.com/tech-industry/data-centers/spacex-wins-vote-for-controversial-usd50-billion-6-gigawatt-colossus-3-ai-data-center-in-arizona-despite-huge-public-opposition-residents-boo-approval-after-nearly-10-hour-hearing-which-saw-concerns-raised-over-water-power-and-wildlife",
+      "Tom's Hardware"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "financas",
+   "name": "Finanças",
+   "title": "Finanças",
+   "items": [
+    {
+     "t": "Nvidia entrega o 10-Q atrasado, revela investigações e Huang promete mudar a venda de chips fora dos EUA",
+     "sub": "portfolio",
+     "peso": 1,
+     "fio": "nvidia-10q",
+     "pub": "2026-12-10",
+     "s": "O relatório saiu na quarta com aviso de multas possivelmente relevantes; na quinta, em sessão fechada na Câmara, Huang pediu desculpas e disse que a Nvidia passará a manter a propriedade dos sistemas usados por nuvens regionais.",
+     "p": [
+      "O que aconteceu. A Nvidia protocolou na quarta (9) o 10-Q do terceiro trimestre, que havia atrasado por fragilidades nos controles internos. O documento informa que SEC, Departamento de Justiça, Departamento de Comércio e autoridades estaduais investigam a relação da empresa com clientes, entre eles a Megaspeed, o cumprimento das regras de exportação, os relacionamentos e atos do presidente Jensen Huang e decisões do conselho. Em um 8-K separado, a empresa fixou o salário de Huang em US$ 1 por ano até o fim do ano fiscal de 2028, sem bônus em dinheiro e sem novas ações no ciclo de março de 2027. Ao renunciar em 11 de novembro, ele perdeu ações ainda não liberadas que a Nvidia avalia em cerca de US$ 189 milhões. Quatro executivos, entre eles a diretora financeira Colette Kress, receberão US$ 15 milhões em ações cada.",
+      "Os números e os riscos. Pela sede dos clientes diretos, a receita do trimestre veio 62,9% dos EUA (US$ 72,9 bilhões), 26,2% de Taiwan (US$ 30,3 bilhões) e 9,5% de China e Hong Kong (US$ 11,05 bilhões), segundo a TrendForce. A empresa confirma que parou de enviar o H200 à China, não busca licença para o sucessor e lançou US$ 400 milhões em perdas com estoque e compromissos do chip. Também revisa entregas de produtos controlados a um cliente em Taiwan: se concluir que houve violação, vai se autodenunciar, e considera multas “razoavelmente possíveis” e potencialmente relevantes, sem estimar valor. A seção de fatores de risco passou de 6 para cerca de 14 páginas.",
+      "O histórico. Huang renunciou em 11 de novembro depois de violar o código de conduta e a política de conflito de interesses; o conselho citou falta de franqueza sobre relacionamentos, um deles com uma ex-executiva da Megaspeed que autoridades americanas ligam à inteligência chinesa. Ele foi reconduzido em menos de duas semanas, segundo a NPR após pressão da Casa Branca. Até quarta, a ação acumulava queda de 44% desde o recorde de outubro, nas contas da CNBC.",
+      "O que muda. Nesta quinta (10), na terceira ida ao Congresso no mês, Huang disse ao Comitê de Inteligência da Câmara que o caso foi um erro pessoal grave e uma falha de julgamento em segurança, inclusive no cuidado com seus aparelhos. Anunciou um modelo novo para nuvens regionais fora dos EUA: em vez de vender chips, a Nvidia fornecerá sistemas completos, manterá a propriedade deles por toda a vida útil, rastreará o uso com um software que chama de Fleet Intelligence e exigirá a lista de clientes finais. É uma ruptura com o modelo de vender componentes a fabricantes de servidores, e troca receita de venda por ativos no balanço da própria Nvidia."
+     ],
+     "d": [
+      "NVDA a US$ 125,53, queda de 5,49% no dia, na leitura do coletor às 18h18 de Brasília.",
+      "Investigações citadas no 10-Q: SEC, Justiça, Comércio e autoridades estaduais. O Breakfast News do Fool acrescenta uma intimação de grande júri de dezembro de 2025 sobre a Megaspeed.",
+      "Receita por região no trimestre: EUA 62,9%, Taiwan 26,2%, China e Hong Kong 9,5%.",
+      "Huang: salário de US$ 1 até o ano fiscal de 2028 e cerca de US$ 189 milhões em ações perdidas na renúncia; a CNBC estima valor menor, perto de US$ 141 milhões, por outro critério.",
+      "O Tom's Hardware relata que o documento admite que a liderança não seguiu a política de comunicar relacionamentos pessoais e que denúncias internas foram ignoradas."
+     ],
+     "why": "NVDA está na carteira. Há três riscos novos e mensuráveis: multa por exportação ainda sem valor, perda de vendas por auditoria mais dura de clientes e um modelo de negócio que passa a exigir mais capital.",
+     "next": "Desfecho da NDAA, que traz controles de exportação, antes do fim da legislatura; eventual autodenúncia sobre as entregas em Taiwan; detalhes financeiros do modelo de propriedade dos sistemas.",
+     "gap": "O 10-Q, o 8-K e o depoimento não foram lidos na fonte, só pelas reportagens. A sessão foi fechada: o que se conhece é o texto preparado. Não há estimativa do impacto do novo modelo em receita e margem.",
+     "src": [
+      [
+       "CNBC",
+       "https://www.cnbc.com/2026/12/09/nvidia-files-delayed-10-q-after-jensen-huang-return.html"
+      ],
+      [
+       "CNBC",
+       "https://www.cnbc.com/2026/12/10/nvidia-jensen-huang-capitol-hill-classified.html"
+      ],
+      [
+       "NPR",
+       "https://www.npr.org/2026/12/10/nx-s1-6070743/nvidia-jensen-huang-house-intelligence-hearing"
+      ],
+      [
+       "TrendForce",
+       "https://www.trendforce.com/news/2026/12/10/news-nvidias-delayed-10-q-h200-china-shipments-halted-successor-licenses-not-being-pursued-key-takeaways"
+      ],
+      [
+       "Tom's Hardware",
+       "https://www.tomshardware.com/tech-industry/policy/nvidia-warns-it-may-face-export-control-fines-over-shipments-to-taiwan-customer-company-vows-to-self-report-any-violations-says-penalties-reasonably-possible-and-could-be-material"
+      ],
+      [
+       "CNBC",
+       "https://www.cnbc.com/2026/12/10/nvidia-huang-pay-cut.html"
+      ],
+      [
+       "Tom's Hardware",
+       "https://www.tomshardware.com/tech-industry/policy/nvidia-admits-company-didnt-follow-policy-reporting-relationships-as-ajay-puri-marriage-to-supermicro-executive-scrutinized-company-has-delayed-its-quarterly-filing-over-material-weaknesses-in-its-internal-control-over-financial-reporting"
+      ]
+     ],
+     "ed": "noite"
+    },
+    {
+     "t": "Bolsas dos EUA caem perto de 3% com Fed mais duro e pausa da Nscale; dólar vai a R$ 5,78",
+     "sub": "mercado",
+     "peso": 1,
+     "fio": "fed-copom-dez",
+     "pub": "2026-12-10",
+     "s": "A alta de juros com promessa de mais duas em 2027, a inflação ainda em 3,7% e o susto no financiamento de data centers derrubaram tecnologia; no Brasil pesou também o pacote fiscal desidratado.",
+     "d": [
+      "Fed, quarta (9): alta unânime de 0,25 ponto, para 4% a 4,25%, e projeções com ao menos duas altas em 2027. O presidente Kevin Warsh disse que a atividade cresce em ritmo forte e a inflação segue alta demais.",
+      "CPI de novembro, quinta (10): −0,1% no mês e 3,7% em 12 meses; núcleo de +0,2% e 2,9%. Tudo em linha com o consenso. Energia caiu 4,6% e alimentos subiram 0,5%.",
+      "Apostas: entre 76% e 80% de chance de nova alta em janeiro, pelo FedWatch.",
+      "Leitura do coletor às 18h18 de Brasília: SPY −2,94% e QQQ −3,29%. Da carteira: Intel −7,47%, AMD −6,95%, Nvidia −5,49%, Alphabet −3,74%, Microsoft −3,58%, Amazon −2,98%, Walmart −1,26%, Tesla −0,36%.",
+      "Brasil: o Copom manteve a Selic em 13,75% na quarta, falando em “serenidade e cautela” e sem se comprometer com cortes. Na quinta, o dólar fechou a R$ 5,7820 (+1,68%) e o Ibovespa caiu 1,51%, a 165.566 pontos.",
+      "O índice DXY subiu cerca de 1%, para o maior nível desde março de 2025, segundo o Money Times."
+     ],
+     "why": "A carteira é concentrada em tecnologia e semicondutores, os mais sensíveis a juros longos e ao humor com IA. O dólar mais alto compensa em reais parte da queda das posições nos EUA.",
+     "next": "IPCA de novembro na sexta (11), às 9h; decisão do Fed em janeiro.",
+     "gap": "O coletor só traz parte da carteira; faltam Micron, ASML, Anthropic, Rocket Lab e outras. Os comunicados do Fed e do Copom não foram lidos na fonte.",
+     "src": [
+      [
+       "CNBC",
+       "https://www.cnbc.com/2026/12/10/cpi-inflation-report-november-2026.html"
+      ],
+      [
+       "CNBC",
+       "https://www.cnbc.com/investingclub/2026/12/09/the-fed-comes-out-more-hawkish-plus-were-making-2-price-target-hikes.html"
+      ],
+      [
+       "Money Times",
+       "https://www.moneytimes.com.br/dolar-10-12-26-lils"
+      ],
+      [
+       "InfoMoney",
+       "https://www.infomoney.com.br/mercados/ibovespa-queda-101226-bc-cauteloso-e-ajustes-em-medidas-fiscais-inflacao-eua"
+      ],
+      [
+       "Seu Dinheiro",
+       "https://www.seudinheiro.com/2026/economia/copom-mantem-taxa-selic-em-1375-na-ultima-reuniao-de-2026-mlim"
+      ],
+      [
+       "CNBC",
+       "https://www.cnbc.com/2026/12/10/the-stock-at-the-center-of-the-ai-collapse-is-cracking-options-traders-are-pouncing.html"
+      ],
+      [
+       "France 24",
+       "https://www.france24.com/en/federal-reserve-defies-trump-with-second-rate-hike"
+      ]
+     ],
+     "ed": "noite"
+    },
+    {
+     "t": "Bitcoin volta a cair e liquidações de posições compradas chegam a quase US$ 10 bilhões no trimestre",
+     "sub": "portfolio",
+     "peso": 2,
+     "fio": "bitcoin-quantico",
+     "pub": "2026-12-10",
+     "s": "A alta de juros nos EUA devolveu o repique da véspera, enquanto o medo de que a IA acelere a quebra de criptografia segue pesando sobre o preço.",
+     "d": [
+      "BTC a US$ 47.230, queda de 6,35%, na leitura do coletor às 18h18 de Brasília.",
+      "A CNBC registra mínima recente abaixo de US$ 41 mil, nível que não se via desde janeiro de 2024, depois de uma queda de cerca de 50% em um mês.",
+      "Liquidações de posições compradas em futuros: US$ 9,97 bilhões no trimestre até 10/12, segundo maior valor da série do The Block; só dezembro soma US$ 3,46 bilhões.",
+      "A CryptoQuant estima que a migração do Bitcoin para assinaturas resistentes a computação quântica pode tomar 2027 inteiro ou mais; os desenvolvedores querem propostas redigidas até o fim de janeiro, e 83 empresas do setor firmaram compromisso conjunto.",
+      "A GameStop encerrou a tesouraria em bitcoin com venda de US$ 329 milhões, segundo o mesmo boletim."
+     ],
+     "why": "Bitcoin está na carteira; o risco deixou de ser só de juros e passou a incluir um cronograma técnico de migração que ainda não existe.",
+     "next": "Propostas de assinaturas pós-quânticas até o fim de janeiro.",
+     "gap": "O relatório de pesquisadores do Google sobre o risco quântico, citado pela CNBC, não foi lido.",
+     "src": [
+      [
+       "CNBC",
+       "https://www.cnbc.com/2026/12/10/bitcoin-price-cryptocurrency-investing.html"
+      ],
+      [
+       "The Block",
+       "https://www.theblock.co/news/markets/2026-12-10-bitcoin-long-liquidations-near-10-billion-q4-second-highest-on-record-454274"
+      ],
+      [
+       "The Block",
+       "https://www.theblock.co/newsletters/the-daily/2026-12-10-cryptoquant-bitcoin-quantum-upgrade-2027-or-longer-83-crypto-firms-post-quantum-security-more-news-453114"
+      ]
+     ],
+     "ed": "noite"
+    },
+    {
+     "t": "Fool: Stock Advisor manda vender quatro ações e troca duas “Foundational Stocks”, com Anthropic no lugar de DoorDash e Garmin no de Nvidia",
+     "sub": "fool",
+     "peso": 2,
+     "pub": "2026-12-10",
+     "flag": "opinião do Fool",
+     "s": "Chegaram três e-mails desde a última edição: a revisão trimestral do Stock Advisor, o Breakfast News de quinta e o resumo diário de quarta, que não traz recomendação nova para os seus ativos.",
+     "d": [
+      "Stock Advisor (10/12, 15h24): a revisão da “Penalty Box” recomenda vender CVS Health, Lululemon, Match Group e RH. Instacart e Roblox entram na lista de observação; CarMax sai dela e volta a ser compra para o serviço.",
+      "Foundational Stocks de dezembro: Anthropic entra no lugar de DoorDash e Garmin no lugar de Nvidia. O Fool ressalva que a saída da lista não é sugestão de venda e que as duas seguem como recomendações ativas.",
+      "Breakfast News (10/12, 9h32): Jason Moser aposta que Tesla e SpaceX voltam a negociar e fecham a fusão em 2027, antes do fim da primavera americana, a um preço por ação da Tesla abaixo de US$ 420; o argumento é que a maioria dos acionistas veria ganho em juntar a IA da SpaceX com robotáxis e robôs.",
+      "No mesmo e-mail: o 10-Q da Nvidia amplia o risco jurídico; a Broadcom elevou a projeção de receita de IA para US$ 125 bilhões no ano fiscal de 2027; a Adobe caiu 5% por medo de disrupção da IA.",
+      "Resumo diário (09/12, 20h59): sem recomendação nova para os ativos acompanhados. Maiores movimentos do dia 09/12: Micron +11,12%, Synopsys +8,94%, Forgent +8,89%, Sterling +6,06% e Cloudflare −7,02%."
+     ],
+     "why": "Nenhuma das quatro vendas está na sua lista. Anthropic, Nvidia e Tesla estão: a mudança na lista de base e a tese da fusão são opinião do Fool, não fato novo das empresas.",
+     "gap": "Só os e-mails foram lidos; os artigos pagos não foram abertos. Trechos promocionais dos e-mails, com chamadas para clicar, foram ignorados.",
+     "ed": "noite"
+    }
+   ],
+   "more": {
+    "label": "Mais manchetes (não checadas)",
+    "rows": [
+     [
+      "Stocks Fall as Nscale Highlights AI Funding Strain: Markets Wrap",
+      "Manchete não checada.",
+      "https://www.bloomberg.com/news/articles/2026-12-09/stock-market-today-dow-s-p-live-updates",
+      "Bloomberg"
+     ],
+     [
+      "Nscale board considers selling off flagship West Virginia site",
+      "Manchete não checada.",
+      "https://www.ft.com/content/96aabc48-589f-44c3-8452-8213f2cddba3?syn-25a6b1a6=1",
+      "Financial Times"
+     ],
+     [
+      "Nvidia proposes renting its chips to foreign customers to limit smuggling",
+      "Manchete não checada.",
+      "https://www.ft.com/content/bf8e3cbe-e96a-4705-a0e2-2f7e47912252?syn-25a6b1a6=1",
+      "Financial Times"
+     ],
+     [
+      "Big US Bank Stocks Fall Into Bear Market as Fed Hikes Loom",
+      "Manchete não checada.",
+      "https://www.bloomberg.com/news/articles/2026-12-10/big-us-bank-stocks-on-track-for-bear-market-after-cpi-fed-hike",
+      "Bloomberg"
+     ],
+     [
+      "Caterpillar’s stock weighs down the Dow and shows that AI pressures extend far beyond tech",
+      "Manchete não checada.",
+      "https://www.marketwatch.com/story/caterpillars-stock-weighs-down-the-dow-and-shows-that-ai-pressures-now-extend-far-beyond-tech-64977bc6?mod=mw_rss_topstories",
+      "MarketWatch"
+     ],
+     [
+      "Amazon taps Eric Schmidt’s Relativity Space to launch next-gen internet satellites",
+      "Mais de 70 lançamentos a partir de 2028 para os satélites Leo; lida, não virou item.",
+      "https://www.cnbc.com/2026/12/10/amazon-relativity-space-leo-launches.html",
+      "CNBC"
+     ],
+     [
+      "Rocket Lab Is Big Enough for the S&P 500. Here's the 1 Rule Keeping Its Stock Out.",
+      "Análise do Fool: a regra de lucro mantém a RKLB fora do índice; lida, não virou item.",
+      "https://www.fool.com/investing/2026/12/10/rocket-lab-is-big-enough-for-the-s-and-p-500-here-s-the-1-rule-keeping-its-stock-out",
+      "Motley Fool"
+     ],
+     [
+      "TSMC’s November sales jump as AI chip demand stays strong",
+      "Matéria não lida.",
+      "https://www.cnbc.com/2026/12/10/tsmcs-trade-surge-november.html",
+      "CNBC"
+     ],
+     [
+      "DeepSeek deve fazer IPO na China em fevereiro do ano que vem e busca valuation de US$ 250 bilhões; veja números da empresa",
+      "Matéria não lida.",
+      "https://www.seudinheiro.com/2026/internacional/deepseek-entra-na-lista-dos-ipos-de-ia-e-busca-valuation-de-us-250-bilhoes-na-china-diz-jornal",
+      "Seu Dinheiro"
+     ],
+     [
+      "House passes bill to ban Chinese vehicles in the U.S. through at least 2042",
+      "Matéria não lida.",
+      "https://www.cnbc.com/2026/12/09/connected-vehicle-security-act-china-cars.html",
+      "CNBC"
+     ],
+     [
+      "EU institutions reach digital euro deal, paving way for 2027 pilot",
+      "Piloto previsto para 2027; matéria não lida.",
+      "https://www.theblock.co/news/regulation/2026-12-10-eu-digital-euro-deal-453187",
+      "The Block"
+     ],
+     [
+      "IBM sees $30 billion in annual quantum revenue potential within a decade",
+      "Matéria não lida.",
+      "https://www.cnbc.com/2026/12/10/ibm-quantum-revenue-projection.html",
+      "CNBC"
+     ]
+    ]
+   },
+   "week": [
+    [
+     "Sex 11/12",
+     "IPCA de novembro e IBC-Br de outubro, 9h. Silksong: Sea of Sorrow (horário estimado 12h) e Path of Exile 2 1.0 (16h)."
+    ],
+    [
+     "Seg 14/12",
+     "Silver Palace e Lumines Arise VR, pelo calendário de lançamentos."
+    ],
+    [
+     "Ter 15/12",
+     "HEICO divulga o 4T fiscal após o fechamento (data não conferida no RI). Palworld 1.1."
+    ],
+    [
+     "Qua 16/12",
+     "Teleconferência da HEICO (data não conferida no RI)."
+    ],
+    [
+     "Qui 17/12",
+     "Balanço da Micron. Orçamento de 2027 previsto no Congresso. The Precinct no Switch 2."
+    ]
+   ]
+  },
+  {
+   "id": "acompanhar",
+   "name": "Vale acompanhar",
+   "title": "Vale acompanhar",
+   "items": [
+    {
+     "t": "Pacote fiscal: votação final na Câmara",
+     "fio": "pacote-fiscal",
+     "pub": "2026-12-10",
+     "s": "O Senado aprovou a PEC e o projeto de receitas com mudanças; faltava a palavra dos deputados na noite de quinta.",
+     "next": "Resultado das votações de 10/12 e Orçamento de 2027 em 17/12.",
+     "ed": "noite"
+    },
+    {
+     "t": "Nvidia: multas, NDAA e o novo modelo de vendas",
+     "fio": "nvidia-10q",
+     "pub": "2026-12-10",
+     "s": "O 10-Q saiu, mas abriu frentes novas: revisão das entregas em Taiwan, três órgãos federais investigando e a promessa de manter a propriedade dos sistemas no exterior.",
+     "next": "Destino dos controles de exportação na lei de defesa antes do fim da legislatura.",
+     "ed": "noite"
+    },
+    {
+     "t": "Financiamento de data centers de IA depois da Nscale",
+     "fio": "nscale-anthropic",
+     "pub": "2026-12-10",
+     "s": "A pausa no campus Monarch testa se o aperto é de uma empresa ou do setor.",
+     "next": "Financiamento da Nscale no 1T27 e posição da Anthropic.",
+     "ed": "noite"
+    },
+    {
+     "t": "The Game Awards 2026",
+     "fio": "tga-2026",
+     "pub": "2026-12-10",
+     "s": "A cerimônia começou depois do fechamento desta edição.",
+     "next": "Vencedores e anúncios na edição da manhã de 11/12.",
+     "ed": "noite"
+    },
+    {
+     "t": "Juros: IPCA na sexta e Fed em janeiro",
+     "fio": "fed-copom-dez",
+     "pub": "2026-12-10",
+     "s": "O Fed sinalizou mais altas e o Copom não se comprometeu com cortes; o mercado dá perto de 80% para nova alta americana em janeiro.",
+     "next": "IPCA de novembro em 11/12, 9h.",
+     "ed": "noite"
+    },
+    {
+     "t": "Bitcoin e a migração pós-quântica",
+     "fio": "bitcoin-quantico",
+     "pub": "2026-12-10",
+     "s": "O preço segue pressionado pelo temor de quebra de criptografia; ainda não há proposta técnica fechada.",
+     "next": "Rascunho das propostas de assinatura até o fim de janeiro.",
+     "ed": "noite"
+    }
+   ]
+  }
+ ]
+}

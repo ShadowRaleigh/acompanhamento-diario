@@ -127,7 +127,11 @@
    "historico": [],
    "visto_em": "2026-12-09",
    "tipo": "evento",
-   "atualizado": "2026-12-09"
+   "atualizado": "2026-12-10",
+   "fonte": [
+    "PC Gamer",
+    "https://www.pcgamer.com/gaming-industry/events-conferences/what-time-is-the-game-awards-2026"
+   ]
   },
   "hollow-knight-silksong-sea-of-sorrow": {
    "nome": "Hollow Knight: Silksong - Sea of Sorrow",
@@ -143,7 +147,7 @@
     "https://steamdb.com/en/home/silksong-sea-of-sorrow-december-11"
    ],
    "acompanhado": true,
-   "atualizado": "2026-12-09"
+   "atualizado": "2026-12-10"
   },
   "path-of-exile-2-1-0": {
    "nome": "Path of Exile 2 1.0",
@@ -152,16 +156,15 @@
    "visto_em": "2026-12-09",
    "tipo": "atualizacao",
    "plataformas": [
-    "PS5",
-    "Xbox Series",
     "PC"
    ],
-   "atualizado": "2026-12-09",
+   "atualizado": "2026-12-10",
    "estudio": "Grinding Gear Games",
    "fonte": [
-    "GamingOnLinux",
-    "https://www.gamingonlinux.com/2026/11/path-of-exile-2-releases-december-11-with-a-huge-update-it-goes-free-to-play/"
-   ]
+    "PC Gamer",
+    "https://www.pcgamer.com/games/rpg/path-of-exile-2-launch-times"
+   ],
+   "genero": "RPG de ação"
   },
   "lumines-arise-vr": {
    "nome": "Lumines Arise VR",
@@ -287,6 +290,22 @@
    ],
    "atualizado": "2026-12-09"
   },
+  "raiden-fighters-remix-collection": {
+   "nome": "Raiden Fighters Remix Collection",
+   "data": "2026-12-24",
+   "historico": [],
+   "visto_em": "2026-12-10",
+   "tipo": "jogo",
+   "plataformas": [
+    "PC"
+   ],
+   "genero": "tiro",
+   "fonte": [
+    "Gematsu",
+    "https://www.gematsu.com/2026/12/raiden-fighters-remix-collection-coming-to-pc-on-december-24"
+   ],
+   "atualizado": "2026-12-10"
+  },
   "ill": {
    "nome": "ILL",
    "data": "2027",
@@ -315,6 +334,22 @@
    "visto_em": "2026-12-09",
    "porte": "AAA",
    "atualizado": "2026-12-09"
+  },
+  "salt-and-sacrilege": {
+   "nome": "Salt and Sacrilege",
+   "data": "2027",
+   "historico": [],
+   "visto_em": "2026-12-10",
+   "tipo": "jogo",
+   "plataformas": [
+    "PS5"
+   ],
+   "confirmada": true,
+   "fonte": [
+    "PlayStation Blog",
+    "https://blog.playstation.com/2026/12/09/salt-and-sacrilege-announced-coming-to-ps5-next-year"
+   ],
+   "atualizado": "2026-12-10"
   },
   "the-witcher-3-songs-of-the-past": {
    "nome": "The Witcher 3: Songs of the Past",
@@ -382,6 +417,19 @@
    ],
    "atualizado": "2026-12-09"
   },
+  "rollercoaster-tycoon-wonderworks": {
+   "nome": "RollerCoaster Tycoon Wonderworks",
+   "data": "2027-01-21",
+   "historico": [],
+   "visto_em": "2026-12-10",
+   "tipo": "jogo",
+   "genero": "simulação",
+   "fonte": [
+    "GamingOnLinux",
+    "https://www.gamingonlinux.com/2026/12/rollercoaster-tycoon-wonderworks-arrives-january-21-2027"
+   ],
+   "atualizado": "2026-12-10"
+  },
   "come-to-my-party": {
    "nome": "Come to my Party!",
    "data": "2027-01-28",
@@ -407,6 +455,22 @@
    ],
    "atualizado": "2026-12-09"
   },
+  "dungeons-of-dusk": {
+   "nome": "Dungeons of DUSK",
+   "data": "2027-02",
+   "historico": [],
+   "visto_em": "2026-12-10",
+   "tipo": "jogo",
+   "plataformas": [
+    "PC"
+   ],
+   "genero": "RPG",
+   "fonte": [
+    "Gematsu",
+    "https://www.gematsu.com/2026/12/dungeons-of-dusk-launches-in-early-access-for-pc-in-february-2027"
+   ],
+   "atualizado": "2026-12-10"
+  },
   "little-sheep-valley": {
    "nome": "Little Sheep Valley",
    "data": "2027-02-04",
@@ -417,6 +481,18 @@
     "https://www.gamingonlinux.com/2026/12/heres-everything-from-the-wholesome-snack-2026-event/"
    ],
    "atualizado": "2026-12-09"
+  },
+  "rizz-dungeon-skeleton-key-to-my-heart": {
+   "nome": "Rizz Dungeon: Skeleton Key to My Heart",
+   "data": "2027-02-09",
+   "historico": [],
+   "visto_em": "2026-12-10",
+   "tipo": "jogo",
+   "fonte": [
+    "Gematsu",
+    "https://www.gematsu.com/2026/12/rizz-dungeon-skeleton-key-to-my-heart-launches-february-9-2027"
+   ],
+   "atualizado": "2026-12-10"
   },
   "fable": {
    "nome": "Fable",
@@ -459,6 +535,24 @@
    ],
    "atualizado": "2026-12-09"
   },
+  "design-conjure": {
+   "nome": "Design & Conjure",
+   "data": "2027-04-23",
+   "historico": [],
+   "visto_em": "2026-12-10",
+   "tipo": "jogo",
+   "plataformas": [
+    "PS5",
+    "Xbox Series",
+    "Switch",
+    "PC"
+   ],
+   "fonte": [
+    "Gematsu",
+    "https://www.gematsu.com/2026/12/cozy-magic-decorating-game-design-conjure-launches-april-23-2027-for-ps5-xbox-series-switch-and-pc"
+   ],
+   "atualizado": "2026-12-10"
+  },
   "corpse-party-ii-darkness-distortion": {
    "nome": "Corpse Party II: Darkness Distortion",
    "data": "2027-07-22",
@@ -499,6 +593,25 @@
    "historico": [],
    "visto_em": "2026-12-09",
    "atualizado": "2026-12-09"
+  },
+  "star-wars-knights-of-the-old-republic-remake": {
+   "nome": "Star Wars: Knights of the Old Republic Remake",
+   "data": "",
+   "historico": [],
+   "visto_em": "2026-12-10",
+   "tipo": "jogo",
+   "plataformas": [
+    "Xbox Series",
+    "PC"
+   ],
+   "estudio": "Saber Interactive",
+   "genero": "RPG",
+   "porte": "AAA",
+   "fonte": [
+    "Gematsu",
+    "https://www.gematsu.com/2026/12/star-wars-knights-of-the-old-republic-remake-microsoft-store-page-appears-with-trailer-screenshots"
+   ],
+   "atualizado": "2026-12-10"
   },
   "total-war-warhammer-40-000": {
    "nome": "Total War: Warhammer 40,000",
