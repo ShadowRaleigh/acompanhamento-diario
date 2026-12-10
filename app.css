@@ -280,3 +280,19 @@ th:first-child,td:first-child{text-align:left}
   .pg-h .segs{flex:0 1 auto}
   th,td{padding:8px 8px}
 }
+
+/* telas largas: a página para de esticar e as três colunas dividem uma largura fixa */
+:root{--larg:1720px;--borda:max(24px,calc((100vw - var(--larg))/2))}
+#topo{padding-left:var(--borda);padding-right:var(--borda)}
+#regua{margin-left:-10px}
+#corpo{width:100%;max-width:calc(var(--larg) + 48px);margin:0 auto;padding:0 24px}
+#lado{padding-left:0;padding-right:16px;width:228px}
+#secoes{margin-left:-10px}
+body.v-dia #meio{flex:1 1 520px;max-width:780px}
+body.v-dia #direita{flex:1 1 520px}
+.lei{max-width:660px}
+@media (max-width:780px){
+  #corpo{padding:0}
+  #lado{padding-left:16px;width:100%}
+  #regua{margin-left:0}
+}

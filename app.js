@@ -128,7 +128,7 @@ function temDia(d) { return S.dias.indexOf(d) >= 0; }
 function rotuloTema(it) {
   var t = TEMA_NOME[it.tema] || it.tema, s = '';
   (SUBS[it.tema] || []).forEach(function (x) { if (x[0] === it.sub) s = x[1]; });
-  return s ? t + ', ' + s.toLowerCase().replace('ia', 'IA').replace('motley fool', 'Motley Fool') : t;
+  return s ? t + ', ' + (s === 'IA' || s === 'Motley Fool' ? s : s.toLowerCase()) : t;
 }
 function ehPrimaria(it) { return (it.src || []).some(function (f) { return f[2]; }); }
 
@@ -413,7 +413,13 @@ function paineis() {
 }
 function proximosDias(doc) {
   var hoje = hojeISO(), mapa = {}, saida = [];
-  function poe(d, txt) { if (d >= hoje && d <= soma(hoje, 10)) (mapa[d] = mapa[d] || []).push(txt); }
+  function poe(d, txt, nome) {
+    if (d < hoje || d > soma(hoje, 10)) return;
+    var l = mapa[d] = mapa[d] || [];
+    /* jogo que a agenda da edição já cita não entra de novo */
+    if (nome && l.some(function (x) { return norm(x).indexOf(norm(nome).split(/[:(-]/)[0].trim()) >= 0; })) return;
+    l.push(txt);
+  }
   if (doc) (doc.secoes || []).forEach(function (sec) {
     (sec.week || []).forEach(function (r) {
       var m = /(\d{2})\/(\d{2})/.exec(r[0]); if (!m) return;
@@ -422,7 +428,7 @@ function proximosDias(doc) {
       poe(d, r[1]);
     });
   });
-  if (S.lanc) Object.keys(S.lanc.jogos).forEach(function (k) { var j = S.lanc.jogos[k]; if ((j.data || '').length === 10) poe(j.data, j.nome + '.'); });
+  if (S.lanc) Object.keys(S.lanc.jogos).forEach(function (k) { var j = S.lanc.jogos[k]; if ((j.data || '').length === 10) poe(j.data, j.nome + '.', j.nome); });
   Object.keys(mapa).sort().slice(0, 5).forEach(function (d) { var D = dt(d); var l = mapa[d]; saida.push([WD[D.getDay()] + ' ' + D.getDate(), l.slice(0, 3).join(' ') + (l.length > 3 ? ' E mais ' + (l.length - 3) + '.' : '')]); });
   return saida;
 }
