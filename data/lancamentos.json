@@ -308,12 +308,107 @@
    ],
    "atualizado": "2026-12-10"
   },
+  "armored-core-prisoner-s-vigil": {
+   "nome": "Armored Core: Prisoner's Vigil",
+   "data": "2027",
+   "historico": [],
+   "visto_em": "2026-12-11",
+   "tipo": "jogo",
+   "plataformas": [
+    "PS5",
+    "Xbox Series",
+    "PC"
+   ],
+   "estudio": "FromSoftware",
+   "genero": "Ação / mecha",
+   "porte": "AAA",
+   "confirmada": false,
+   "fonte": [
+    "VGC",
+    "https://www.videogameschronicle.com/news/fromsoftware-reveals-its-next-game-armored-core-prisoners-vigil/"
+   ],
+   "acompanhado": true,
+   "atualizado": "2026-12-11"
+  },
+  "crossfire-that-s-no-moon": {
+   "nome": "Crossfire (That's No Moon)",
+   "data": "2027",
+   "historico": [],
+   "visto_em": "2026-12-11",
+   "tipo": "jogo",
+   "estudio": "That's No Moon",
+   "genero": "Tiro",
+   "confirmada": false,
+   "fonte": [
+    "PC Gamer",
+    "https://www.pcgamer.com/gaming-industry/live/news/the-game-awards-2026-live-coverage/"
+   ],
+   "atualizado": "2026-12-11"
+  },
+  "cyberpunk-night-city-stories": {
+   "nome": "Cyberpunk: Night City Stories",
+   "data": "2027",
+   "historico": [],
+   "visto_em": "2026-12-11",
+   "tipo": "evento",
+   "estudio": "CD Projekt RED",
+   "genero": "Série animada · Netflix",
+   "confirmada": false,
+   "fonte": [
+    "PC Gamer",
+    "https://www.pcgamer.com/gaming-industry/live/news/the-game-awards-2026-live-coverage/"
+   ],
+   "acompanhado": true,
+   "atualizado": "2026-12-11"
+  },
   "ill": {
    "nome": "ILL",
    "data": "2027",
    "historico": [],
    "visto_em": "2026-12-09",
    "atualizado": "2026-12-09"
+  },
+  "judas": {
+   "nome": "Judas",
+   "data": "2027",
+   "historico": [],
+   "visto_em": "2026-12-11",
+   "tipo": "jogo",
+   "estudio": "Ghost Story Games",
+   "genero": "Tiro / RPG",
+   "porte": "AA",
+   "confirmada": false,
+   "fonte": [
+    "PC Gamer",
+    "https://www.pcgamer.com/gaming-industry/live/news/the-game-awards-2026-live-coverage/"
+   ],
+   "atualizado": "2026-12-11"
+  },
+  "lost-order": {
+   "nome": "Lost Order",
+   "data": "2027",
+   "historico": [],
+   "visto_em": "2026-12-11",
+   "tipo": "jogo",
+   "confirmada": false,
+   "fonte": [
+    "PC Gamer",
+    "https://www.pcgamer.com/gaming-industry/live/news/the-game-awards-2026-live-coverage/"
+   ],
+   "atualizado": "2026-12-11"
+  },
+  "lufona-lior-s-nocturne": {
+   "nome": "Lufona: Lior's Nocturne",
+   "data": "2027",
+   "historico": [],
+   "visto_em": "2026-12-11",
+   "tipo": "jogo",
+   "confirmada": false,
+   "fonte": [
+    "PC Gamer",
+    "https://www.pcgamer.com/gaming-industry/live/news/the-game-awards-2026-live-coverage/"
+   ],
+   "atualizado": "2026-12-11"
   },
   "marvel-s-iron-man": {
    "nome": "Marvel's Iron Man",
@@ -329,13 +424,84 @@
    "porte": "AAA",
    "atualizado": "2026-12-09"
   },
+  "monster-hunter-wilds-ascendance": {
+   "nome": "Monster Hunter Wilds: Ascendance",
+   "data": "2027",
+   "historico": [],
+   "visto_em": "2026-12-11",
+   "tipo": "atualizacao",
+   "plataformas": [
+    "PS5",
+    "Xbox Series",
+    "PC"
+   ],
+   "estudio": "Capcom",
+   "publisher": "Capcom",
+   "genero": "Ação",
+   "confirmada": false,
+   "fonte": [
+    "PC Gamer",
+    "https://www.pcgamer.com/gaming-industry/live/news/the-game-awards-2026-live-coverage/"
+   ],
+   "atualizado": "2026-12-11"
+  },
+  "nakwon-last-paradise": {
+   "nome": "Nakwon: Last Paradise",
+   "data": "2027",
+   "historico": [],
+   "visto_em": "2026-12-11",
+   "tipo": "jogo",
+   "confirmada": false,
+   "fonte": [
+    "PC Gamer",
+    "https://www.pcgamer.com/gaming-industry/live/news/the-game-awards-2026-live-coverage/"
+   ],
+   "atualizado": "2026-12-11"
+  },
+  "resident-evil-requiem-anniversary-edition": {
+   "nome": "Resident Evil Requiem Anniversary Edition",
+   "data": "2027",
+   "historico": [],
+   "visto_em": "2026-12-11",
+   "tipo": "atualizacao",
+   "plataformas": [
+    "PS5",
+    "Xbox Series",
+    "Switch 2",
+    "PC"
+   ],
+   "estudio": "Capcom",
+   "publisher": "Capcom",
+   "genero": "Terror",
+   "confirmada": false,
+   "fonte": [
+    "PC Gamer",
+    "https://www.pcgamer.com/gaming-industry/live/news/the-game-awards-2026-live-coverage/"
+   ],
+   "atualizado": "2026-12-11"
+  },
   "resident-evil-veronica": {
    "nome": "Resident Evil Veronica",
    "data": "2027",
    "historico": [],
    "visto_em": "2026-12-09",
    "porte": "AAA",
-   "atualizado": "2026-12-09"
+   "atualizado": "2026-12-11",
+   "tipo": "jogo",
+   "plataformas": [
+    "PS5",
+    "Xbox Series",
+    "Switch 2",
+    "PC"
+   ],
+   "estudio": "Capcom",
+   "publisher": "Capcom",
+   "genero": "Terror",
+   "confirmada": false,
+   "fonte": [
+    "PC Gamer",
+    "https://www.pcgamer.com/gaming-industry/live/news/the-game-awards-2026-live-coverage/"
+   ]
   },
   "salt-and-sacrilege": {
    "nome": "Salt and Sacrilege",
@@ -352,6 +518,34 @@
     "https://blog.playstation.com/2026/12/09/salt-and-sacrilege-announced-coming-to-ps5-next-year"
    ],
    "atualizado": "2026-12-10"
+  },
+  "sundown": {
+   "nome": "Sundown",
+   "data": "2027",
+   "historico": [],
+   "visto_em": "2026-12-11",
+   "tipo": "jogo",
+   "confirmada": false,
+   "fonte": [
+    "PC Gamer",
+    "https://www.pcgamer.com/gaming-industry/live/news/the-game-awards-2026-live-coverage/"
+   ],
+   "atualizado": "2026-12-11"
+  },
+  "tales-of-the-abyss-reprise": {
+   "nome": "Tales of the Abyss Reprise",
+   "data": "2027",
+   "historico": [],
+   "visto_em": "2026-12-11",
+   "tipo": "jogo",
+   "publisher": "Bandai Namco",
+   "genero": "RPG",
+   "confirmada": false,
+   "fonte": [
+    "PC Gamer",
+    "https://www.pcgamer.com/gaming-industry/live/news/the-game-awards-2026-live-coverage/"
+   ],
+   "atualizado": "2026-12-11"
   },
   "the-witcher-3-songs-of-the-past": {
    "nome": "The Witcher 3: Songs of the Past",
@@ -372,6 +566,33 @@
    ],
    "acompanhado": true,
    "atualizado": "2026-12-09"
+  },
+  "vindictus-defying-fate": {
+   "nome": "Vindictus: Defying Fate",
+   "data": "2027",
+   "historico": [],
+   "visto_em": "2026-12-11",
+   "tipo": "jogo",
+   "genero": "RPG de ação",
+   "confirmada": false,
+   "fonte": [
+    "PC Gamer",
+    "https://www.pcgamer.com/gaming-industry/live/news/the-game-awards-2026-live-coverage/"
+   ],
+   "atualizado": "2026-12-11"
+  },
+  "warrants-a-ready-or-not-story": {
+   "nome": "Warrants: A Ready or Not Story",
+   "data": "2027",
+   "historico": [],
+   "visto_em": "2026-12-11",
+   "tipo": "jogo",
+   "confirmada": false,
+   "fonte": [
+    "PC Gamer",
+    "https://www.pcgamer.com/gaming-industry/live/news/the-game-awards-2026-live-coverage/"
+   ],
+   "atualizado": "2026-12-11"
   },
   "maximum-thunderness": {
    "nome": "Maximum Thunderness",
@@ -401,6 +622,35 @@
     "https://blog.playstation.com/"
    ],
    "atualizado": "2026-12-09"
+  },
+  "tankrat": {
+   "nome": "TankRat",
+   "data": "2027-01-15",
+   "historico": [],
+   "visto_em": "2026-12-11",
+   "tipo": "jogo",
+   "porte": "indie",
+   "confirmada": false,
+   "fonte": [
+    "PC Gamer",
+    "https://www.pcgamer.com/gaming-industry/live/news/the-game-awards-2026-live-coverage/"
+   ],
+   "atualizado": "2026-12-11"
+  },
+  "forza-horizon-6-racers-paradise": {
+   "nome": "Forza Horizon 6: Racers Paradise",
+   "data": "2027-01-21",
+   "historico": [],
+   "visto_em": "2026-12-11",
+   "tipo": "atualizacao",
+   "estudio": "Playground Games",
+   "genero": "Corrida",
+   "confirmada": false,
+   "fonte": [
+    "PC Gamer",
+    "https://www.pcgamer.com/gaming-industry/live/news/the-game-awards-2026-live-coverage/"
+   ],
+   "atualizado": "2026-12-11"
   },
   "panzer-dragoon-ii-zwei-remake": {
    "nome": "Panzer Dragoon II Zwei: Remake",
@@ -432,6 +682,43 @@
    ],
    "atualizado": "2026-12-10"
   },
+  "valorant-curta-metragem-fortiche": {
+   "nome": "Valorant: curta-metragem (Fortiche)",
+   "data": "2027-01-24",
+   "historico": [],
+   "visto_em": "2026-12-11",
+   "tipo": "evento",
+   "estudio": "Fortiche",
+   "publisher": "Riot Games",
+   "genero": "Curta de 24 min · 22/01 presencial, 23/01 parceiros Riot, 24/01 YouTube para todos",
+   "confirmada": false,
+   "fonte": [
+    "Inven Global",
+    "https://www.invenglobal.com/articles/29671/arcane-studio-fortiche-is-making-a-24-minute-valorant-short-film-for-january-2027"
+   ],
+   "atualizado": "2026-12-11"
+  },
+  "street-fighter-6-tifa": {
+   "nome": "Street Fighter 6: Tifa",
+   "data": "2027-01-26",
+   "historico": [],
+   "visto_em": "2026-12-11",
+   "tipo": "atualizacao",
+   "plataformas": [
+    "PS5",
+    "Xbox Series",
+    "PC"
+   ],
+   "estudio": "Capcom",
+   "publisher": "Capcom",
+   "genero": "Luta",
+   "confirmada": false,
+   "fonte": [
+    "PC Gamer",
+    "https://www.pcgamer.com/gaming-industry/live/news/the-game-awards-2026-live-coverage/"
+   ],
+   "atualizado": "2026-12-11"
+  },
   "come-to-my-party": {
    "nome": "Come to my Party!",
    "data": "2027-01-28",
@@ -446,6 +733,24 @@
    ],
    "atualizado": "2026-12-09"
   },
+  "until-dawn-2": {
+   "nome": "Until Dawn 2",
+   "data": "2027-01-28",
+   "historico": [],
+   "visto_em": "2026-12-11",
+   "tipo": "jogo",
+   "plataformas": [
+    "PS5"
+   ],
+   "genero": "Terror",
+   "porte": "AAA",
+   "confirmada": false,
+   "fonte": [
+    "Worthplaying",
+    "https://www.worthplaying.com/article/2026/12/10/news/151635-the-game-awards-2026-every-game-announcement-trailer-updating-live/"
+   ],
+   "atualizado": "2026-12-11"
+  },
   "witchbrook": {
    "nome": "Witchbrook",
    "data": "2027-01-28",
@@ -456,6 +761,21 @@
     "https://store.steampowered.com/search/?filter=popularwishlist&os=win"
    ],
    "atualizado": "2026-12-09"
+  },
+  "007-first-light-crown-of-aleph": {
+   "nome": "007 First Light: Crown of Aleph",
+   "data": "2027-02",
+   "historico": [],
+   "visto_em": "2026-12-11",
+   "tipo": "atualizacao",
+   "estudio": "IO Interactive",
+   "genero": "Ação",
+   "confirmada": false,
+   "fonte": [
+    "PC Gamer",
+    "https://www.pcgamer.com/gaming-industry/live/news/the-game-awards-2026-live-coverage/"
+   ],
+   "atualizado": "2026-12-11"
   },
   "dungeons-of-dusk": {
    "nome": "Dungeons of DUSK",
@@ -484,6 +804,21 @@
    ],
    "atualizado": "2026-12-09"
   },
+  "metro-2039": {
+   "nome": "Metro 2039",
+   "data": "2027-02-04",
+   "historico": [],
+   "visto_em": "2026-12-11",
+   "tipo": "jogo",
+   "genero": "Tiro",
+   "porte": "AAA",
+   "confirmada": false,
+   "fonte": [
+    "PC Gamer",
+    "https://www.pcgamer.com/gaming-industry/live/news/the-game-awards-2026-live-coverage/"
+   ],
+   "atualizado": "2026-12-11"
+  },
   "rizz-dungeon-skeleton-key-to-my-heart": {
    "nome": "Rizz Dungeon: Skeleton Key to My Heart",
    "data": "2027-02-09",
@@ -495,6 +830,36 @@
     "https://www.gematsu.com/2026/12/rizz-dungeon-skeleton-key-to-my-heart-launches-february-9-2027"
    ],
    "atualizado": "2026-12-10"
+  },
+  "tomb-raider-legacy-of-atlantis": {
+   "nome": "Tomb Raider: Legacy of Atlantis",
+   "data": "2027-02-12",
+   "historico": [],
+   "visto_em": "2026-12-11",
+   "tipo": "jogo",
+   "genero": "Ação / aventura",
+   "porte": "AAA",
+   "confirmada": false,
+   "fonte": [
+    "PC Gamer",
+    "https://www.pcgamer.com/gaming-industry/live/news/the-game-awards-2026-live-coverage/"
+   ],
+   "atualizado": "2026-12-11"
+  },
+  "witchfire-1-0": {
+   "nome": "Witchfire 1.0",
+   "data": "2027-02-16",
+   "historico": [],
+   "visto_em": "2026-12-11",
+   "tipo": "atualizacao",
+   "estudio": "The Astronauts",
+   "genero": "Tiro",
+   "confirmada": false,
+   "fonte": [
+    "PC Gamer",
+    "https://www.pcgamer.com/gaming-industry/live/news/the-game-awards-2026-live-coverage/"
+   ],
+   "atualizado": "2026-12-11"
   },
   "fable": {
    "nome": "Fable",
@@ -508,6 +873,19 @@
    ],
    "atualizado": "2026-12-09"
   },
+  "cinder-city": {
+   "nome": "Cinder City",
+   "data": "2027-03",
+   "historico": [],
+   "visto_em": "2026-12-11",
+   "tipo": "jogo",
+   "confirmada": false,
+   "fonte": [
+    "PC Gamer",
+    "https://www.pcgamer.com/gaming-industry/live/news/the-game-awards-2026-live-coverage/"
+   ],
+   "atualizado": "2026-12-11"
+  },
   "the-granny-detective-society": {
    "nome": "The Granny Detective Society",
    "data": "2027-03-03",
@@ -519,12 +897,151 @@
    ],
    "atualizado": "2026-12-09"
   },
-  "lords-of-the-fallen-ii": {
-   "nome": "Lords of the Fallen II",
-   "data": "2027-04",
+  "windblown-1-0": {
+   "nome": "Windblown 1.0",
+   "data": "2027-03-04",
    "historico": [],
-   "visto_em": "2026-12-09",
-   "atualizado": "2026-12-09"
+   "visto_em": "2026-12-11",
+   "tipo": "atualizacao",
+   "estudio": "Motion Twin",
+   "genero": "Roguelite",
+   "confirmada": false,
+   "fonte": [
+    "PC Gamer",
+    "https://www.pcgamer.com/gaming-industry/live/news/the-game-awards-2026-live-coverage/"
+   ],
+   "acompanhado": true,
+   "atualizado": "2026-12-11"
+  },
+  "clutch": {
+   "nome": "Clutch",
+   "data": "2027-03-08",
+   "historico": [],
+   "visto_em": "2026-12-11",
+   "tipo": "jogo",
+   "confirmada": false,
+   "fonte": [
+    "PC Gamer",
+    "https://www.pcgamer.com/gaming-industry/live/news/the-game-awards-2026-live-coverage/"
+   ],
+   "atualizado": "2026-12-11"
+  },
+  "nautus": {
+   "nome": "Nautus",
+   "data": "2027-03-11",
+   "historico": [],
+   "visto_em": "2026-12-11",
+   "tipo": "jogo",
+   "confirmada": false,
+   "fonte": [
+    "PC Gamer",
+    "https://www.pcgamer.com/gaming-industry/live/news/the-game-awards-2026-live-coverage/"
+   ],
+   "atualizado": "2026-12-11"
+  },
+  "humankind-ii": {
+   "nome": "Humankind II",
+   "data": "2027-03-16",
+   "historico": [],
+   "visto_em": "2026-12-11",
+   "tipo": "atualizacao",
+   "genero": "Estratégia",
+   "confirmada": false,
+   "fonte": [
+    "PC Gamer",
+    "https://www.pcgamer.com/gaming-industry/live/news/the-game-awards-2026-live-coverage/"
+   ],
+   "atualizado": "2026-12-11"
+  },
+  "the-duskbloods": {
+   "nome": "The Duskbloods",
+   "data": "2027-03-18",
+   "historico": [],
+   "visto_em": "2026-12-11",
+   "tipo": "jogo",
+   "plataformas": [
+    "Switch 2"
+   ],
+   "estudio": "FromSoftware",
+   "publisher": "Nintendo",
+   "genero": "Ação multiplayer",
+   "porte": "AAA",
+   "confirmada": false,
+   "fonte": [
+    "PC Gamer",
+    "https://www.pcgamer.com/gaming-industry/live/news/the-game-awards-2026-live-coverage/"
+   ],
+   "acompanhado": true,
+   "atualizado": "2026-12-11"
+  },
+  "resident-evil-requiem-echoes-of-spencer": {
+   "nome": "Resident Evil Requiem: Echoes of Spencer",
+   "data": "2027-03-19",
+   "historico": [],
+   "visto_em": "2026-12-11",
+   "tipo": "atualizacao",
+   "plataformas": [
+    "PS5",
+    "Xbox Series",
+    "Switch 2",
+    "PC"
+   ],
+   "estudio": "Capcom",
+   "publisher": "Capcom",
+   "genero": "Terror",
+   "confirmada": false,
+   "fonte": [
+    "PC Gamer",
+    "https://www.pcgamer.com/gaming-industry/live/news/the-game-awards-2026-live-coverage/"
+   ],
+   "atualizado": "2026-12-11"
+  },
+  "spyro-a-realm-beyond": {
+   "nome": "Spyro: A Realm Beyond",
+   "data": "2027-04-02",
+   "historico": [],
+   "visto_em": "2026-12-11",
+   "tipo": "jogo",
+   "publisher": "Activision",
+   "genero": "Plataforma",
+   "confirmada": false,
+   "fonte": [
+    "PC Gamer",
+    "https://www.pcgamer.com/gaming-industry/live/news/the-game-awards-2026-live-coverage/"
+   ],
+   "atualizado": "2026-12-11"
+  },
+  "exodus": {
+   "nome": "Exodus",
+   "data": "2027-04-07",
+   "historico": [],
+   "visto_em": "2026-12-11",
+   "tipo": "jogo",
+   "genero": "RPG",
+   "porte": "AAA",
+   "confirmada": false,
+   "fonte": [
+    "PC Gamer",
+    "https://www.pcgamer.com/gaming-industry/live/news/the-game-awards-2026-live-coverage/"
+   ],
+   "atualizado": "2026-12-11"
+  },
+  "final-fantasy-vii-revelation": {
+   "nome": "Final Fantasy VII Revelation",
+   "data": "2027-04-08",
+   "historico": [],
+   "visto_em": "2026-12-11",
+   "tipo": "jogo",
+   "estudio": "Square Enix",
+   "publisher": "Square Enix",
+   "genero": "RPG",
+   "porte": "AAA",
+   "confirmada": false,
+   "fonte": [
+    "PC Gamer",
+    "https://www.pcgamer.com/gaming-industry/live/news/the-game-awards-2026-live-coverage/"
+   ],
+   "atualizado": "2026-12-11"
   },
   "kitaria-fables-2": {
    "nome": "Kitaria Fables 2",
@@ -555,6 +1072,91 @@
    ],
    "atualizado": "2026-12-10"
   },
+  "injustice-3": {
+   "nome": "Injustice 3",
+   "data": "2027-04-27",
+   "historico": [],
+   "visto_em": "2026-12-11",
+   "tipo": "jogo",
+   "publisher": "Warner Bros. Games",
+   "genero": "Luta",
+   "porte": "AAA",
+   "confirmada": false,
+   "fonte": [
+    "PC Gamer",
+    "https://www.pcgamer.com/gaming-industry/live/news/the-game-awards-2026-live-coverage/"
+   ],
+   "atualizado": "2026-12-11"
+  },
+  "lords-of-the-fallen-ii": {
+   "nome": "Lords of the Fallen II",
+   "data": "2027-04-29",
+   "historico": [
+    {
+     "em": "2026-12-11",
+     "de": "2027-04",
+     "para": "2027-04-29"
+    }
+   ],
+   "visto_em": "2026-12-09",
+   "atualizado": "2026-12-11",
+   "tipo": "jogo",
+   "genero": "RPG de ação",
+   "porte": "AAA",
+   "confirmada": false,
+   "fonte": [
+    "PC Gamer",
+    "https://www.pcgamer.com/gaming-industry/live/news/the-game-awards-2026-live-coverage/"
+   ]
+  },
+  "god-of-war-laufey": {
+   "nome": "God of War Laufey",
+   "data": "2027-05-20",
+   "historico": [],
+   "visto_em": "2026-12-11",
+   "tipo": "jogo",
+   "plataformas": [
+    "PS5"
+   ],
+   "estudio": "Santa Monica Studio",
+   "publisher": "Sony",
+   "genero": "Ação",
+   "porte": "AAA",
+   "confirmada": false,
+   "fonte": [
+    "PC Gamer",
+    "https://www.pcgamer.com/gaming-industry/live/news/the-game-awards-2026-live-coverage/"
+   ],
+   "atualizado": "2026-12-11"
+  },
+  "back-4-blood-2": {
+   "nome": "Back 4 Blood 2",
+   "data": "2027-05-27",
+   "historico": [],
+   "visto_em": "2026-12-11",
+   "tipo": "jogo",
+   "genero": "Tiro co-op",
+   "confirmada": false,
+   "fonte": [
+    "PC Gamer",
+    "https://www.pcgamer.com/gaming-industry/live/news/the-game-awards-2026-live-coverage/"
+   ],
+   "atualizado": "2026-12-11"
+  },
+  "sword-fairy-the-twin-blades": {
+   "nome": "Sword & Fairy: The Twin Blades",
+   "data": "2027-05-28",
+   "historico": [],
+   "visto_em": "2026-12-11",
+   "tipo": "jogo",
+   "genero": "RPG",
+   "confirmada": false,
+   "fonte": [
+    "PC Gamer",
+    "https://www.pcgamer.com/gaming-industry/live/news/the-game-awards-2026-live-coverage/"
+   ],
+   "atualizado": "2026-12-11"
+  },
   "corpse-party-ii-darkness-distortion": {
    "nome": "Corpse Party II: Darkness Distortion",
    "data": "2027-07-22",
@@ -573,12 +1175,287 @@
    ],
    "atualizado": "2026-12-09"
   },
+  "nekome-nazi-hunter": {
+   "nome": "Nekome: Nazi Hunter",
+   "data": "2027-T1",
+   "historico": [],
+   "visto_em": "2026-12-11",
+   "tipo": "jogo",
+   "confirmada": false,
+   "fonte": [
+    "PC Gamer",
+    "https://www.pcgamer.com/gaming-industry/live/news/the-game-awards-2026-live-coverage/"
+   ],
+   "atualizado": "2026-12-11"
+  },
+  "turok-origins": {
+   "nome": "Turok: Origins",
+   "data": "2027-T2",
+   "historico": [],
+   "visto_em": "2026-12-11",
+   "tipo": "jogo",
+   "genero": "Tiro",
+   "confirmada": false,
+   "fonte": [
+    "PC Gamer",
+    "https://www.pcgamer.com/gaming-industry/live/news/the-game-awards-2026-live-coverage/"
+   ],
+   "atualizado": "2026-12-11"
+  },
+  "fallout-3a-temporada": {
+   "nome": "Fallout (3ª temporada)",
+   "data": "2027-T3",
+   "historico": [],
+   "visto_em": "2026-12-11",
+   "tipo": "evento",
+   "genero": "Série · Prime Video",
+   "confirmada": false,
+   "fonte": [
+    "PC Gamer",
+    "https://www.pcgamer.com/gaming-industry/live/news/the-game-awards-2026-live-coverage/"
+   ],
+   "atualizado": "2026-12-11"
+  },
+  "secret-level-2a-temporada": {
+   "nome": "Secret Level (2ª temporada)",
+   "data": "2027-T3",
+   "historico": [],
+   "visto_em": "2026-12-11",
+   "tipo": "evento",
+   "genero": "Série animada · Prime Video",
+   "confirmada": false,
+   "fonte": [
+    "PC Gamer",
+    "https://www.pcgamer.com/gaming-industry/live/news/the-game-awards-2026-live-coverage/"
+   ],
+   "atualizado": "2026-12-11"
+  },
+  "the-simpsons-hit-run-remake": {
+   "nome": "The Simpsons: Hit & Run (remake)",
+   "data": "2027-T3",
+   "historico": [],
+   "visto_em": "2026-12-11",
+   "tipo": "jogo",
+   "genero": "Corrida / aventura",
+   "confirmada": false,
+   "fonte": [
+    "PC Gamer",
+    "https://www.pcgamer.com/gaming-industry/live/news/the-game-awards-2026-live-coverage/"
+   ],
+   "atualizado": "2026-12-11"
+  },
+  "kingdom-hearts-iv": {
+   "nome": "Kingdom Hearts IV",
+   "data": "2027-T4",
+   "historico": [],
+   "visto_em": "2026-12-11",
+   "tipo": "jogo",
+   "estudio": "Square Enix",
+   "publisher": "Square Enix",
+   "genero": "RPG de ação",
+   "porte": "AAA",
+   "confirmada": false,
+   "fonte": [
+    "PC Gamer",
+    "https://www.pcgamer.com/gaming-industry/live/news/the-game-awards-2026-live-coverage/"
+   ],
+   "atualizado": "2026-12-11"
+  },
+  "bioshock-remake": {
+   "nome": "BioShock (remake)",
+   "data": "2028",
+   "historico": [],
+   "visto_em": "2026-12-11",
+   "tipo": "jogo",
+   "estudio": "Certain Affinity",
+   "publisher": "2K",
+   "genero": "Tiro",
+   "porte": "AAA",
+   "confirmada": false,
+   "fonte": [
+    "PC Gamer",
+    "https://www.pcgamer.com/gaming-industry/live/news/the-game-awards-2026-live-coverage/"
+   ],
+   "atualizado": "2026-12-11"
+  },
+  "dead-rising-wreckoning": {
+   "nome": "Dead Rising: Wreckoning",
+   "data": "2028",
+   "historico": [],
+   "visto_em": "2026-12-11",
+   "tipo": "jogo",
+   "estudio": "Capcom",
+   "publisher": "Capcom",
+   "genero": "Ação",
+   "porte": "AAA",
+   "confirmada": false,
+   "fonte": [
+    "PC Gamer",
+    "https://www.pcgamer.com/gaming-industry/live/news/the-game-awards-2026-live-coverage/"
+   ],
+   "atualizado": "2026-12-11"
+  },
+  "it-takes-another-two": {
+   "nome": "It Takes Another Two",
+   "data": "2028",
+   "historico": [],
+   "visto_em": "2026-12-11",
+   "tipo": "jogo",
+   "estudio": "Hazelight",
+   "genero": "Co-op",
+   "confirmada": false,
+   "fonte": [
+    "PC Gamer",
+    "https://www.pcgamer.com/gaming-industry/live/news/the-game-awards-2026-live-coverage/"
+   ],
+   "atualizado": "2026-12-11"
+  },
+  "the-witcher-4": {
+   "nome": "The Witcher 4",
+   "data": "2028",
+   "historico": [],
+   "visto_em": "2026-12-11",
+   "tipo": "jogo",
+   "estudio": "CD Projekt RED",
+   "publisher": "CD Projekt",
+   "genero": "RPG",
+   "porte": "AAA",
+   "confirmada": false,
+   "fonte": [
+    "PC Gamer",
+    "https://www.pcgamer.com/gaming-industry/live/news/the-game-awards-2026-live-coverage/"
+   ],
+   "acompanhado": true,
+   "atualizado": "2026-12-11"
+  },
+  "ace-attorney-next-chapter": {
+   "nome": "Ace Attorney: Next Chapter",
+   "data": "",
+   "historico": [],
+   "visto_em": "2026-12-11",
+   "tipo": "jogo",
+   "estudio": "Capcom",
+   "publisher": "Capcom",
+   "genero": "Aventura",
+   "confirmada": false,
+   "fonte": [
+    "PC Gamer",
+    "https://www.pcgamer.com/gaming-industry/live/news/the-game-awards-2026-live-coverage/"
+   ],
+   "atualizado": "2026-12-11"
+  },
+  "atomic-heart-ovates-of-the-wheel": {
+   "nome": "Atomic Heart: Ovates of the Wheel",
+   "data": "",
+   "historico": [],
+   "visto_em": "2026-12-11",
+   "tipo": "atualizacao",
+   "confirmada": false,
+   "fonte": [
+    "PC Gamer",
+    "https://www.pcgamer.com/gaming-industry/live/news/the-game-awards-2026-live-coverage/"
+   ],
+   "atualizado": "2026-12-11"
+  },
+  "atomic-heart-the-cube": {
+   "nome": "Atomic Heart: The Cube",
+   "data": "",
+   "historico": [],
+   "visto_em": "2026-12-11",
+   "tipo": "jogo",
+   "confirmada": false,
+   "fonte": [
+    "PC Gamer",
+    "https://www.pcgamer.com/gaming-industry/live/news/the-game-awards-2026-live-coverage/"
+   ],
+   "atualizado": "2026-12-11"
+  },
+  "atomic-heart-the-fall-of-sil-myrrha": {
+   "nome": "Atomic Heart: The Fall of Sil Myrrha",
+   "data": "",
+   "historico": [],
+   "visto_em": "2026-12-11",
+   "tipo": "atualizacao",
+   "confirmada": false,
+   "fonte": [
+    "PC Gamer",
+    "https://www.pcgamer.com/gaming-industry/live/news/the-game-awards-2026-live-coverage/"
+   ],
+   "atualizado": "2026-12-11"
+  },
+  "besiege-together": {
+   "nome": "Besiege Together",
+   "data": "",
+   "historico": [],
+   "visto_em": "2026-12-11",
+   "tipo": "jogo",
+   "confirmada": false,
+   "fonte": [
+    "PC Gamer",
+    "https://www.pcgamer.com/gaming-industry/live/news/the-game-awards-2026-live-coverage/"
+   ],
+   "atualizado": "2026-12-11"
+  },
+  "bioshock-memento-mori": {
+   "nome": "BioShock: Memento Mori",
+   "data": "",
+   "historico": [],
+   "visto_em": "2026-12-11",
+   "tipo": "jogo",
+   "publisher": "2K",
+   "genero": "Tiro",
+   "confirmada": false,
+   "fonte": [
+    "PC Gamer",
+    "https://www.pcgamer.com/gaming-industry/live/news/the-game-awards-2026-live-coverage/"
+   ],
+   "atualizado": "2026-12-11"
+  },
   "blight-survival": {
    "nome": "Blight: Survival",
    "data": "",
    "historico": [],
    "visto_em": "2026-12-09",
    "atualizado": "2026-12-09"
+  },
+  "c2135": {
+   "nome": "C2135",
+   "data": "",
+   "historico": [],
+   "visto_em": "2026-12-11",
+   "tipo": "jogo",
+   "confirmada": false,
+   "fonte": [
+    "PC Gamer",
+    "https://www.pcgamer.com/gaming-industry/live/news/the-game-awards-2026-live-coverage/"
+   ],
+   "atualizado": "2026-12-11"
+  },
+  "codename-rain": {
+   "nome": "Codename: Rain",
+   "data": "",
+   "historico": [],
+   "visto_em": "2026-12-11",
+   "tipo": "jogo",
+   "confirmada": false,
+   "fonte": [
+    "PC Gamer",
+    "https://www.pcgamer.com/gaming-industry/live/news/the-game-awards-2026-live-coverage/"
+   ],
+   "atualizado": "2026-12-11"
+  },
+  "dawnfire": {
+   "nome": "Dawnfire",
+   "data": "",
+   "historico": [],
+   "visto_em": "2026-12-11",
+   "tipo": "jogo",
+   "confirmada": false,
+   "fonte": [
+    "PC Gamer",
+    "https://www.pcgamer.com/gaming-industry/live/news/the-game-awards-2026-live-coverage/"
+   ],
+   "atualizado": "2026-12-11"
   },
   "deadlock": {
    "nome": "Deadlock",
@@ -589,12 +1466,70 @@
    "acompanhado": true,
    "atualizado": "2026-12-09"
   },
+  "for-the-stars": {
+   "nome": "For the Stars",
+   "data": "",
+   "historico": [],
+   "visto_em": "2026-12-11",
+   "tipo": "jogo",
+   "confirmada": false,
+   "fonte": [
+    "PC Gamer",
+    "https://www.pcgamer.com/gaming-industry/live/news/the-game-awards-2026-live-coverage/"
+   ],
+   "atualizado": "2026-12-11"
+  },
+  "hitman-elusive-target-giancarlo-esposito": {
+   "nome": "Hitman: Elusive Target (Giancarlo Esposito)",
+   "data": "",
+   "historico": [],
+   "visto_em": "2026-12-11",
+   "tipo": "atualizacao",
+   "estudio": "IO Interactive",
+   "genero": "Furtivo",
+   "confirmada": false,
+   "fonte": [
+    "PC Gamer",
+    "https://www.pcgamer.com/gaming-industry/live/news/the-game-awards-2026-live-coverage/"
+   ],
+   "atualizado": "2026-12-11"
+  },
   "light-no-fire": {
    "nome": "Light No Fire",
    "data": "",
    "historico": [],
    "visto_em": "2026-12-09",
    "atualizado": "2026-12-09"
+  },
+  "persona-6": {
+   "nome": "Persona 6",
+   "data": "",
+   "historico": [],
+   "visto_em": "2026-12-11",
+   "tipo": "jogo",
+   "estudio": "Atlus",
+   "publisher": "Sega",
+   "genero": "RPG",
+   "porte": "AAA",
+   "confirmada": false,
+   "fonte": [
+    "PC Gamer",
+    "https://www.pcgamer.com/gaming-industry/live/news/the-game-awards-2026-live-coverage/"
+   ],
+   "atualizado": "2026-12-11"
+  },
+  "project-sanguis": {
+   "nome": "Project Sanguis",
+   "data": "",
+   "historico": [],
+   "visto_em": "2026-12-11",
+   "tipo": "jogo",
+   "confirmada": false,
+   "fonte": [
+    "PC Gamer",
+    "https://www.pcgamer.com/gaming-industry/live/news/the-game-awards-2026-live-coverage/"
+   ],
+   "atualizado": "2026-12-11"
   },
   "star-wars-knights-of-the-old-republic-remake": {
    "nome": "Star Wars: Knights of the Old Republic Remake",
@@ -610,10 +1545,25 @@
    "genero": "RPG",
    "porte": "AAA",
    "fonte": [
-    "Gematsu",
-    "https://www.gematsu.com/2026/12/star-wars-knights-of-the-old-republic-remake-microsoft-store-page-appears-with-trailer-screenshots"
+    "PC Gamer",
+    "https://www.pcgamer.com/gaming-industry/live/news/the-game-awards-2026-live-coverage/"
    ],
-   "atualizado": "2026-12-10"
+   "atualizado": "2026-12-11",
+   "confirmada": false
+  },
+  "the-lord-of-the-rings-legolas": {
+   "nome": "The Lord of the Rings: Legolas",
+   "data": "",
+   "historico": [],
+   "visto_em": "2026-12-11",
+   "tipo": "jogo",
+   "genero": "Ação",
+   "confirmada": false,
+   "fonte": [
+    "PC Gamer",
+    "https://www.pcgamer.com/gaming-industry/live/news/the-game-awards-2026-live-coverage/"
+   ],
+   "atualizado": "2026-12-11"
   },
   "total-war-warhammer-40-000": {
    "nome": "Total War: Warhammer 40,000",
@@ -621,6 +1571,19 @@
    "historico": [],
    "visto_em": "2026-12-09",
    "atualizado": "2026-12-09"
+  },
+  "veera": {
+   "nome": "Veera",
+   "data": "",
+   "historico": [],
+   "visto_em": "2026-12-11",
+   "tipo": "jogo",
+   "confirmada": false,
+   "fonte": [
+    "PC Gamer",
+    "https://www.pcgamer.com/gaming-industry/live/news/the-game-awards-2026-live-coverage/"
+   ],
+   "atualizado": "2026-12-11"
   }
  }
 }
