@@ -49,7 +49,7 @@ h1,h2,h3,p{margin:0}
 
 /* estrutura */
 #corpo{flex:1;display:flex;align-items:stretch;min-width:0}
-#lado{flex:none;width:244px;padding:18px 16px 24px;display:flex;flex-direction:column;gap:16px;font-size:14.5px}
+#lado{flex:none;width:290px;padding:18px 24px 24px 22px;display:flex;flex-direction:column;gap:16px;font-size:14.5px}
 #secoes{display:flex;flex-direction:column;gap:2px}
 .nav{text-decoration:none;padding:9px 10px;border-radius:6px;color:var(--tinta);display:flex;align-items:center;gap:9px}
 .nav:hover{background:var(--sup);color:var(--tinta)}
@@ -77,7 +77,7 @@ h1,h2,h3,p{margin:0}
 #meio{flex:5 1 440px;min-width:0;background:var(--sup);border-left:1px solid var(--linha);border-right:1px solid var(--linha);outline:none}
 #direita{flex:5 1 440px;min-width:0;padding:24px 32px 34px}
 body.v-lancamentos #meio,body.v-mercado #meio{flex:3 1 520px}
-body.v-lancamentos #direita,body.v-mercado #direita{flex:1 1 280px;max-width:340px;padding:24px 22px 30px}
+body.v-lancamentos #direita,body.v-mercado #direita{flex:1 1 280px;max-width:294px;padding:24px 22px 30px}
 body.v-calendario #direita{display:none}
 
 /* abas */
@@ -285,7 +285,7 @@ th:first-child,td:first-child{text-align:left}
 /* telas largas: só o cabeçalho fica centralizado; a barra lateral encosta na esquerda e o leitor vai até a margem direita */
 :root{--larg:1720px;--borda:max(24px,calc((100vw - var(--larg))/2))}
 #topo{padding-left:var(--borda);padding-right:var(--borda)}
-body.v-dia #meio{flex:4 1 440px}
+body.v-dia #meio{flex:4 1 477px}
 body.v-dia #direita{flex:5 1 440px}
 .lei h1,.lei .abre,.lei .txt,.lei ul,.pv,.cxs,.outros{max-width:none}
 
