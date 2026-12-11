@@ -51,8 +51,7 @@ Leia `editorial/regra-de-fontes.md` antes de escolher os itens.
 | `pub` | data de publicação da notícia, AAAA-MM-DD |
 | `atualiza` | `true` para substituir um item já gravado com o mesmo título ou a mesma primeira fonte |
 
-`more.rows` são manchetes não checadas: só o título foi visto. É para onde vão os itens `[T]`
-da triagem (fontes só de título, se houver) e o que não coube ler.
+`more.rows` são manchetes não checadas: só o título foi visto. É para onde vai o que não coube ler.
 
 `week` (em `financas`) alimenta "Próximos dias": rótulo com dia da semana e DD/MM, depois o texto.
 
