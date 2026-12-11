@@ -3,7 +3,7 @@
  "edicoes": [
   {
    "tipo": "noite",
-   "hora": "19:32",
+   "hora": "22:40",
    "tldr": [
     "A Nvidia entregou o 10-Q atrasado revelando investigações da SEC, da Justiça e do Comércio e risco de multa por entregas em Taiwan, e Huang prometeu ao Congresso manter a propriedade dos sistemas vendidos a nuvens regionais; a ação caía 5,5% no fim da tarde e o modelo de receita da empresa pode mudar.",
     "As bolsas americanas recuavam perto de 3% depois de o Fed subir os juros e projetar mais duas altas em 2027, com inflação de 3,7% em 12 meses; no Brasil o dólar fechou a R$ 5,78 e o Ibovespa caiu 1,5%, o que pesa sobre uma carteira concentrada em tecnologia.",
@@ -12,7 +12,7 @@
     "Gadi Eisenkot virou primeiro-ministro de Israel por 58 a 50 e encerrou o ciclo de Netanyahu, o que troca o comando do país em meio às guerras em curso com um governo sem maioria.",
     "The Game Awards começa às 21h30 de Brasília, já com o remake de KOTOR vazado, e a sexta traz Silksong: Sea of Sorrow e Path of Exile 2 1.0; os anúncios desta noite entram na edição da manhã."
    ],
-   "rodape": "Não havia edição da manhã de 10/12 gravada, então esta noite cobre o que foi coletado desde as 5h25. O resultado das votações na Câmara e The Game Awards ficaram depois do fim da coleta (18h25); não foram feitas consultas extras na web nem a varredura das fontes oficiais dos estúdios, o coletor só traz cotação de parte da carteira e não houve novidade vista sobre o Godot 4.8. Os e-mails do Fool traziam chamadas promocionais para clicar, que foram ignoradas. Segunda rodada às 21h20: o coletor não trouxe nada depois das 18h25 (duas tentativas, com 15 minutos de intervalo) e não chegou e-mail novo do Fool, então nenhum item foi acrescentado e o resumo acima continua sendo o das 19h32."
+   "rodape": "Esta é a terceira rodada da noite: o coletor continuou sem nada depois das 18h25 (uma espera de 15 minutos e novo download), então só entrou o e-mail do Fool das 21h, e as seções mundo, brasil, jogos e tecnologia seguem abaixo do piso de 5 por falta de coleta nova. As votações da Câmara e The Game Awards continuam fora do catálogo; entram na edição da manhã se o coletor trouxer. Faltam no catálogo fontes de cotação do fechamento de 10/12 da carteira e o detalhe do 10-Q da Nvidia além do e-mail do Fool."
   }
  ],
  "secoes": [
@@ -782,6 +782,25 @@
      ],
      "why": "Nenhuma das quatro vendas está na sua lista. Anthropic, Nvidia e Tesla estão: a mudança na lista de base e a tese da fusão são opinião do Fool, não fato novo das empresas.",
      "gap": "Só os e-mails foram lidos; os artigos pagos não foram abertos. Trechos promocionais dos e-mails, com chamadas para clicar, foram ignorados.",
+     "ed": "noite"
+    },
+    {
+     "t": "Fool: Costco abre o ano fiscal com lucro por ação 26% maior; analista vê dois números fracos no 10-Q da Nvidia",
+     "sub": "fool",
+     "peso": 2,
+     "pub": "2026-12-10",
+     "flag": "opinião do Fool",
+     "fio": "nvidia-10q",
+     "s": "O resumo diário do Fool de 10/12, enviado às 21h, destaca o balanço do Costco, da carteira do Z, e a leitura do analista Tim Beyers sobre o 10-Q da Nvidia.",
+     "d": [
+      "Costco, citada pelo Fool como recomendação do Stock Advisor (Hidden Gems): vendas líquidas de US$ 74,4 bilhões no primeiro trimestre fiscal de 2027, alta de 12,7%, e lucro por ação de US$ 5,66, alta de 26%.",
+      "Vendas comparáveis subiram 7,7% sem gasolina e câmbio; lucro operacional, 18,6%; vendas digitais, 19,6%; receita de anuidades, 6,2%, para US$ 1,4 bilhão.",
+      "Parte do salto vem de benefícios fiscais e restituições de tarifas, que somaram US$ 0,73 por ação contra US$ 0,16 um ano antes; sem isso, o lucro por ação cresceu cerca de 14%, segundo o Fool.",
+      "Nvidia: o 10-Q saiu depois de uma prorrogação de cinco dias por “fraquezas materiais” nos controles internos; Tim Beyers aponta “dois números preocupantes”, que o e-mail não detalha.",
+      "Fechamento de 10/12 segundo o e-mail: S&P 500 −2,91%, Nasdaq −3,03%, Dow −3,13%, bitcoin −5,63%. Entre os ativos acompanhados, AMD −6,94%, Comfort Systems −7,01%, Intel −7,42%, Toast −7,64% e Sterling −8,13%."
+     ],
+     "why": "Costco e Nvidia estão na carteira; o fato novo aqui é o balanço do Costco, e a ressalva sobre o efeito fiscal é do próprio Fool.",
+     "gap": "Só o e-mail foi lido. Os dois números da Nvidia, a reação do Costco na bolsa e a cotação oficial ficaram de fora; trechos promocionais foram ignorados.",
      "ed": "noite"
     }
    ],
