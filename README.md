@@ -18,9 +18,9 @@ lançamentos de jogos e cotações.
 
 ## Arquivos
 
+- `editorial/regra-de-fontes.md`: a edição sai só do catálogo do coletor, sem pesquisa na web; como comparar todas as opções.
 - `editorial/edicao.md`: formato da edição (seções, subseções, campos).
-- `editorial/fontes_so_titulo.txt`: fontes tratadas só como manchete com link.
-- `editorial/jogos-fontes-oficiais.md`, `editorial/brasil.md`: fontes e critérios.
+- `editorial/jogos-fontes-oficiais.md`, `editorial/brasil.md`: critérios de escolha (sem consulta a sites).
 - `scripts/gravar.py`, `scripts/lancamentos.py`, `scripts/triagem.py`, `scripts/ler.py`.
 - `scripts/precos.py` e `data/precos.json`, `data/ativos.json`: do protótipo anterior, sem uso
   desde que o coletor passou a gravar as cotações.

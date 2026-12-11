@@ -25,6 +25,8 @@ ORDEM = ["mundo", "brasil", "jogos", "tecnologia", "ia", "financas"]
 
 def so_titulo():
     arq = RAIZ / "editorial" / "fontes_so_titulo.txt"
+    if not arq.exists():
+        return set()
     return {l.split("#")[0].strip() for l in arq.read_text(encoding="utf-8").splitlines() if l.split("#")[0].strip()}
 
 

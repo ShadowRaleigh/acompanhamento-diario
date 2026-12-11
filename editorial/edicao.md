@@ -2,6 +2,9 @@
 
 Uma edição é um JSON entregue a `python3 scripts/gravar.py edicao.json`.
 
+Fonte: só o catálogo do coletor e os e-mails do Motley Fool, sem pesquisa na internet.
+Leia `editorial/regra-de-fontes.md` antes de escolher os itens.
+
 ```json
 {
   "data": "2026-12-11", "tipo": "manha", "hora": "09:10",
@@ -42,14 +45,14 @@ Uma edição é um JSON entregue a `python3 scripts/gravar.py edicao.json`.
 | `d` | 2 a 5 tópicos com fatos, números e divergências entre fontes |
 | `why` | "Pra você": por que importa para o Z (carteira, desenvolvimento de jogos, estudos) |
 | `next` | o que observar e quando |
-| `gap` | o que não foi verificado |
+| `gap` | o que os textos coletados não trouxeram (não se completa por pesquisa) |
 | `flag` | `fonte única`, `rumor`, `não confirmado`, `opinião do Fool` |
 | `src` | `[["Nome", "https://…"], ["Nome", "https://…", "primária"]]` |
 | `pub` | data de publicação da notícia, AAAA-MM-DD |
 | `atualiza` | `true` para substituir um item já gravado com o mesmo título ou a mesma primeira fonte |
 
 `more.rows` são manchetes não checadas: só o título foi visto. É para onde vão os itens `[T]`
-da triagem (fontes de `editorial/fontes_so_titulo.txt`) e o que não coube ler.
+da triagem (fontes só de título, se houver) e o que não coube ler.
 
 `week` (em `financas`) alimenta "Próximos dias": rótulo com dia da semana e DD/MM, depois o texto.
 

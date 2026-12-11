@@ -22,7 +22,7 @@ def main():
     a = ap.parse_args()
     dados = Path(a.dados)
     arq = RAIZ / "editorial" / "fontes_so_titulo.txt"
-    bloqueadas = {l.split("#")[0].strip() for l in arq.read_text(encoding="utf-8").splitlines() if l.split("#")[0].strip()}
+    bloqueadas = {l.split("#")[0].strip() for l in arq.read_text(encoding="utf-8").splitlines() if l.split("#")[0].strip()} if arq.exists() else set()
     achados = {}
     for f in sorted((dados / "itens").glob("*.jsonl"))[-6:]:
         for linha in f.read_text(encoding="utf-8").splitlines():
