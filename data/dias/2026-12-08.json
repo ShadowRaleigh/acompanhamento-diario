@@ -25,6 +25,23 @@
  ],
  "secoes": [
   {
+   "id": "brasil",
+   "name": "Brasil",
+   "title": "Brasil",
+   "items": [],
+   "more": {
+    "label": "Mais manchetes (não checadas)",
+    "rows": [
+     [
+      "How does Trump's Lincoln Memorial promenade proposal compare with historic DC plan?",
+      "Enade: 81% dos concluintes de EAD são os primeiros da família no ensino superior.",
+      "https://www.bbc.co.uk/news/videos/c9m2jp3mj57po?at_campaign=rss&at_medium=RSS",
+      "BBC"
+     ]
+    ]
+   }
+  },
+  {
    "id": "jogos",
    "name": "Jogos",
    "title": "Jogos",
@@ -92,6 +109,24 @@
       "Manchete não checada.",
       "https://www.rockpapershotgun.com/following-crusader-king-3s-ai-controversy-devs-of-several-other-paradox-games-like-stellaris-victoria-3-and-afterworld-detail-how-and-why-theyre-using-it",
       "Rock Paper Shotgun"
+     ],
+     [
+      "Until Dawn 2's PS5 Gameplay Reveal Will Be Livestreamed Later This Week",
+      "Until Dawn 2 ganha trailer, chega em janeiro.",
+      "https://www.pushsquare.com/news/2026/12/until-dawn-2s-ps5-gameplay-reveal-will-be-livestreamed-later-this-week",
+      "Push Square"
+     ],
+     [
+      "Back 4 Blood 2 leaked by SteamDB beta test listing",
+      "Back 4 Blood 2 anunciado para maio.",
+      "https://www.pcgamer.com/games/fps/back-4-blood-2-leaked-by-steamdb-beta-test-listing",
+      "PC Gamer"
+     ],
+     [
+      "11 Days After The Early Access Launch Of Its First Game, Arkheron, Bonfire Studios Is Shutting Down",
+      "Estúdio tenta manter Arkheron no ar.",
+      "https://gameinformer.com/2026/12/08/11-days-after-the-early-access-launch-of-its-first-game-arkheron-bonfire-studios-is",
+      "Game Informer"
      ]
     ]
    },
@@ -158,6 +193,12 @@
       "TSMC teria suspendido embarques a clientes chineses de ASIC; matéria não lida.",
       "https://www.trendforce.com/news/2026/12/08/news-new-u-s-curbs-hit-taiwans-asic-design-houses-as-tsmc-reportedly-pauses-chinese-shipments-wafer-starts-at-risk-in-1q27",
       "TrendForce"
+     ],
+     [
+      "LibreOffice downloads and donations surge as Europe grows wary of US tech",
+      "Downloads do LibreOffice crescem na Europa.",
+      "https://www.theregister.com/software/2026/12/08/libreoffice-downloads-and-donations-surge-as-europe-grows-wary-of-us-tech/5315394",
+      "The Register"
      ]
     ]
    }
@@ -259,6 +300,23 @@
      "ed": "noite"
     }
    ]
+  },
+  {
+   "id": "financas",
+   "name": "Finanças",
+   "title": "Finanças",
+   "items": [],
+   "more": {
+    "label": "Mais manchetes (não checadas)",
+    "rows": [
+     [
+      "GameStop’s controversial Game Informer Vault auction returns to eBay after earlier ‘policy violation’ takedown, hits $100 million again in a",
+      "GameStop cai 13% ao propor dobrar o número de ações.",
+      "https://www.tomshardware.com/video-games/gamestops-controversial-game-informer-vault-auction-returns-to-ebay-after-earlier-policy-violation-takedown-hits-usd100-million-again-in-an-hour-huge-14-000-memorabilia-collection-available-for-purchase-with-huge-running-price-tag-despite-criticism",
+      "tomshardware"
+     ]
+    ]
+   }
   },
   {
    "id": "portfolio",

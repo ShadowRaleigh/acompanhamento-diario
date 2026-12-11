@@ -315,20 +315,21 @@
    "visto_em": "2026-12-11",
    "tipo": "jogo",
    "plataformas": [
+    "PC",
     "PS5",
-    "Xbox Series",
-    "PC"
+    "Xbox Series"
    ],
    "estudio": "FromSoftware",
    "genero": "Ação / mecha",
    "porte": "AAA",
-   "confirmada": false,
+   "confirmada": true,
    "fonte": [
-    "VGC",
-    "https://www.videogameschronicle.com/news/fromsoftware-reveals-its-next-game-armored-core-prisoners-vigil/"
+    "Eurogamer",
+    "https://www.eurogamer.net/armored-core-prisoners-vigil-fromsoftware-the-game-awards-2026"
    ],
    "acompanhado": true,
-   "atualizado": "2026-12-11"
+   "atualizado": "2026-12-11",
+   "publisher": "Bandai Namco"
   },
   "crossfire-that-s-no-moon": {
    "nome": "Crossfire (That's No Moon)",
@@ -361,6 +362,33 @@
    "acompanhado": true,
    "atualizado": "2026-12-11"
   },
+  "exodus": {
+   "nome": "Exodus",
+   "data": "2027",
+   "historico": [
+    {
+     "em": "2026-12-11",
+     "de": "2027-04-07",
+     "para": "2027"
+    }
+   ],
+   "visto_em": "2026-12-11",
+   "tipo": "jogo",
+   "genero": "RPG",
+   "porte": "AAA",
+   "confirmada": false,
+   "fonte": [
+    "Eurogamer",
+    "https://www.eurogamer.net/exodus-demo-released-mass-effect-sci-fi-rpg"
+   ],
+   "atualizado": "2026-12-11",
+   "plataformas": [
+    "PC",
+    "PS5",
+    "Xbox Series"
+   ],
+   "estudio": "Archetype Entertainment"
+  },
   "ill": {
    "nome": "ILL",
    "data": "2027",
@@ -375,14 +403,19 @@
    "visto_em": "2026-12-11",
    "tipo": "jogo",
    "estudio": "Ghost Story Games",
-   "genero": "Tiro / RPG",
+   "genero": "tiro",
    "porte": "AA",
    "confirmada": false,
    "fonte": [
-    "PC Gamer",
-    "https://www.pcgamer.com/gaming-industry/live/news/the-game-awards-2026-live-coverage/"
+    "Game Informer",
+    "https://gameinformer.com/the-game-awards-2026/2026/12/10/judas-gets-2027-release-window-in-new-gameplay-trailer-that"
    ],
-   "atualizado": "2026-12-11"
+   "atualizado": "2026-12-11",
+   "plataformas": [
+    "PS5",
+    "Xbox Series",
+    "PC"
+   ]
   },
   "lost-order": {
    "nome": "Lost Order",
@@ -480,29 +513,6 @@
    ],
    "atualizado": "2026-12-11"
   },
-  "resident-evil-veronica": {
-   "nome": "Resident Evil Veronica",
-   "data": "2027",
-   "historico": [],
-   "visto_em": "2026-12-09",
-   "porte": "AAA",
-   "atualizado": "2026-12-11",
-   "tipo": "jogo",
-   "plataformas": [
-    "PS5",
-    "Xbox Series",
-    "Switch 2",
-    "PC"
-   ],
-   "estudio": "Capcom",
-   "publisher": "Capcom",
-   "genero": "Terror",
-   "confirmada": false,
-   "fonte": [
-    "PC Gamer",
-    "https://www.pcgamer.com/gaming-industry/live/news/the-game-awards-2026-live-coverage/"
-   ]
-  },
   "salt-and-sacrilege": {
    "nome": "Salt and Sacrilege",
    "data": "2027",
@@ -594,6 +604,19 @@
    ],
    "atualizado": "2026-12-11"
   },
+  "vindictus-defying-fate-beta": {
+   "nome": "Vindictus: Defying Fate (beta)",
+   "data": "2027-01-06",
+   "historico": [],
+   "visto_em": "2026-12-11",
+   "tipo": "evento",
+   "estudio": "Nexon",
+   "fonte": [
+    "Gematsu",
+    "https://www.gematsu.com/2026/12/vindictus-defying-fate-beta-test-set-for-january-6-to-13-2027"
+   ],
+   "atualizado": "2026-12-11"
+  },
   "maximum-thunderness": {
    "nome": "Maximum Thunderness",
    "data": "2027-01-12",
@@ -645,12 +668,17 @@
    "tipo": "atualizacao",
    "estudio": "Playground Games",
    "genero": "Corrida",
-   "confirmada": false,
+   "confirmada": true,
    "fonte": [
-    "PC Gamer",
-    "https://www.pcgamer.com/gaming-industry/live/news/the-game-awards-2026-live-coverage/"
+    "Xbox Wire",
+    "https://news.xbox.com/en-us/2026/12/10/forza-horizon-6-dlc-racers-paradise"
    ],
-   "atualizado": "2026-12-11"
+   "atualizado": "2026-12-11",
+   "plataformas": [
+    "Xbox Series",
+    "PC",
+    "PS5"
+   ]
   },
   "panzer-dragoon-ii-zwei-remake": {
    "nome": "Panzer Dragoon II Zwei: Remake",
@@ -921,10 +949,17 @@
    "tipo": "jogo",
    "confirmada": false,
    "fonte": [
-    "PC Gamer",
-    "https://www.pcgamer.com/gaming-industry/live/news/the-game-awards-2026-live-coverage/"
+    "Gematsu",
+    "https://www.gematsu.com/2026/12/clutch-launches-march-8-2027"
    ],
-   "atualizado": "2026-12-11"
+   "atualizado": "2026-12-11",
+   "plataformas": [
+    "PS5",
+    "Xbox Series",
+    "PC"
+   ],
+   "publisher": "Focus Entertainment",
+   "genero": "corrida"
   },
   "nautus": {
    "nome": "Nautus",
@@ -966,10 +1001,10 @@
    "publisher": "Nintendo",
    "genero": "Ação multiplayer",
    "porte": "AAA",
-   "confirmada": false,
+   "confirmada": true,
    "fonte": [
-    "PC Gamer",
-    "https://www.pcgamer.com/gaming-industry/live/news/the-game-awards-2026-live-coverage/"
+    "Nintendo Life",
+    "https://www.nintendolife.com/news/2026/12/the-duskbloods-is-officially-arriving-on-switch-2-in-march-2027"
    ],
    "acompanhado": true,
    "atualizado": "2026-12-11"
@@ -991,10 +1026,39 @@
    "genero": "Terror",
    "confirmada": false,
    "fonte": [
-    "PC Gamer",
-    "https://www.pcgamer.com/gaming-industry/live/news/the-game-awards-2026-live-coverage/"
+    "IGN",
+    "https://www.ign.com/articles/resident-evil-requiem-dlc-echoes-of-spencer-releasing-on-march-19-2027"
    ],
    "atualizado": "2026-12-11"
+  },
+  "injustice-3": {
+   "nome": "Injustice 3",
+   "data": "2027-04",
+   "historico": [
+    {
+     "em": "2026-12-11",
+     "de": "2027-04-27",
+     "para": "2027-04"
+    }
+   ],
+   "visto_em": "2026-12-11",
+   "tipo": "jogo",
+   "publisher": "Warner Bros. Games",
+   "genero": "Luta",
+   "porte": "AAA",
+   "confirmada": false,
+   "fonte": [
+    "VGC",
+    "https://www.videogameschronicle.com/news/injustice-3-has-been-officially-confirmed-with-an-april-2027-release-date"
+   ],
+   "atualizado": "2026-12-11",
+   "plataformas": [
+    "PS5",
+    "Xbox Series",
+    "Switch 2",
+    "PC"
+   ],
+   "estudio": "NetherRealm Studios"
   },
   "spyro-a-realm-beyond": {
    "nome": "Spyro: A Realm Beyond",
@@ -1003,28 +1067,20 @@
    "visto_em": "2026-12-11",
    "tipo": "jogo",
    "publisher": "Activision",
-   "genero": "Plataforma",
-   "confirmada": false,
+   "genero": "plataforma",
+   "confirmada": true,
    "fonte": [
-    "PC Gamer",
-    "https://www.pcgamer.com/gaming-industry/live/news/the-game-awards-2026-live-coverage/"
+    "Gematsu",
+    "https://www.gematsu.com/2026/12/spyro-a-realm-beyond-launches-april-2-2027"
    ],
-   "atualizado": "2026-12-11"
-  },
-  "exodus": {
-   "nome": "Exodus",
-   "data": "2027-04-07",
-   "historico": [],
-   "visto_em": "2026-12-11",
-   "tipo": "jogo",
-   "genero": "RPG",
-   "porte": "AAA",
-   "confirmada": false,
-   "fonte": [
-    "PC Gamer",
-    "https://www.pcgamer.com/gaming-industry/live/news/the-game-awards-2026-live-coverage/"
+   "atualizado": "2026-12-11",
+   "plataformas": [
+    "PS5",
+    "Xbox Series",
+    "Switch 2",
+    "PC"
    ],
-   "atualizado": "2026-12-11"
+   "estudio": "Toys for Bob"
   },
   "final-fantasy-vii-revelation": {
    "nome": "Final Fantasy VII Revelation",
@@ -1072,22 +1128,6 @@
    ],
    "atualizado": "2026-12-10"
   },
-  "injustice-3": {
-   "nome": "Injustice 3",
-   "data": "2027-04-27",
-   "historico": [],
-   "visto_em": "2026-12-11",
-   "tipo": "jogo",
-   "publisher": "Warner Bros. Games",
-   "genero": "Luta",
-   "porte": "AAA",
-   "confirmada": false,
-   "fonte": [
-    "PC Gamer",
-    "https://www.pcgamer.com/gaming-industry/live/news/the-game-awards-2026-live-coverage/"
-   ],
-   "atualizado": "2026-12-11"
-  },
   "lords-of-the-fallen-ii": {
    "nome": "Lords of the Fallen II",
    "data": "2027-04-29",
@@ -1101,13 +1141,38 @@
    "visto_em": "2026-12-09",
    "atualizado": "2026-12-11",
    "tipo": "jogo",
-   "genero": "RPG de ação",
+   "genero": "RPG",
    "porte": "AAA",
+   "confirmada": true,
+   "fonte": [
+    "Xbox Wire",
+    "https://news.xbox.com/en-us/2026/12/10/how-the-umbral-grapple-is-evolving-combat-for-lords-of-the-fallen-ii"
+   ],
+   "plataformas": [
+    "Xbox Series"
+   ],
+   "publisher": "CI Games"
+  },
+  "back-4-blood-2": {
+   "nome": "Back 4 Blood 2",
+   "data": "2027-05",
+   "historico": [
+    {
+     "em": "2026-12-11",
+     "de": "2027-05-27",
+     "para": "2027-05"
+    }
+   ],
+   "visto_em": "2026-12-11",
+   "tipo": "jogo",
+   "genero": "tiro",
    "confirmada": false,
    "fonte": [
-    "PC Gamer",
-    "https://www.pcgamer.com/gaming-industry/live/news/the-game-awards-2026-live-coverage/"
-   ]
+    "Game Informer",
+    "https://gameinformer.com/the-game-awards-2026/2026/12/10/back-4-blood-2-announced-with-a-may-release-date"
+   ],
+   "atualizado": "2026-12-11",
+   "estudio": "Turtle Rock Studios"
   },
   "god-of-war-laufey": {
    "nome": "God of War Laufey",
@@ -1122,20 +1187,6 @@
    "publisher": "Sony",
    "genero": "Ação",
    "porte": "AAA",
-   "confirmada": false,
-   "fonte": [
-    "PC Gamer",
-    "https://www.pcgamer.com/gaming-industry/live/news/the-game-awards-2026-live-coverage/"
-   ],
-   "atualizado": "2026-12-11"
-  },
-  "back-4-blood-2": {
-   "nome": "Back 4 Blood 2",
-   "data": "2027-05-27",
-   "historico": [],
-   "visto_em": "2026-12-11",
-   "tipo": "jogo",
-   "genero": "Tiro co-op",
    "confirmada": false,
    "fonte": [
     "PC Gamer",
@@ -1216,6 +1267,35 @@
    ],
    "atualizado": "2026-12-11"
   },
+  "resident-evil-veronica": {
+   "nome": "Resident Evil Veronica",
+   "data": "2027-T3",
+   "historico": [
+    {
+     "em": "2026-12-11",
+     "de": "2027",
+     "para": "2027-T3"
+    }
+   ],
+   "visto_em": "2026-12-09",
+   "porte": "AAA",
+   "atualizado": "2026-12-11",
+   "tipo": "jogo",
+   "plataformas": [
+    "PS5",
+    "Xbox Series",
+    "Switch 2",
+    "PC"
+   ],
+   "estudio": "Capcom",
+   "publisher": "Capcom",
+   "genero": "terror",
+   "confirmada": false,
+   "fonte": [
+    "Game Informer",
+    "https://gameinformer.com/the-game-awards-2026/2026/12/10/resident-evil-veronica-capcoms-next-re-remake-launches-fall-2027"
+   ]
+  },
   "secret-level-2a-temporada": {
    "nome": "Secret Level (2ª temporada)",
    "data": "2027-T3",
@@ -1244,6 +1324,25 @@
    ],
    "atualizado": "2026-12-11"
   },
+  "the-simpsons-hit-run-remaster": {
+   "nome": "The Simpsons: Hit & Run Remaster",
+   "data": "2027-T3",
+   "historico": [],
+   "visto_em": "2026-12-11",
+   "plataformas": [
+    "PS5",
+    "Xbox Series",
+    "Switch 2",
+    "PC"
+   ],
+   "estudio": "Beenox",
+   "publisher": "Activision",
+   "fonte": [
+    "Gematsu",
+    "https://www.gematsu.com/2026/12/the-simpsons-hit-run-remake-announced-for-ps5-xbox-series-switch-2-and-pc"
+   ],
+   "atualizado": "2026-12-11"
+  },
   "kingdom-hearts-iv": {
    "nome": "Kingdom Hearts IV",
    "data": "2027-T4",
@@ -1267,14 +1366,14 @@
    "historico": [],
    "visto_em": "2026-12-11",
    "tipo": "jogo",
-   "estudio": "Certain Affinity",
+   "estudio": "2K",
    "publisher": "2K",
-   "genero": "Tiro",
+   "genero": "tiro",
    "porte": "AAA",
    "confirmada": false,
    "fonte": [
-    "PC Gamer",
-    "https://www.pcgamer.com/gaming-industry/live/news/the-game-awards-2026-live-coverage/"
+    "Eurogamer",
+    "https://www.eurogamer.net/bioshock-remake-game-awards-reveal-trailer"
    ],
    "atualizado": "2026-12-11"
   },
@@ -1286,12 +1385,12 @@
    "tipo": "jogo",
    "estudio": "Capcom",
    "publisher": "Capcom",
-   "genero": "Ação",
+   "genero": "ação",
    "porte": "AAA",
    "confirmada": false,
    "fonte": [
-    "PC Gamer",
-    "https://www.pcgamer.com/gaming-industry/live/news/the-game-awards-2026-live-coverage/"
+    "Eurogamer",
+    "https://www.eurogamer.net/dead-rising-wreckoning-the-game-awards-2028"
    ],
    "atualizado": "2026-12-11"
   },
@@ -1302,13 +1401,14 @@
    "visto_em": "2026-12-11",
    "tipo": "jogo",
    "estudio": "Hazelight",
-   "genero": "Co-op",
+   "genero": "aventura",
    "confirmada": false,
    "fonte": [
-    "PC Gamer",
-    "https://www.pcgamer.com/gaming-industry/live/news/the-game-awards-2026-live-coverage/"
+    "IGN",
+    "https://www.ign.com/articles/it-takes-another-two-announced-by-hazelight-releasing-in-2028"
    ],
-   "atualizado": "2026-12-11"
+   "atualizado": "2026-12-11",
+   "publisher": "EA"
   },
   "the-witcher-4": {
    "nome": "The Witcher 4",
@@ -1316,14 +1416,14 @@
    "historico": [],
    "visto_em": "2026-12-11",
    "tipo": "jogo",
-   "estudio": "CD Projekt RED",
+   "estudio": "CD Projekt Red",
    "publisher": "CD Projekt",
    "genero": "RPG",
    "porte": "AAA",
    "confirmada": false,
    "fonte": [
     "PC Gamer",
-    "https://www.pcgamer.com/gaming-industry/live/news/the-game-awards-2026-live-coverage/"
+    "https://www.pcgamer.com/games/the-witcher/witcher-4-tankred-thyssen"
    ],
    "acompanhado": true,
    "atualizado": "2026-12-11"
@@ -1403,13 +1503,14 @@
    "visto_em": "2026-12-11",
    "tipo": "jogo",
    "publisher": "2K",
-   "genero": "Tiro",
+   "genero": "tiro",
    "confirmada": false,
    "fonte": [
-    "PC Gamer",
-    "https://www.pcgamer.com/gaming-industry/live/news/the-game-awards-2026-live-coverage/"
+    "Eurogamer",
+    "https://www.eurogamer.net/bioshock-4-game-awards-2k-reveal"
    ],
-   "atualizado": "2026-12-11"
+   "atualizado": "2026-12-11",
+   "estudio": "Cloud Chamber"
   },
   "blight-survival": {
    "nome": "Blight: Survival",
@@ -1538,15 +1639,17 @@
    "visto_em": "2026-12-10",
    "tipo": "jogo",
    "plataformas": [
+    "PS5",
     "Xbox Series",
+    "Switch 2",
     "PC"
    ],
    "estudio": "Saber Interactive",
    "genero": "RPG",
    "porte": "AAA",
    "fonte": [
-    "PC Gamer",
-    "https://www.pcgamer.com/gaming-industry/live/news/the-game-awards-2026-live-coverage/"
+    "Gematsu",
+    "https://www.gematsu.com/2026/12/star-wars-knights-of-the-old-republic-remake-re-revealed-for-ps5-xbox-series-switch-2-and-pc"
    ],
    "atualizado": "2026-12-11",
    "confirmada": false

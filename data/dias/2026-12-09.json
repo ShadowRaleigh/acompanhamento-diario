@@ -221,7 +221,18 @@
      ],
      "ed": "manha"
     }
-   ]
+   ],
+   "more": {
+    "label": "Mais manchetes (não checadas)",
+    "rows": [
+     [
+      "Azerbaijan opposition leader Karimli sentenced to 17 years in prison",
+      "Líder da oposição do Azerbaijão é condenado a 17 anos.",
+      "https://www.dw.com/en/azerbaijan-opposition-leader-karimli-sentenced-to-17-years-in-prison/a-80036095?maca=en-rss-en-all-1573-rdf",
+      "DW"
+     ]
+    ]
+   }
   },
   {
    "id": "brasil",
@@ -672,6 +683,41 @@
    ]
   },
   {
+   "id": "tecnologia",
+   "name": "Tecnologia",
+   "title": "Tecnologia",
+   "items": [],
+   "more": {
+    "label": "Mais manchetes (não checadas)",
+    "rows": [
+     [
+      "Samsung takes a chill bill: $14.5 billion for datacenter cooling outfit Modexus",
+      "Samsung compra a Modexus por US$ 14,5 bilhões.",
+      "https://www.theregister.com/off-prem/2026/12/09/samsung-takes-a-chill-bill-145-billion-for-datacenter-cooling-outfit-modexus/5315465",
+      "The Register"
+     ],
+     [
+      "AI appetite pushes colocation revenue past $20B a quarter",
+      "Receita de colocation passa de US$ 20 bilhões por trimestre.",
+      "https://www.theregister.com/off-prem/2026/12/09/ai-appetite-pushes-colocation-revenue-past-20b-a-quarter/5315615",
+      "The Register"
+     ],
+     [
+      "Hargreaves Lansdown breach exposes investor details and holdings balances",
+      "Vazamento na Hargreaves Lansdown expõe dados de investidores.",
+      "https://www.theregister.com/security/2026/12/09/hargreaves-lansdown-breach-exposes-investor-details-and-holdings-balances/5315649",
+      "The Register"
+     ],
+     [
+      "OpenWrt shrinks security support window, citing its small and part-time team",
+      "OpenWrt reduz janela de suporte de segurança.",
+      "https://www.theregister.com/security/2026/12/09/openwrt-shrinks-security-support-window-citing-its-small-and-part-time-team/5315472",
+      "The Register"
+     ]
+    ]
+   }
+  },
+  {
    "id": "tech",
    "name": "Tecnologia",
    "title": "Tecnologia",
@@ -803,6 +849,23 @@
      "ed": "manha"
     }
    ]
+  },
+  {
+   "id": "financas",
+   "name": "Finanças",
+   "title": "Finanças",
+   "items": [],
+   "more": {
+    "label": "Mais manchetes (não checadas)",
+    "rows": [
+     [
+      "Latest Oil Market News and Analysis for Dec. 10",
+      "Petróleo caminha para queda semanal.",
+      "https://www.bloomberg.com/news/articles/2026-12-09/latest-oil-market-news-and-analysis-for-dec-10",
+      "Bloomberg"
+     ]
+    ]
+   }
   },
   {
    "id": "portfolio",
