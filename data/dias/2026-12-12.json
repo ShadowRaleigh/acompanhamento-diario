@@ -1,0 +1,148 @@
+{
+ "data": "2026-12-12",
+ "edicoes": [
+  {
+   "tipo": "manha",
+   "hora": "09:58",
+   "tldr": [
+    "O catálogo do coletor não trouxe nenhum item novo desde a edição de ontem de manhã, então esta edição não tem notícias novas nos tópicos mundo, brasil, jogos e tecnologia e repete só o que segue em aberto.",
+    "No Brasil, o PL das receitas do ajuste fiscal vai à sanção e a PEC de gastos ainda precisa do segundo turno na Câmara, o que decide se o efeito fiscal chega perto dos R$ 100 bilhões anunciados.",
+    "No mundo, o governo minoritário de Gadi Eisenkot em Israel depende de votos árabes para sobreviver às primeiras votações, e os EUA ainda lidam com o prazo para evitar nova paralisação do governo.",
+    "Em jogos, o calendário pós-The Game Awards segue cheio (Duskbloods em 18 de março, novo Armored Core e retorno de The Witcher 4), mas faltam datas confirmadas por fonte oficial no catálogo.",
+    "Em tecnologia, a promessa de Jensen Huang de manter a propriedade dos sistemas vendidos às nuvens e o financiamento dos data centers de IA continuam sem desfecho.",
+    "Em finanças, o Motley Fool argumenta que juros mais altos pesam sobre ações de IA e que a Kinsale está dividindo analistas da própria casa, dois temas que tocam uma carteira concentrada em tecnologia.",
+    "O Fed deve decidir sobre nova alta em janeiro e a audiência do caso Lisa Cook é na segunda, 14/12, os dois próximos pontos de atenção para juros e mercado."
+   ],
+   "rodape": "A última coleta do catálogo é de 04:47 UTC de 11/12; mesmo depois de esperar 15 minutos e clonar de novo, não chegou nada novo, então mundo, brasil, jogos, tecnologia e a parte de notícias de finanças ficaram abaixo do piso de 5 itens (zero). É a segunda edição seguida sem coleta; vale conferir se o coletor parou de rodar. Entraram só os três itens do Fool (e-mails de 11 e 12/12), que não contam para o piso."
+  }
+ ],
+ "secoes": [
+  {
+   "id": "financas",
+   "name": "Finanças",
+   "title": "Finanças",
+   "items": [
+    {
+     "t": "Fool: duelo sobre a Kinsale Capital, queda no crescimento é pausa ou começo de uma desaceleração longa?",
+     "s": "Duas equipes do Motley Fool divergem sobre a seguradora Kinsale: Hidden Gems vê a queda de prêmios como pausa e Rule Breakers teme que a concorrência force cortes de preço.",
+     "sub": "fool",
+     "peso": 2,
+     "fio": "fool-kinsale",
+     "pub": "2026-12-12",
+     "d": [
+      "Segundo o e-mail, Hidden Gems recomendou a ação mais de 50 vezes em cinco anos e Rule Breakers uma vez; as notas de Superscore são 91 e 72.",
+      "Matt Frankel (Hidden Gems) lembra que no terceiro trimestre o lucro operacional por ação subiu 9,4%, o índice combinado ficou em 75,4% e a receita de investimentos cresceu 17,5%, e vê a queda de quase 5% nos prêmios escritos como efeito de preços mais baixos dos rivais em propriedade comercial.",
+      "Jason Hall (Rule Breakers), acionista que reduziu um pouco a posição, diz que a rentabilidade atraiu concorrentes e que os prêmios de propriedade comercial caíram cerca de 30% em nove meses; para ele, a Kinsale pode ter de cortar preços ou encolher.",
+      "O Fool apresenta o caso como debate aberto, sem veredito."
+     ],
+     "gap": "A Kinsale não está na carteira do Z e o catálogo não trouxe balanço ou comunicado da empresa para conferir os números citados.",
+     "flag": "opinião do Fool",
+     "ed": "manha"
+    },
+    {
+     "t": "Fool: juros mais altos são ruins para ações de IA, escreve Jim Mueller",
+     "s": "Em texto do Motley Fool, Jim Mueller pergunta se, com o Fed subindo juros e a Nscale reduzindo um data center por falta de financiamento, é hora de rever a exposição a ações de IA.",
+     "sub": "fool",
+     "peso": 2,
+     "fio": "nscale-anthropic",
+     "pub": "2026-12-11",
+     "d": [
+      "O argumento do Fool: o Fed elevou os juros e sinaliza novas altas, o que encarece o financiamento da infraestrutura de IA.",
+      "O e-mail usa como exemplo a Nscale, que já reduziu um data center por causa do custo de capital.",
+      "O fechamento de sexta, segundo o mesmo e-mail: S&P 500 em 7.066 (+0,28%), Nasdaq em 23.588 (+1,09%), Dow em 48.994 (-0,31%) e bitcoin em 46.669 (-1,29%)."
+     ],
+     "why": "A carteira é concentrada em infraestrutura de IA e semicondutores; o texto dá a visão do Fool, não uma conclusão do Diário.",
+     "next": "Fed em janeiro e audiência de Lisa Cook em 14/12.",
+     "gap": "O e-mail traz só o resumo; o texto completo de Mueller não foi lido.",
+     "flag": "opinião do Fool",
+     "ed": "manha"
+    },
+    {
+     "t": "Fool: Medtronic estuda sair de partes do negócio na China após o primeiro investor day em seis anos",
+     "s": "O CEO Geoff Martha disse à Reuters, segundo o Fool, que a Medtronic pode deixar partes da China, onde compras centralizadas do governo pressionam os preços.",
+     "sub": "fool",
+     "peso": 2,
+     "fio": "fool-medtronic",
+     "pub": "2026-12-11",
+     "d": [
+      "A China responde por 6% a 7% da receita global, e a empresa espera crescimento de baixo a médio dígito por lá.",
+      "A gestão prevê acelerar o crescimento orgânico de 5,8% no último ano fiscal para cerca de 7,5% neste e buscar expansão de meio ponto percentual de margem por ano.",
+      "O Fool lembra que a Medtronic é uma Foundational Stock do serviço Dividend Investor, sem dar recomendação nova no e-mail."
+     ],
+     "gap": "A Medtronic não está na carteira do Z e não há texto da Reuters no catálogo.",
+     "flag": "opinião do Fool",
+     "ed": "manha"
+    }
+   ],
+   "week": [
+    [
+     "Seg 14/12",
+     "Audiência do comitê da Casa Branca sobre Lisa Cook; sessão administrativa do STF sobre policiais em gabinetes."
+    ],
+    [
+     "Qui 17/12",
+     "Liquidação dos títulos panda do Brasil e Orçamento de 2027."
+    ],
+    [
+     "Semana que vem",
+     "Balanço da Micron, sem dia exato nos textos lidos antes."
+    ]
+   ]
+  },
+  {
+   "id": "acompanhar",
+   "name": "Vale acompanhar",
+   "title": "Vale acompanhar",
+   "items": [
+    {
+     "t": "Pacote fiscal: PEC no 2º turno e sanção do PL",
+     "fio": "pacote-fiscal",
+     "pub": "2026-12-11",
+     "s": "A Câmara terminou o PL das receitas; falta o 2º turno da PEC e a sanção.",
+     "next": "Votações da Câmara e Orçamento de 2027 em 17/12.",
+     "ed": "manha"
+    },
+    {
+     "t": "Nvidia: multas, NDAA e o novo modelo de vendas",
+     "fio": "nvidia-10q",
+     "pub": "2026-12-11",
+     "s": "O plano de reter a propriedade dos sistemas depende de aceitação do Congresso e dos clientes.",
+     "next": "Votação do NDAA e novos documentos da SEC.",
+     "ed": "manha"
+    },
+    {
+     "t": "Financiamento de data centers de IA depois da Nscale",
+     "fio": "nscale-anthropic",
+     "pub": "2026-12-11",
+     "s": "A Nvidia diz que parceiros enfrentam atrasos para captar recursos; Micron e SanDisk dão sinais mistos.",
+     "next": "Balanço da Micron na semana que vem.",
+     "ed": "manha"
+    },
+    {
+     "t": "Juros: Fed em janeiro e Lisa Cook",
+     "fio": "fed-copom-dez",
+     "pub": "2026-12-11",
+     "s": "O mercado espera nova alta em janeiro, e a audiência sobre Cook é segunda.",
+     "next": "14/12 e a reunião do Fed em janeiro.",
+     "ed": "manha"
+    },
+    {
+     "t": "Israel: coalizão Eisenkot",
+     "fio": "israel-governo-eisenkot",
+     "pub": "2026-12-11",
+     "s": "O governo minoritário precisa manter votos árabes e lidar com o fim da isenção militar.",
+     "next": "Primeiras votações e encontro com Trump.",
+     "ed": "manha"
+    },
+    {
+     "t": "Catálogo de lançamentos pós-TGA",
+     "fio": "tga-2026",
+     "pub": "2026-12-11",
+     "s": "Dezenas de datas anunciadas; várias só com janela.",
+     "next": "Datas do Armored Core, Witcher 4 e outros.",
+     "ed": "manha"
+    }
+   ]
+  }
+ ]
+}
