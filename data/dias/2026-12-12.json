@@ -14,6 +14,18 @@
     "O Fed deve decidir sobre nova alta em janeiro e a audiência do caso Lisa Cook é na segunda, 14/12, os dois próximos pontos de atenção para juros e mercado."
    ],
    "rodape": "A última coleta do catálogo é de 04:47 UTC de 11/12; mesmo depois de esperar 15 minutos e clonar de novo, não chegou nada novo, então mundo, brasil, jogos, tecnologia e a parte de notícias de finanças ficaram abaixo do piso de 5 itens (zero). É a segunda edição seguida sem coleta; vale conferir se o coletor parou de rodar. Entraram só os três itens do Fool (e-mails de 11 e 12/12), que não contam para o piso."
+  },
+  {
+   "tipo": "noite",
+   "hora": "19:50",
+   "tldr": [
+    "O coletor não gravou nada novo desde as 04:47 UTC de 11/12, mesmo depois de esperar cerca de 15 minutos e conferir de novo, então esta edição da noite não traz notícias novas em mundo, brasil, jogos, tecnologia e finanças.",
+    "Nenhum e-mail novo do Motley Fool chegou depois da edição da manhã, por isso também não há item de opinião do Fool nesta edição.",
+    "Seguem em aberto, como na edição da manhã: a PEC do ajuste fiscal ainda precisa do segundo turno na Câmara e o projeto de receitas aguarda sanção, o que decide o efeito fiscal esperado.",
+    "Na segunda, 14/12, é a audiência do caso Lisa Cook, e a reunião do Fed em janeiro define se vem nova alta de juros.",
+    "Para a semana que vem, o balanço da Micron e as votações do pacote fiscal e do NDAA são os próximos pontos de atenção."
+   ],
+   "rodape": "O coletor parou: a última coleta é de 04:47 UTC de 11/12, é a terceira edição seguida sem item novo e os cinco tópicos ficaram com zero itens, abaixo do piso de 5. Falta no catálogo qualquer notícia posterior a essa hora, de todas as fontes; vale conferir se a rotina do coletor está rodando. Os assuntos em acompanhamento ficam como na edição da manhã."
   }
  ],
  "secoes": [
