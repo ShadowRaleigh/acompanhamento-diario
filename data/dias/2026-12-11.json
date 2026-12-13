@@ -948,6 +948,50 @@
       ]
      ],
      "ed": "manha"
+    },
+    {
+     "t": "Unreal Engine 5.9: agentes de IA no editor e jogos rodando no navegador",
+     "s": "A versão, que Epic trata como a última grande antes do Unreal Engine 6 em acesso antecipado em 2027, integra MCP e assistente para Claude Code, Codex, Cursor e OpenCode no editor.",
+     "sub": "desenvolvimento",
+     "peso": 2,
+     "fio": "motores",
+     "pub": "2026-12-11",
+     "d": [
+      "O Unreal Canvas gera conceitos, imagens, malhas 3D e vídeo a partir de texto ou referências.",
+      "Agentes conectados veem screenshots da viewport e podem perfilar desempenho, depurar e montar fases.",
+      "Jogos passam a rodar em navegadores."
+     ],
+     "why": "Ferramentas de IA em motor que você estuda; a controvérsia de arte generativa pesa em estúdios.",
+     "gap": "O texto não detalha preços nem a mudança de licença citada na edição anterior.",
+     "src": [
+      [
+       "PC Gamer",
+       "https://www.pcgamer.com/hardware/unreal-engine-5-9-is-here-and-surprise-surprise-its-stuffed-with-generative-ai-tools-although-games-can-run-in-web-browsers-now-so-thats-pretty-cool"
+      ]
+     ],
+     "ed": "manha",
+     "add": "2026-12-13"
+    },
+    {
+     "t": "Deadlock: atualização de Natal dá “carvão” a jogadores tóxicos",
+     "s": "A Valve decorou o esconderijo, criou uma trilha de presentes até 12 de janeiro e deixou 0,5% dos jogadores na lista dos “mal-comportados”.",
+     "sub": "estudios",
+     "peso": 2,
+     "fio": "deadlock",
+     "pub": "2026-12-11",
+     "d": [
+      "Cada vitória em partida normal ou ranqueada vale um ponto; Street Brawls pedem duas vitórias por ponto.",
+      "Presentes pequeno, médio e grande exigem 5, 15 e 35 pontos e abrem no dia de Natal."
+     ],
+     "gap": "Sem notas de patch de balanceamento.",
+     "src": [
+      [
+       "PC Gamer",
+       "https://www.pcgamer.com/games/moba/valve-is-giving-coal-to-toxic-players-for-deadlocks-christmas-update-santas-gifts-only-come-to-those-who-wound-up-on-the-nice-list"
+      ]
+     ],
+     "ed": "manha",
+     "add": "2026-12-13"
     }
    ],
    "more": {
@@ -1006,6 +1050,18 @@
       "Final Fantasy VII Revelation ganha trailer.",
       "https://gameinformer.com/the-game-awards-2026/2026/12/10/new-final-fantasy-vii-revelation-highlights-clouds-struggle-advent",
       "Game Informer"
+     ],
+     [
+      "WoW: Forever nerfs its first raids' melee damage by 25%: 'Raid encounters should generally be approachable'",
+      "WoW Forever reduz dano corpo a corpo de raides em 25%.",
+      "https://www.pcgamer.com/games/world-of-warcraft/wow-forever-nerfs-its-first-raids-melee-damage-by-25-percent-raid-encounters-should-generally-be-approachable",
+      "PC Gamer"
+     ],
+     [
+      "How to get the Devil's Rope Gauntlet in GTA 6",
+      "Guia de carro em GTA 6.",
+      "https://www.pcgamer.com/games/grand-theft-auto/gta-6-devils-rope-gauntlet",
+      "PC Gamer"
      ]
     ]
    }
@@ -1288,6 +1344,18 @@
       "Godot 4.8 (item de Jogos).",
       "https://www.phoronix.com/news/Godot-4.8-Released",
       "Phoronix"
+     ],
+     [
+      "The GradScaler implosion: how filtered-out NaN gradients became NaN weights",
+      "Como NaN virou pesos em treino.",
+      "https://www.gilesthomas.com/2026/12/gradscaler-implosion-nans-from-filtered-nans",
+      "Hacker News"
+     ],
+     [
+      "LinkedIn tracking pixel caught leaking private Backblaze B2 file names and IDs",
+      "Pixel do LinkedIn vaza nomes de arquivos do Backblaze B2.",
+      "https://www.tomshardware.com/tech-industry/cyber-security/linkedin-tracking-pixel-caught-leaking-private-backblaze-b2-file-names-and-ids-repeat-of-2021-facebook-mishap-lands-amid-tos-backlash-over-ad-sales-and-ai",
+      "Tom's Hardware"
      ]
     ]
    }
@@ -1543,6 +1611,68 @@
       ]
      ],
      "ed": "manha"
+    },
+    {
+     "t": "Bitcoin tenta se firmar perto de US$ 46 mil depois de queda de 22,6% em uma semana",
+     "s": "A mínima de cerca de US$ 41 mil veio com temor sobre computação quântica depois de alerta da NSA; o TD Cowen cortou a projeção de fim de 2027 de US$ 159 mil para US$ 104 mil.",
+     "sub": "portfolio",
+     "peso": 1,
+     "fio": "bitcoin",
+     "pub": "2026-12-11",
+     "p": [
+      "O bitcoin caiu 22,6% na semana passada, até cerca de US$ 41 mil, e se recuperou para a faixa de US$ 46 mil a US$ 47 mil. The Block liga a queda à preocupação com IA e computação quântica depois de um comunicado da NSA em 2 de dezembro.",
+      "O TD Cowen reduziu 34,6% a projeção para o fim de 2027 e cortou o preço-alvo de cinco empresas de tesouraria de cripto: Strategy, Strive, Sharplink, Nakamoto e Smarter Web Company. O analista Lance Vitanza escreve que a recuperação depende de avanços em segurança resistente a quântica, com possível consenso em 2027 e implementação em 2028. A meta do ether caiu para US$ 2.579.",
+      "Os mineradores sofrem: o hashprice caiu para cerca de US$ 21 por petahash por dia, 63% abaixo do fundo de 2022, e a dificuldade deveria cair cerca de 7,25% no sábado. O JPMorgan estima custo de produção de US$ 86 mil.",
+      "Do lado cético, o estrategista Mike McGlone, da Bloomberg Intelligence, compara o bitcoin à prata (que passou de US$ 100 e caiu a cerca de US$ 44) e vê risco de reversão. Executivos da Strategy e da Strive dizem que a ameaça quântica é exagerada."
+     ],
+     "d": [
+      "Liquidações de posições compradas em futuros chegaram a US$ 9,97 bilhões no 4º trimestre, o 2º maior nível da história.",
+      "Ethereum adiou atualizações não críticas para acelerar a migração a consenso à prova de computação quântica."
+     ],
+     "why": "Bitcoin está na sua carteira; o movimento mostra a sensibilidade a juros altos e à narrativa quântica.",
+     "next": "Ajuste de dificuldade de mineração; movimentos em ETFs; sinais sobre proteção contra quântica.",
+     "gap": "Os textos não trazem o preço de fechamento desta manhã.",
+     "flag": "opiniões atribuídas a analistas",
+     "src": [
+      [
+       "The Block",
+       "https://www.theblock.co/news/markets/2026-12-11-td-cowen-cuts-year-end-2027-bitcoin-forecast-to-104000-lowers-crypto-treasury-stock-targets-after-quantum-selloff-454733"
+      ],
+      [
+       "The Block",
+       "https://www.theblock.co/news/ecosystems/2026-12-11-bitcoin-miners-face-revenue-squeeze-hashprice-falls-63-below-2022-bear-market-lows-454729"
+      ],
+      [
+       "The Block",
+       "https://www.theblock.co/newsletters/the-daily/2026-12-11-bitcoin-long-liquidations-near-10-billion-in-q4-dormant-btc-whale-moves-28-million-after-15-years-and-more-454665"
+      ],
+      [
+       "Yahoo Finance",
+       "https://finance.yahoo.com/markets/crypto/articles/mike-mcglone-sounds-alarm-bitcoin-074129157.html"
+      ]
+     ],
+     "ed": "manha",
+     "add": "2026-12-13"
+    },
+    {
+     "t": "Coinbase vence na justiça de Washington: staking não é valor mobiliário",
+     "s": "O juiz Terry Schuh arquivou as acusações do estado, incluindo multa de US$ 4 milhões, depois de 3,5 anos de disputa.",
+     "sub": "mercado",
+     "peso": 2,
+     "fio": "coinbase",
+     "pub": "2026-12-11",
+     "d": [
+      "A decisão foi por julgamento sumário, sob a lei estadual."
+     ],
+     "gap": "A decisão é de primeira instância e cabe recurso.",
+     "src": [
+      [
+       "The Block",
+       "https://www.theblock.co/news/business/2026-12-11-washington-coinbase-staking-case-454684"
+      ]
+     ],
+     "ed": "manha",
+     "add": "2026-12-13"
     }
    ],
    "more": {
@@ -1607,6 +1737,24 @@
       "R$ 81 bi em CRIs e CRAs vencem até 2028.",
       "https://www.seudinheiro.com/2026/renda-fixa/r-81-bi-em-cris-e-cras-vencem-ate-2028-quem-reaplicar-pode-pagar-pedagio-de-5-de-ir-rejk",
       "Seu Dinheiro"
+     ],
+     [
+      "Japanese conglomerate SBI’s stake in XRP treasury firm Evernorth plunges 57% in value",
+      "SBI perde 57% em fatia na Evernorth.",
+      "https://www.theblock.co/news/business/2026-12-11-japans-sbi-paper-loss-evernorth-454689",
+      "The Block"
+     ],
+     [
+      "Three dormant Ethereum addresses wake up to move $133 million in ETH after more than 10 years",
+      "Três endereços de Ethereum voltam a se mexer.",
+      "https://www.theblock.co/news/markets/2026-12-11-three-dormant-ethereum-addresses-wake-up-to-move-133-million-in-eth-after-more-than-10-years-454704",
+      "The Block"
+     ],
+     [
+      "Bitcoin would recover ‘pretty fast’ if hackers stole and dumped Satoshi’s coins, BitGo CEO says",
+      "Bitcoin se recuperaria rápido de despejo de moedas de Satoshi, diz CEO da BitGo.",
+      "https://www.theblock.co/news/ecosystems/2026-12-11-bitgo-ceo-says-bitcoin-would-recover-pretty-fast-hackers-stole-dumped-satoshis-coins-454761",
+      "The Block"
      ]
     ]
    },

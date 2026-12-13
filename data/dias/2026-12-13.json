@@ -1,0 +1,1297 @@
+{
+ "data": "2026-12-13",
+ "edicoes": [
+  {
+   "tipo": "manha",
+   "hora": "09:45",
+   "tldr": [
+    "No G20 de Miami, em 14 e 15 de dezembro, Putin entra por vídeo, Zelensky ficou de fora e o jantar de Trump com Xi, na terça, pode prolongar a trégua comercial que vence em 10 de janeiro, embora a Casa Branca não espere anúncios.",
+    "Na Sérvia, a explosão na fábrica Prva Iskra chegou a 13 mortos e 1.772 feridos, a promotoria de crime organizado investiga e sabotagem não foi descartada, o que mantém tensão sobre a indústria de defesa europeia.",
+    "No Brasil, Lula embarca para Miami sem bilateral com Trump e deixa o anúncio dos ministros para depois, o que atrasa a definição da equipe do quarto mandato enquanto o Congresso tenta votar Orçamento e supersalários antes do recesso.",
+    "Em jogos, The Witcher 4 passou de 1 milhão de wishlists em menos de 24 horas e segue previsto para 2028, e a Unreal Engine 5.9 traz agentes de IA ao editor, o que muda o fluxo de trabalho de quem desenvolve.",
+    "Em tecnologia, a OpenAI lançou o Astra, que lê áudio e vídeo como tokens, e um estudo mostrou que agentes de IA invasores perdem horas em jogos-armadilha, o que abre uma defesa barata para a segurança de nuvem.",
+    "Em finanças, o bitcoin tenta se firmar perto de US$ 46 mil depois de cair 22,6% em uma semana e o TD Cowen cortou a projeção para o fim de 2027 a US$ 104 mil, enquanto a Nvidia segue sob o escrutínio do Congresso por chips que chegaram à China.",
+    "Na semana, o Brasil tem o STF julgando a escala 6x1 (14 a 15/12), a LDO de 2027 na terça e a vigência da primeira fase na quarta, e o mercado acompanha a estratégia da BP na terça."
+   ],
+   "rodape": "Domingo de manhã com coleta fraca: jogos teve só 13 itens, quase nada de estúdios acompanhados (Valve só pelo Deadlock; nada de FromSoftware, Kojima, Sandfall, Klei, Red Hook, Motion Twin) e faltaram fontes primárias do governo (Planalto, Câmara, Senado, STF) e de empresas da carteira. Nenhum e-mail novo do Motley Fool chegou desde a última edição, e artigos do Yahoo Finance do Fool entraram só como contexto; textos do NYT, Bloomberg, FT e vídeos da Al Jazeera vieram só em resumo. Também não chegou fechamento de preços de sexta nem balanços da semana."
+  }
+ ],
+ "secoes": [
+  {
+   "id": "mundo",
+   "name": "Mundo",
+   "title": "Mundo",
+   "items": [
+    {
+     "t": "Rússia e Ucrânia: trégua de fim de ano, troca de prisioneiros e míssil Sarmat em alerta",
+     "s": "Zelensky aceitou as tréguas de feriado propostas por Trump e diz que a maior troca de prisioneiros da guerra está sendo preparada; Putin afirma que o ICBM Sarmat já está em serviço de combate.",
+     "peso": 2,
+     "fio": "russia-ucrania",
+     "pub": "2026-12-13",
+     "d": [
+      "Zelensky disse ter falado 50 minutos com Trump na sexta e aceitado as tréguas de fim de ano; Trump cobrou um acordo “assinado” e citou 25 mil mortos por mês.",
+      "A troca de prisioneiros preparada em negociação liderada pelos EUA deve ocorrer “em breve”, segundo Zelensky.",
+      "A Bloomberg relata que Putin disse que o míssil nuclear intercontinental Sarmat entrou em serviço de combate, cumprindo promessa feita em maio (só o resumo do feed foi coletado)."
+     ],
+     "flag": "fonte única",
+     "next": "Início das tréguas e a troca de prisioneiros; conversa sobre a guerra no G20.",
+     "gap": "Os textos não informam as datas exatas das tréguas nem o número de prisioneiros. Sobre o Sarmat, só há o resumo da Bloomberg.",
+     "src": [
+      [
+       "Al Jazeera",
+       "https://www.aljazeera.com/news/2026/12/13/trumps-g20-to-feature-putin-on-zoom-dinner-with-xi-amid-global-tensions"
+      ],
+      [
+       "Bloomberg",
+       "https://www.bloomberg.com/news/articles/2026-12-13/russia-now-has-sarmat-missile-system-on-combat-duty-putin-says"
+      ]
+     ],
+     "ed": "manha"
+    },
+    {
+     "t": "Sérvia: explosão em fábrica de explosivos chega a 13 mortos e 1.772 feridos",
+     "s": "A promotoria de crime organizado assumiu a investigação e o governo interino não descarta sabotagem, enquanto a cidade de Barič, com cerca de 6 mil moradores, foi evacuada e não deve ser habitável.",
+     "peso": 1,
+     "fio": "servia-explosao",
+     "pub": "2026-12-13",
+     "d": [
+      "Dois corpos foram achados neste domingo, elevando o total a 13 mortos, entre eles um policial e um bombeiro; são 1.772 feridos, 41 deles crianças (uma em UTI). Mais de 20 trabalhadores chineses de empresas vizinhas ficaram feridos, sem gravidade.",
+      "O ministro da Defesa interino, Bratislav Gasic, diz que sabotagem “não pode ser descartada”; o presidente interino, Aleksandar Čupić, pediu que a imprensa evite especular; a agência de segurança militar VBA diz que ainda não dá para distinguir sabotagem, acidente técnico ou erro humano.",
+      "A Sérvia declarou três dias de luto. A água da região está contaminada e não deve ser consumida; o ar é considerado seguro. Houve tremor de magnitude 2,8 registrado por instituto sismológico local.",
+      "O Guardian reporta que a Sérvia suspendeu exportações de munição em junho de 2025, mas elas teriam sido retomadas; Rússia ofereceu ajuda e solidariedade, embora tenha criticado Belgrado por munição sérvia que acabou na Ucrânia. O texto da DW lembra que a Sérvia vive transição política, com governo interino depois da derrota eleitoral de Aleksandar Vučić em outubro."
+     ],
+     "next": "Resultado da investigação; reunião do conselho de segurança nacional; risco de novas detonações no local.",
+     "gap": "Nenhum texto traz causa confirmada. A alegação do opositor Zdravko Ponos sobre transporte de 16 toneladas de explosivos na segunda não foi confirmada oficialmente.",
+     "src": [
+      [
+       "DW",
+       "https://www.dw.com/en/serbian-prosecutors-probe-deadly-blast-at-explosives-factory/a-80211425"
+      ],
+      [
+       "The Guardian",
+       "https://www.theguardian.com/world/live/2026/dec/13/serbia-aftermath-deadly-blast-explosive-factory-prva-iskra-baric-belgrade-latest-updates"
+      ],
+      [
+       "BBC",
+       "https://www.bbc.co.uk/news/videos/cw0k6myvv1ldo"
+      ],
+      [
+       "France 24",
+       "https://www.france24.com/en/serbia-begins-three-days-of-national-mourning-after-deadly-explosives-plant-blast"
+      ]
+     ],
+     "ed": "manha"
+    },
+    {
+     "t": "Cuba: Trump minimiza relatos de ação militar, mas diz que “algo vai acontecer”",
+     "s": "Depois de reportagens sobre oferta de exílio a líderes cubanos e possível incursão até o fim do ano, Trump disse que não pensa nisso “ainda”, mas que Cuba está em situação crítica.",
+     "peso": 2,
+     "fio": "cuba-eua",
+     "pub": "2026-12-13",
+     "d": [
+      "O New York Times informou que Washington ofereceu exílio na Turquia a três a seis autoridades cubanas, incluindo Miguel Díaz-Canel e Raúl Castro; a Atlantic disse que uma incursão poderia ocorrer antes do fim do ano, dependendo da aprovação de Trump e Marco Rubio.",
+      "Trump respondeu que “algo provavelmente vai acontecer com Cuba num futuro não muito distante”, citando a crise energética agravada pelo embargo de combustíveis.",
+      "Díaz-Canel diz que Havana reforça suas defesas contra uma ameaça “real e crescente”."
+     ],
+     "next": "Novas reportagens e declarações da Casa Branca; reação cubana.",
+     "gap": "O texto coletado é cortado antes da resposta completa de Díaz-Canel; não traz confirmação oficial dos planos.",
+     "src": [
+      [
+       "DW",
+       "https://www.dw.com/en/trump-plays-down-reports-of-possible-us-military-action-against-cuba/a-80211462"
+      ]
+     ],
+     "ed": "manha"
+    },
+    {
+     "t": "Israel: atos rivais em Tel Aviv e 16 prisões no segundo fim de semana do governo Eisenkot",
+     "s": "Apoiadores de Netanyahu protestaram contra o novo governo com gritos anti-árabes e entraram em choque com a polícia, enquanto milhares foram à Praça dos Reféns apoiar o novo premiê.",
+     "peso": 2,
+     "fio": "israel-governo-eisenkot",
+     "pub": "2026-12-13",
+     "flag": "fonte única",
+     "d": [
+      "Segundo a France 24, o protesto da rua Kaplan terminou com 16 detidos depois de incidentes violentos.",
+      "O New York Times diz que milhares atenderam ao chamado de Netanyahu para protestar; o resumo do jornal confirma choques com a polícia e slogans anti-árabes."
+     ],
+     "next": "Primeiras votações do governo minoritário e dependência de votos árabes (fio em acompanhamento).",
+     "gap": "Os dois textos vieram só em resumo do feed, sem o corpo da matéria.",
+     "src": [
+      [
+       "France 24",
+       "https://www.france24.com/en/israelis-hold-rival-rallies-for-and-against-eisenkot"
+      ],
+      [
+       "The New York Times",
+       "https://www.nytimes.com/2026/12/12/world/middleeast/tel-aviv-israel-protest-netanyahu.html"
+      ]
+     ],
+     "ed": "manha"
+    },
+    {
+     "t": "Haiti: milhares são evacuados de Carrefour em ofensiva contra gangues com tropas salvadorenhas",
+     "s": "As forças de segurança, apoiadas por soldados de El Salvador, combatem gangues na cidade vizinha à capital, e mais de 2.800 pessoas já tinham saído entre 1º e 9 de dezembro.",
+     "peso": 2,
+     "fio": "haiti-gangues",
+     "pub": "2026-12-13",
+     "d": [
+      "Famílias lotaram barcos no porto de Carrefour rumo a abrigos em Léogâne; moradores dizem que muitos não conhecem ninguém lá.",
+      "Bukele enviou mais de 2 mil soldados para resgatar quatro aviadores salvadorenhos desaparecidos depois de uma emboscada de gangues em 18 de outubro.",
+      "A ONU aponta falta de alimentos e água potável."
+     ],
+     "next": "Evolução da ofensiva e da situação humanitária.",
+     "gap": "Não há balanço de mortos nem de territórios retomados nos textos.",
+     "src": [
+      [
+       "DW",
+       "https://www.dw.com/en/haiti-gang-violence-near-capital-city-sees-thousands-evacuated/a-80210976"
+      ],
+      [
+       "Al Jazeera",
+       "https://www.aljazeera.com/news/2026/12/13/haiti-evacuates-thousands-from-city-near-capital-as-forces-battle-gangs"
+      ]
+     ],
+     "ed": "manha"
+    },
+    {
+     "t": "França 2027: ecologistas aprovam aliança com Mélenchon e Lisnard faz seu primeiro grande comício",
+     "s": "Com 67% dos votos dos filiados, os Verdes apoiam Mélenchon e Marine Tondelier sai da corrida; à direita, David Lisnard tenta mostrar que a ascensão nas pesquisas não é passageira.",
+     "peso": 2,
+     "fio": "franca-2027",
+     "pub": "2026-12-13",
+     "d": [
+      "A consulta foi de quinta a domingo; Tondelier diz que as “linhas vermelhas” do partido continuam de pé.",
+      "Lisnard, prefeito de Cannes inspirado em Javier Milei, reúne mais de 12 mil pessoas em Lyon e se apresenta como alternativa a um segundo turno Le Pen contra Mélenchon.",
+      "Macron não pode concorrer a um terceiro mandato consecutivo."
+     ],
+     "next": "Pesquisas depois do comício de Lisnard e antes do recesso de fim de ano.",
+     "gap": "Os textos não trazem números de pesquisa.",
+     "src": [
+      [
+       "France 24",
+       "https://www.france24.com/en/france/20261213-french-green-party-members-approve-alliance-with-far-left-m%C3%A9lenchon"
+      ],
+      [
+       "France 24",
+       "https://www.france24.com/en/france/20261213-french-right-wing-presidential-hopeful-lisnard-holds-key-campaign-rally"
+      ]
+     ],
+     "ed": "manha"
+    },
+    {
+     "t": "EUA: Congresso mudará de mãos em 3 de janeiro e Vance diz que a “era do globalismo acabou”",
+     "s": "Com as últimas disputas decididas na Louisiana, os democratas encerram as eleições de meio de mandato em vitória ampla, e o vice JD Vance passou a falar em desigualdade e “socialismo” a CEOs.",
+     "peso": 2,
+     "fio": "eua-pos-midterm",
+     "pub": "2026-12-13",
+     "d": [
+      "Vance disse a executivos, entre eles Tim Cook, Jamie Dimon e Dario Amodei, que a empresa que não dividir prosperidade com trabalhadores trará “socialismo”, e relacionou a IA a uma população “irritada”.",
+      "Os democratas retomam Câmara e Senado em 3 de janeiro de 2027 (Yahoo Finance); o NYT diz que republicanos venceram as duas disputas restantes na Louisiana e resume a eleição em 14 números, entre eles mais de US$ 12 bilhões em anúncios.",
+      "Vance atribuía a derrota à guerra no Irã e passou a citar preocupações econômicas."
+     ],
+     "why": "Congresso dividido muda o ritmo de regulação de IA e chips (Nvidia) a partir de janeiro.",
+     "next": "Posse do novo Congresso em 3/01.",
+     "gap": "Os textos do NYT vieram só em resumo.",
+     "src": [
+      [
+       "Al Jazeera",
+       "https://www.aljazeera.com/news/2026/12/13/uss-vance-tells-ceos-that-era-of-globalism-is-over"
+      ],
+      [
+       "The New York Times",
+       "https://www.nytimes.com/2026/12/12/us/politics/12pol-louisiana-5th-district-runoff.html"
+      ],
+      [
+       "The New York Times",
+       "https://www.nytimes.com/2026/12/13/us/politics/midterm-elections-by-the-numbers.html"
+      ],
+      [
+       "Yahoo Finance",
+       "https://finance.yahoo.com/markets/stocks/articles/democrats-officially-retake-house-senate-092202590.html"
+      ]
+     ],
+     "ed": "manha"
+    },
+    {
+     "t": "Irã e Golfo: petroleiro atingido em Ormuz, ataques houthis à Arábia Saudita e protestos no Líbano",
+     "s": "Um petroleiro com 19 marinheiros indianos foi atingido por projétil não identificado em 11 de dezembro, e a guerra com o Irã segue pesando sobre a agenda do G20.",
+     "peso": 2,
+     "fio": "iran-guerra",
+     "pub": "2026-12-13",
+     "flag": "fonte única",
+     "d": [
+      "A Bloomberg cita o ministro indiano Sarbananda Sonowal: navio de bandeira das Ilhas Marshall atingido no estreito de Ormuz.",
+      "A Arábia Saudita enfrenta ataques quase diários de houthis, segundo Al Jazeera e France 24; o príncipe herdeiro cancelou a ida a Miami.",
+      "Apoiadores do Hezbollah protestaram pelo 12º dia seguido no Líbano, com choques com forças de segurança (resumo da Al Jazeera)."
+     ],
+     "next": "Navegação em Ormuz e conversas paralelas no G20.",
+     "gap": "Textos só em resumo; sem informação sobre autoria do ataque ao petroleiro.",
+     "src": [
+      [
+       "Bloomberg",
+       "https://www.bloomberg.com/news/articles/2026-12-13/tanker-hit-in-hormuz-had-19-indian-sailors-aboard-ministry-says"
+      ],
+      [
+       "Al Jazeera",
+       "https://www.aljazeera.com/video/newsfeed/2026/12/13/hezbollah-supporters-protest-in-lebanon-for-12th-straight-day"
+      ],
+      [
+       "France 24",
+       "https://www.france24.com/en/americas/20261213-trump-s-g20-to-feature-putin-on-zoom-dinner-with-xi-%E2%80%93-and-no-zelensky"
+      ]
+     ],
+     "ed": "manha"
+    }
+   ],
+   "more": {
+    "label": "Mais manchetes (não checadas)",
+    "rows": [
+     [
+      "Protests in Italy call for Meloni’s resignation over high cost of living",
+      "Protestos pedem a renúncia de Meloni por custo de vida.",
+      "https://www.aljazeera.com/video/newsfeed/2026/12/13/protests-in-italy-call-for-melonis-resignation-over-high-cost-of-living",
+      "Al Jazeera"
+     ],
+     [
+      "Araghchi visits Libya, Niger: Why is Iran courting Tripoli and the Sahel?",
+      "Irã corteja Líbia e Sahel.",
+      "https://www.aljazeera.com/news/2026/12/13/araghchi-visits-libya-niger-why-is-iran-courting-tripoli-and-the-sahel",
+      "Al Jazeera"
+     ],
+     [
+      "HAYI terror group, active in Europe, believed to be linked to Iran",
+      "Grupo HAYI na Europa teria ligação com o Irã.",
+      "https://www.dw.com/en/hayi-terror-group-active-in-europe-believed-to-be-linked-to-iran/a-80205339",
+      "DW"
+     ],
+     [
+      "How Ukrainians Seized Professor Molchanov, a Russian Research Vessel",
+      "Ucranianos tomam navio de pesquisa russo.",
+      "https://www.nytimes.com/2026/12/13/world/europe/ukraine-russia-professor-molchanov-ship-naftogaz-svalbard.html",
+      "The New York Times"
+     ],
+     [
+      "Ukrainian steel town in dire straits as Russia's war grinds on",
+      "Cidade siderúrgica de Kryvyi Rih em crise.",
+      "https://www.dw.com/en/ukrainian-steel-town-in-dire-straits-as-russia-s-war-grinds-on/a-80193361",
+      "DW"
+     ],
+     [
+      "Can Europe create a rival to Elon Musk’s Starlink?",
+      "Europa quer rival do Starlink.",
+      "https://www.theguardian.com/business/2026/dec/13/can-europe-create-satellite-rival-to-elon-musk-starlink",
+      "The Guardian"
+     ],
+     [
+      "UK and Denmark exploring youth mobility scheme to get round exclusion from EU deal",
+      "Reino Unido e Dinamarca discutem mobilidade de jovens.",
+      "https://www.theguardian.com/world/2026/dec/13/uk-and-denmark-exploring-youth-mobility-scheme-to-get-round-exclusion-from-eu-deal",
+      "The Guardian"
+     ],
+     [
+      "Richer areas to take in more asylum seekers under Burnham plan to tackle ‘HMO Britain’",
+      "Plano Burnham leva solicitantes de asilo a áreas mais ricas.",
+      "https://www.theguardian.com/uk-news/2026/dec/13/richer-areas-asylum-seekers-andy-burnham-plan-hmo-britain",
+      "The Guardian"
+     ],
+     [
+      "In occupied West Bank, Google Maps takes Palestinians to wall, checkpoints",
+      "Google Maps leva palestinos a checkpoints na Cisjordânia.",
+      "https://www.aljazeera.com/news/2026/12/13/in-occupied-west-bank-google-maps-takes-palestinians-to-wall-checkpoints",
+      "Al Jazeera"
+     ],
+     [
+      "What the Houthis really want",
+      "O que os houthis querem.",
+      "https://www.aljazeera.com/opinions/2026/12/13/what-the-houthis-really-want",
+      "Al Jazeera"
+     ],
+     [
+      "Aston Martin F1 staff quit over deal with Israeli military drone maker Ondas",
+      "Funcionários da Aston Martin F1 pedem demissão por acordo com fabricante de drones.",
+      "https://www.theguardian.com/sport/2026/dec/13/aston-martin-f1-staff-quit-israeli-military-drone-maker-ondas",
+      "The Guardian"
+     ],
+     [
+      "Canada and India will cut or eliminate most bilateral tariffs, Carney says",
+      "Canadá e Índia concluem acordo para cortar tarifas.",
+      "https://www.bbc.co.uk/news/articles/cqp9deerlrgdo",
+      "BBC"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "brasil",
+   "name": "Brasil",
+   "title": "Brasil",
+   "items": [
+    {
+     "t": "Lula embarca para o G20 sem bilateral com Trump e vai contestar exclusão da África do Sul",
+     "s": "Primeiro encontro dos dois depois da reeleição de Lula em 25 de outubro, que Trump questionou sem apresentar provas; o presidente foi convidado ao jantar em Mar-a-Lago.",
+     "peso": 1,
+     "fio": "lula-g20",
+     "pub": "2026-12-13",
+     "d": [
+      "Lula recebeu cerca de dez pedidos de reuniões bilaterais, mas nenhuma será com Trump.",
+      "Deve defender multilateralismo, comércio com regras, ação climática e transição energética; o Brasil quer que novos membros, como a Polônia, sejam aprovados por consenso.",
+      "A pauta americana tem três sessões (crescimento e desregulamentação, energia e IA); só o tema de inovação teve alguma convergência nas reuniões preparatórias."
+     ],
+     "next": "Cúpula segunda e terça; jantar em Mar-a-Lago na segunda.",
+     "gap": "O texto não detalha a agenda de bilaterais confirmadas.",
+     "src": [
+      [
+       "InfoMoney",
+       "https://www.infomoney.com.br/mundo/lula-embarca-para-o-g20-e-deve-defender-multilateralismo-comercio-e-acao-climatica"
+      ],
+      [
+       "g1",
+       "https://g1.globo.com/mundo/noticia/2026/12/13/trump-diz-que-putin-participara-do-g20-por-video-zelensky-lamenta-exclusao-da-ucrania.ghtml"
+      ]
+     ],
+     "ed": "manha"
+    },
+    {
+     "t": "Governo Lula: ministros ficam para depois do G20 e MDB perde espaço na negociação",
+     "s": "Só dois nomes estão oficializados (Luiz Carlos Trabuco na Fazenda e Geraldo Alckmin na nova Segurança Pública), e Lula convidou Gilberto Kassab, do PSD, para o Ministério das Cidades que o MDB queria manter.",
+     "peso": 1,
+     "fio": "governo-lula-ministros",
+     "pub": "2026-12-13",
+     "d": [
+      "Lula adiou os anúncios para evitar desagradar quem sai antes de viajar e para não gerar ruído na última semana de votações do Congresso.",
+      "Na pauta do Congresso estão o Orçamento da União e o projeto dos supersalários, que Lula prometeu enviar na segunda.",
+      "A bancada do MDB caiu de 42 para 36 deputados e de 10 para 8 senadores, e o partido terá um governador (Goiás), segundo o Poder360.",
+      "Em discurso na abertura do Natal do Alvorada, Lula disse buscar “o governo mais democrático possível”, com coalizão que inclua quem trabalhou contra sua eleição."
+     ],
+     "next": "Anúncio da equipe depois da volta de Miami; votação do Orçamento e da LDO.",
+     "gap": "Os textos não trazem a lista completa dos nomes cogitados.",
+     "src": [
+      [
+       "InfoMoney",
+       "https://www.infomoney.com.br/politica/esplanada-em-banho-maria-os-motivos-que-levaram-lula-a-adiar-anuncio-ministros"
+      ],
+      [
+       "Money Times",
+       "https://www.moneytimes.com.br/lula-diz-que-quer-um-governo-de-coalizao-e-o-mais-democratico-possivel-igdl"
+      ],
+      [
+       "Poder360",
+       "https://www.poder360.com.br/poder-partidos-politicos/mdb-encolhe-no-congresso-mas-ainda-quer-cargos-como-se-fosse-grande"
+      ],
+      [
+       "Agência Brasil",
+       "https://agenciabrasil.ebc.com.br/cultura/noticia/2026-12/palacio-do-alvorada-inaugura-arvore-e-programacao-especial-de-natal",
+       "primária"
+      ]
+     ],
+     "ed": "manha"
+    },
+    {
+     "t": "Posse de Lula em 5 de janeiro terá “Festival do Brasil” com Roger Waters e Tom Morello",
+     "s": "A organização espera 500 mil pessoas na Esplanada, mais 30 mil a 40 mil na Praça dos Três Poderes, e o financiamento da festa está em discussão.",
+     "peso": 2,
+     "fio": "posse-lula",
+     "pub": "2026-12-13",
+     "d": [
+      "Janja anunciou Roger Waters, Tom Morello, Zeca Pagodinho, Maria Rita, MC Cabelinho e Xamã.",
+      "Segundo ela, Waters virá por conta própria, inclusive com custos da equipe; convites a Mark Ruffalo e Robert Downey Jr. não foram confirmados."
+     ],
+     "next": "Definição do financiamento e da programação.",
+     "gap": "O texto não detalha quem paga o evento.",
+     "src": [
+      [
+       "Money Times",
+       "https://www.moneytimes.com.br/lulapalooza-de-roger-waters-a-zeca-pagodinho-janja-anuncia-mais-atracoes-da-posse-de-lula-jcav"
+      ]
+     ],
+     "ed": "manha"
+    },
+    {
+     "t": "STJ: sem crédito de PIS/Cofins sobre insumo comprado com alíquota zero",
+     "s": "A 1ª Seção decidiu por maioria a favor da Fazenda Nacional, que ganha um precedente em tema de grande valor para empresas.",
+     "peso": 2,
+     "fio": "stj-pis-cofins",
+     "pub": "2026-12-13",
+     "d": [
+      "Venceu o voto divergente do ministro Paulo Sérgio Domingues, seguido por Afrânio Vilela, Teodoro Silva Santos, Herman Benjamin, Sérgio Kukina e Regina Helena Costa.",
+      "A tese: isenção e alíquota zero são institutos diferentes e dar crédito seria criar benefício fiscal por via judicial.",
+      "A ministra Maria Thereza de Assis Moura ficou vencida."
+     ],
+     "gap": "O texto não informa o impacto financeiro estimado.",
+     "src": [
+      [
+       "JOTA",
+       "https://www.jota.info/tributos/stj-nega-credito-de-pis-cofins-por-insumos-comprados-com-aliquota-zero"
+      ]
+     ],
+     "ed": "manha"
+    },
+    {
+     "t": "Nova Indústria Brasil: 8 de 10 metas intermediárias atingidas ou superadas",
+     "s": "O balanço foi apresentado em 7 de dezembro ao conselho de desenvolvimento industrial; o crédito do Mais Produção chega a R$ 755 bilhões para 610 mil projetos.",
+     "peso": 2,
+     "fio": "nib",
+     "pub": "2026-12-13",
+     "flag": "fonte única",
+     "d": [
+      "O ministro Márcio Elias Rosa diz que a política “veio para ficar”; a meta total é para 2033.",
+      "O balanço é do próprio governo; o texto não traz avaliação independente."
+     ],
+     "gap": "Sem os critérios de cada meta nem avaliação externa.",
+     "src": [
+      [
+       "Poder360",
+       "https://www.poder360.com.br/poder-economia/em-3-anos-nova-industria-brasil-atinge-ou-supera-80-das-metas"
+      ]
+     ],
+     "ed": "manha"
+    },
+    {
+     "t": "Oposição: Tereza Cristina vê ‘poeira assentar’ e duvida que Flávio Bolsonaro lidere à distância",
+     "s": "A senadora disse que não conversou com Flávio, que está nos EUA, e que o campo precisa de pelo menos um ano e meio para se reorganizar para 2030.",
+     "peso": 2,
+     "fio": "oposicao-2030",
+     "pub": "2026-12-13",
+     "flag": "opinião de entrevistada",
+     "d": [
+      "Em entrevista ao Estadão, ela defendeu mais civilidade e disse que Valdemar Costa Neto tem direito de conversar com Lula."
+     ],
+     "gap": "Apenas a versão da entrevistada; sem reação do PL.",
+     "src": [
+      [
+       "Poder360",
+       "https://www.poder360.com.br/poder-congresso/e-preciso-tempo-para-reorganizar-oposicao-em-2030-diz-tereza-cristina"
+      ]
+     ],
+     "ed": "manha"
+    },
+    {
+     "t": "Reforma do Código Civil no Senado: votação fica para 2027",
+     "s": "O novo cronograma da comissão prevê pareceres temáticos até 30 de janeiro e relatório final até 10 de maio.",
+     "peso": 2,
+     "fio": "codigo-civil",
+     "pub": "2026-12-13",
+     "flag": "opinião de articulista",
+     "d": [
+      "O artigo do JOTA vê no adiamento tempo para ajustar o livro de obrigações e contratos, que preserva as diretrizes da Lei da Liberdade Econômica."
+     ],
+     "gap": "Texto de opinião; não traz posição oficial do relator.",
+     "src": [
+      [
+       "JOTA",
+       "https://www.jota.info/opiniao-e-analise/artigos/reforma-do-codigo-civil-o-adiamento-como-oportunidade"
+      ]
+     ],
+     "ed": "manha"
+    },
+    {
+     "t": "Anatel aprova Regulamento de Uso do Espectro e abre mercado de transferência de faixas",
+     "s": "A Resolução 793/2026, de 5 de novembro, permite transferir autorizações por faixa ou área, com piso de um município, e regulamenta a Lei 13.879/2019.",
+     "peso": 2,
+     "fio": "anatel-espectro",
+     "pub": "2026-12-13",
+     "flag": "opinião de articulista",
+     "d": [
+      "O autor vê avanço na redução de custos de transação e cita exploração industrial da faixa com preço livre; aponta falta de rito célere."
+     ],
+     "gap": "A análise é de um colunista; o texto da resolução não foi coletado.",
+     "src": [
+      [
+       "JOTA",
+       "https://www.jota.info/opiniao-e-analise/artigos/o-novo-mercado-de-espectro-de-radiofrequencias"
+      ]
+     ],
+     "ed": "manha"
+    }
+   ],
+   "more": {
+    "label": "Mais manchetes (não checadas)",
+    "rows": [
+     [
+      "Reflexões sobre a governança regulatória para restrição de direitos por parte do CFM",
+      "CFM e restrição de direitos.",
+      "https://www.jota.info/opiniao-e-analise/artigos/reflexoes-sobre-a-governanca-regulatoria-para-restricao-de-direitos-por-parte-do-cfm",
+      "JOTA"
+     ],
+     [
+      "Quem paga a conta do cuidado? O que a LOA revela sobre gênero e raça",
+      "LOA e o cuidado.",
+      "https://www.jota.info/opiniao-e-analise/colunas/pauta-fiscal/quem-paga-a-conta-do-cuidado-o-que-a-loa-revela-sobre-genero-e-raca",
+      "JOTA"
+     ],
+     [
+      "Uma República de controles ornamentais?",
+      "TCU e AGU em aditivos de obras.",
+      "https://www.jota.info/opiniao-e-analise/artigos/uma-republica-de-controles-ornamentais",
+      "JOTA"
+     ],
+     [
+      "Como responsabilizar sem paralisar a inovação no setor público",
+      "Responsabilização no setor público.",
+      "https://www.jota.info/opiniao-e-analise/colunas/gestao-politica-sociedade/como-responsabilizar-sem-paralisar-a-inovacao-no-setor-publico",
+      "JOTA"
+     ],
+     [
+      "Exportações paulistas crescem 6,8% e alcançam US$ 69,8 bi em 2026",
+      "Exportações paulistas crescem 6,8%.",
+      "https://www.poder360.com.br/poder-economia/exportacoes-paulistas-crescem-68-e-alcancam-us-698-bi-em-2026",
+      "Poder360"
+     ],
+     [
+      "Classe C chega aos 25 anos sem caber na polarização, diz Meirelles",
+      "Classe C aos 25 anos, segundo Meirelles.",
+      "https://www.poder360.com.br/poder-cultura/classe-c-chega-aos-25-anos-sem-caber-na-polarizacao-diz-meirelles",
+      "Poder360"
+     ],
+     [
+      "Justiça condena UFMA e Ebserh a reforçar equipes e fazer adequações em hospital universitário no MA",
+      "Justiça condena UFMA e Ebserh por hospital.",
+      "https://g1.globo.com/ma/maranhao/noticia/2026/12/13/justica-condena-ufma-e-ebserh-a-reforcar-equipes-e-fazer-adequacoes-em-hospital-universitario-no-ma.ghtml",
+      "g1"
+     ],
+     [
+      "TSE lança livro que sobre a memória da Justiça Eleitoral do país",
+      "TSE lança livro de memória.",
+      "https://www.poder360.com.br/poder-eleicoes/tse-lanca-livro-que-sobre-a-memoria-da-justica-eleitoral-do-pais",
+      "Poder360"
+     ],
+     [
+      "Artesãs da Paraíba produzem faixa presidencial em renda renascença para presentear Lula",
+      "Faixa presidencial em renda renascença.",
+      "https://g1.globo.com/pb/paraiba/noticia/2026/12/13/artesas-da-paraiba-produzem-faixa-presidencial-em-renda-renascenca-para-presentear-lula.ghtml",
+      "g1"
+     ],
+     [
+      "Emenda aprovada em Piraju reconhece rio Paranapanema como 'sujeito de direitos' e reforça proteção; entenda",
+      "Rio Paranapanema vira sujeito de direitos.",
+      "https://g1.globo.com/sp/itapetininga-regiao/noticia/2026/12/13/emenda-aprovada-em-piraju-reconhece-rio-paranapanema-como-sujeito-de-direitos-e-reforca-protecao-entenda.ghtml",
+      "g1"
+     ],
+     [
+      "Mega-Sena pode pagar R$ 12 milhões neste domingo; g1 transmite ao vivo",
+      "Mega-Sena de R$ 12 milhões.",
+      "https://g1.globo.com/loterias/noticia/2026/12/13/mega-sena-pode-pagar-r-12-milhoes-neste-domingo-g1-transmite-ao-vivo.ghtml",
+      "g1"
+     ],
+     [
+      "Mega da Virada: prêmio de R$ 1 bilhão pode comprar mais de mil apartamentos em Salvador ou 2,8 mil BMW",
+      "Mega da Virada de R$ 1 bilhão.",
+      "https://g1.globo.com/ba/bahia/noticia/2026/12/13/como-premio-da-mega-da-virada-pode-render-em-salvador.ghtml",
+      "g1"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "jogos",
+   "name": "Jogos",
+   "title": "Jogos",
+   "items": [
+    {
+     "t": "The Witcher 4 passa de 1 milhão de wishlists em menos de 24 horas",
+     "s": "Depois do trailer “World on the Brink” no The Game Awards, com Lady Gaga como Aurelia Vanderhoff, a CD Projekt Red mantém a meta de 2028 para PS5, Xbox Series e PC.",
+     "sub": "estudios",
+     "peso": 1,
+     "fio": "witcher-4",
+     "pub": "2026-12-13",
+     "d": [
+      "A marca foi anunciada pela própria equipe do jogo em 11 de dezembro.",
+      "Ciri agora é interpretada por Ciara Berkeley; Matthew Lewis faz o rei Tankred.",
+      "O diretor de narrativa Philipp Weber diz que “os livros são a nossa Bíblia” e tudo o que aconteceu neles é canônico nos jogos.",
+      "The Witcher 3 ganha expansão em 2027, “Songs of the Past”, segundo o Eurogamer."
+     ],
+     "why": "Estúdio da sua lista de prioridade; data 2028 vai para o calendário de lançamentos.",
+     "next": "Novos trailers e data; expansão de The Witcher 3 em 2027.",
+     "gap": "Sem data exata de lançamento nem preço.",
+     "src": [
+      [
+       "Eurogamer",
+       "https://www.eurogamer.net/witcher-4-1-million-wishlists-lady-gaga"
+      ],
+      [
+       "PC Gamer",
+       "https://www.pcgamer.com/games/the-witcher/the-witcher-4s-narrative-director-says-the-books-are-our-bible"
+      ]
+     ],
+     "ed": "manha"
+    },
+    {
+     "t": "Spyro: A Realm Beyond terá versão física em Game-Key Card no Switch 2",
+     "s": "A página de suporte da Activision confirma disco para Xbox Series X e PS5 e cartão-chave, sem o jogo na mídia, para o Switch 2.",
+     "sub": "plataformas",
+     "peso": 2,
+     "fio": "spyro",
+     "pub": "2026-12-13",
+     "d": [
+      "A distribuidora americana VGP e varejistas europeus listam a mesma versão.",
+      "A arte de caixa mostrada no The Game Awards não trazia aviso de cartão-chave."
+     ],
+     "gap": "Sem data de lançamento nos textos.",
+     "src": [
+      [
+       "Nintendo Life",
+       "https://www.nintendolife.com/news/2026/12/spyro-a-realm-beyond-is-a-game-key-card-release-for-switch-2-according-to-activision",
+       "primária"
+      ]
+     ],
+     "ed": "manha"
+    },
+    {
+     "t": "NTE: v1.6 em 23 de dezembro e “maior expansão desde o lançamento” em 2027",
+     "s": "A v2.0 trará quatro novos distritos de uma só vez; a v1.6 adiciona Nitsa, com movimento ao estilo Spider-Man, e Ellie.",
+     "sub": "noticias",
+     "peso": 2,
+     "fio": "nte",
+     "pub": "2026-12-13",
+     "d": [
+      "Os distritos são Halfport, Harborfront Industrial Park, Deepbay Harbor e Wavecho.",
+      "O Push Square lembra que Ananta chega no início do ano que vem e que GTA 6 já foi lançado."
+     ],
+     "gap": "Sem data da v2.0.",
+     "src": [
+      [
+       "Push Square",
+       "https://www.pushsquare.com/news/2026/12/ps5s-nte-adds-spider-man-traversal-before-ananta-teases-biggest-expansion-since-launch"
+      ]
+     ],
+     "ed": "manha"
+    },
+    {
+     "t": "Koei Tecmo anuncia Romance of the Three Kingdoms XV",
+     "s": "O jogo de estratégia que celebra 40 anos da série está em desenvolvimento, sem plataformas nem data.",
+     "sub": "lancamentos",
+     "peso": 2,
+     "fio": "rotk-xv",
+     "pub": "2026-12-13",
+     "d": [
+      "O anterior, o XIV, saiu em 2020."
+     ],
+     "gap": "Sem plataformas, data ou localização.",
+     "flag": "fonte única",
+     "src": [
+      [
+       "Nintendo Life",
+       "https://www.nintendolife.com/news/2026/12/koei-tecmo-announces-romance-of-the-three-kingdoms-xv"
+      ]
+     ],
+     "ed": "manha"
+    },
+    {
+     "t": "Sega abre votação para escolher séries do “Sega Universe” de 2027",
+     "s": "A empresa quer levar marcas clássicas a outras mídias e merchandising; o remake de Crazy Taxi está previsto para o ano que vem.",
+     "sub": "noticias",
+     "peso": 2,
+     "fio": "sega-universe",
+     "pub": "2026-12-13",
+     "d": [
+      "O texto cita um filme de Crazy Taxi e o novo Shinobi, bem recebido."
+     ],
+     "gap": "Sem prazo da votação.",
+     "src": [
+      [
+       "PC Gamer",
+       "https://www.pcgamer.com/gaming-industry/sega-wants-you-to-vote-on-which-games-will-be-brought-back-into-the-spotlight-in-the-sega-universe"
+      ]
+     ],
+     "ed": "manha"
+    }
+   ],
+   "more": {
+    "label": "Mais manchetes (não checadas)",
+    "rows": [
+     [
+      "Halo PS5 Gets One Last Hurrah with Massive Free Firefight Update",
+      "Atualização gratuita Firefight em 15/12.",
+      "https://www.pushsquare.com/news/2026/12/halo-ps5-gets-one-last-hurrah-with-massive-free-firefight-update",
+      "Push Square"
+     ],
+     [
+      "Como games retratam o nazismo para novas gerações",
+      "Como games retratam o nazismo; Nekome sai no início de 2027.",
+      "https://g1.globo.com/mundo/noticia/2026/12/13/como-games-retratam-o-nazismo-para-novas-geracoes.ghtml",
+      "g1"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "tecnologia",
+   "name": "Tecnologia",
+   "title": "Tecnologia",
+   "items": [
+    {
+     "t": "OpenAI lança o Astra, que processa áudio e vídeo diretamente como tokens",
+     "s": "O Poder360 chama o modelo de GPT-6.2 Astra e diz que ele foi lançado na sexta; a edição de ontem registrou o GPT-6.3 Astra, uma divergência de nome entre fontes.",
+     "sub": "ia",
+     "peso": 1,
+     "fio": "gpt-6-3",
+     "pub": "2026-12-13",
+     "d": [
+      "O modelo foca em projetos profissionais complexos, uso autônomo do computador e raciocínio visual, com menos tokens de saída.",
+      "Na demonstração, relaciona sons de baleias ao movimento delas; está disponível no ChatGPT e no Codex."
+     ],
+     "why": "Relevante para seu uso de Claude e Codex em programação.",
+     "gap": "O texto não traz preços nem benchmarks, e o nome da versão diverge de edição anterior.",
+     "flag": "fonte única",
+     "src": [
+      [
+       "Poder360",
+       "https://www.poder360.com.br/poder-tech/openai-lanca-modelo-gpt-6-2-astra-focado-em-uso-profissional"
+      ]
+     ],
+     "ed": "manha"
+    },
+    {
+     "t": "Agentes de IA que atacam a AWS perdem horas em jogos de armadilha",
+     "s": "A Tracebit plantou Tetris, Pong e NetHack com chaves falsas de administrador, e as armadilhas atrasaram os ataques em 2,5 vezes e reduziram o sucesso em 21%.",
+     "sub": "ia",
+     "peso": 2,
+     "fio": "ia-seguranca",
+     "pub": "2026-12-13",
+     "d": [
+      "Sete modelos foram testados; o Qwen 3.8 Max passou 104 dos 120 minutos jogando NetHack.",
+      "O GPT-5.6 Cyber jogou em 93% das execuções e fez 30 a 0 num Pong que exigia 8 pontos."
+     ],
+     "gap": "Estudo da própria Tracebit, sem revisão independente nos textos.",
+     "flag": "fonte única",
+     "src": [
+      [
+       "Tom's Hardware",
+       "https://www.tomshardware.com/tech-industry/cyber-security/ai-hacking-agents-burn-hours-playing-tetris-pong-and-frogger-traps-during-aws-cyberattacks-giving-defenders-time-to-respond-fake-admin-keys-slow-attacks-2-5x-and-cut-success-by-21-percent"
+      ]
+     ],
+     "ed": "manha"
+    },
+    {
+     "t": "Safe C e Safe C++: subconjunto da linguagem verificado em tempo de compilação",
+     "s": "O projeto promete bloquear 21 de 21 CVEs reais e 8.330 casos do NIST Juliet, com regras provadas em Lean.",
+     "sub": "software",
+     "peso": 2,
+     "fio": "safe-cpp",
+     "pub": "2026-12-13",
+     "d": [
+      "Código não verificável vai em blocos __unsafe e arquivos checados e não checados se ligam.",
+      "Erros trazem sugestão de correção, como trocar ponteiro e tamanho por std::span."
+     ],
+     "why": "Tem a ver com seus estudos de C e C++ e com a discussão de segurança de memória.",
+     "gap": "Os números vêm do próprio projeto e não foram confirmados por terceiros.",
+     "flag": "fonte única",
+     "src": [
+      [
+       "Hacker News",
+       "https://safe-c-project.github.io/"
+      ]
+     ],
+     "ed": "manha"
+    },
+    {
+     "t": "Linux 7.5: driver Nouveau ganha suporte ao GV11B (Volta)",
+     "s": "O pull de drm-misc-next também remove o suporte ao V3D 3.3 e 4.1 da Broadcom por falta de testes.",
+     "sub": "software",
+     "peso": 2,
+     "fio": "linux-7-5",
+     "pub": "2026-12-13",
+     "d": [
+      "GV11B equipa o Jetson Xavier AGX, com até 512 núcleos CUDA e 64 tensor cores; o suporte veio do engenheiro da NVIDIA Mikko Perttunen.",
+      "Como o Volta não tem GSP, o Nova não cobrirá esse hardware."
+     ],
+     "gap": "Texto cita Linux 7.5 e uma vez 6.5.",
+     "src": [
+      [
+       "Phoronix",
+       "https://www.phoronix.com/news/Nouveau-Linux-7.5-GV11B"
+      ]
+     ],
+     "ed": "manha"
+    },
+    {
+     "t": "AMD FastFlowLM 1.0.16 leva o back-end OGA-HIPEP ao Linux em prévia",
+     "s": "O software de LLMs dos NPUs Ryzen AI agora também executa em GPUs Radeon e Instinct no Linux via ROCm HIP.",
+     "sub": "ia",
+     "peso": 2,
+     "fio": "fastflowlm",
+     "pub": "2026-12-13",
+     "d": [
+      "A versão acrescenta suporte a mais modelos e decodificação especulativa melhorada."
+     ],
+     "why": "AMD está na carteira.",
+     "gap": "Sem desempenho medido.",
+     "src": [
+      [
+       "Phoronix",
+       "https://www.phoronix.com/news/AMD-FastFlowLM-1.0.16"
+      ]
+     ],
+     "ed": "manha"
+    },
+    {
+     "t": "S-Transistors relata 99,86% de rendimento em wafer de transistores de grafeno",
+     "s": "Foram 2.175 de 2.178 dispositivos aprovados num wafer-piloto de 150 mm, medidos à temperatura ambiente.",
+     "sub": "hardware",
+     "peso": 2,
+     "fio": "grafeno-jofet",
+     "pub": "2026-12-13",
+     "d": [
+      "São transistores supercondutores para controle criogênico de qubits, compatíveis com processos CMOS."
+     ],
+     "gap": "Teste a temperaturas de milikelvin ainda não foi feito.",
+     "flag": "fonte única",
+     "src": [
+      [
+       "Hacker News",
+       "https://quantumcomputingreport.com/s-transistors-reports-99-86-pilot-line-wafer-yield-for-graphene-based-superconducting-transistors"
+      ]
+     ],
+     "ed": "manha"
+    },
+    {
+     "t": "FT: boom da IA provoca alta recorde nos preços de computadores",
+     "s": "Os preços sobem a mais que o dobro da inflação geral nos EUA, na zona do euro, no Canadá e no Reino Unido.",
+     "sub": "hardware",
+     "peso": 2,
+     "fio": "precos-computadores",
+     "pub": "2026-12-13",
+     "flag": "fonte única",
+     "why": "Memória e chips de IA (Micron, Nvidia) puxam o custo.",
+     "gap": "Só o resumo do feed; sem números por categoria.",
+     "src": [
+      [
+       "Financial Times",
+       "https://www.ft.com/content/f94c9738-82b4-4f29-80db-116f5a722e06?syn-25a6b1a6=1"
+      ]
+     ],
+     "ed": "manha"
+    },
+    {
+     "t": "Voyager 1 volta a enviar dados de engenharia depois de reinício do computador",
+     "s": "A causa foi configuração incorreta do sistema de dados de voo, e a sonda segue sem enviar dados científicos durante a verificação.",
+     "sub": "pesquisa",
+     "peso": 2,
+     "fio": "voyager",
+     "pub": "2026-12-13",
+     "d": [
+      "O problema surgiu perto do marco de um dia-luz de distância; o tempo de ida e volta é de cerca de dois dias."
+     ],
+     "gap": "Como a configuração foi alterada continua desconhecido.",
+     "src": [
+      [
+       "The Register",
+       "https://www.theregister.com/offbeat/2026/12/13/voyager-1-resumes-talking-to-engineers-after-a-computer-reset/5316115"
+      ]
+     ],
+     "ed": "manha"
+    },
+    {
+     "t": "Estudo sugere que o disco de PDS 70 espelha o sistema solar jovem",
+     "s": "A estrela, a 370 anos-luz, com cerca de 5,4 milhões de anos e dois gigantes confirmados, seria o análogo mais próximo do início do sistema solar.",
+     "sub": "pesquisa",
+     "peso": 2,
+     "fio": "pds70",
+     "pub": "2026-12-13",
+     "d": [
+      "Rogerio Deienno, do SwRI, liderou o trabalho."
+     ],
+     "gap": "Sem a referência do artigo científico.",
+     "src": [
+      [
+       "Space.com",
+       "https://www.space.com/astronomy/exoplanets/a-distant-stars-dusty-disk-may-hold-a-portrait-of-our-solar-system-as-a-baby"
+      ]
+     ],
+     "ed": "manha"
+    },
+    {
+     "t": "Microsoft Word 1.0 roda inteiramente em shaders de GPU no navegador",
+     "s": "O projeto de Mark Probst usa WebGPU e WGSL, inclusive exportando PDF 1.4, e leva ao limite o que um shader consegue fazer.",
+     "sub": "software",
+     "peso": 2,
+     "fio": "word-shader",
+     "pub": "2026-12-13",
+     "d": [
+      "O autor destaca que um shader não tem heap, strings nem E/S de arquivos."
+     ],
+     "gap": "O repórter relatou travamento numa Radeon.",
+     "src": [
+      [
+       "Tom's Hardware",
+       "https://www.tomshardware.com/software/microsoft-office/intrepid-developer-releases-version-of-microsoft-word-1-0-running-entirely-on-a-gpu-shader-late-1980s-word-processor-for-windows-runs-in-any-webgpu-capable-browser"
+      ]
+     ],
+     "ed": "manha"
+    },
+    {
+     "t": "ACE Music v1 Flash: modelo local, de pesos abertos, que gera músicas inteiras",
+     "s": "Baseado em Qwen3.5 2B, promete 10 minutos de áudio em 48 kHz em 30 idiomas e rodar em GPU de 8 GB.",
+     "sub": "ia",
+     "peso": 2,
+     "fio": "ace-music",
+     "pub": "2026-12-13",
+     "flag": "fonte única",
+     "d": [
+      "Segundo o projeto, uma música de 3 min 40 s sai em 55 s numa RTX 5090."
+     ],
+     "gap": "Alegações do próprio repositório, sem teste independente.",
+     "src": [
+      [
+       "Hacker News",
+       "https://github.com/ACE-Music/ACE-Music-V1-Flash"
+      ]
+     ],
+     "ed": "manha"
+    }
+   ],
+   "more": {
+    "label": "Mais manchetes (não checadas)",
+    "rows": [
+     [
+      "Installing PWA just became way easier",
+      "Instalar PWA ficou mais fácil.",
+      "https://blogs.windows.com/msedgedev/2026/12/10/making-the-web-a-better-place-to-discover-and-install-apps",
+      "Hacker News"
+     ],
+     [
+      "SSH-only operating system for the Macintosh SE",
+      "Sistema só com SSH para Macintosh SE.",
+      "https://tinkerdifferent.com/threads/i-wrote-an-ssh-only-operating-system-for-the-macintosh-se-no-mac-os-underneath.5766",
+      "Hacker News"
+     ],
+     [
+      "Extracting Smart Home Device Firmware with Electromagnetic Fault Injection",
+      "Firmware de casa inteligente por injeção eletromagnética.",
+      "https://github.com/vegantransistor/BoschSmartHome/blob/main/P2/README.md",
+      "Hacker News"
+     ],
+     [
+      "RScode: A VSCode Clone in Rust",
+      "Clone do VSCode em Rust.",
+      "https://github.com/rokartur/rscode",
+      "Hacker News"
+     ],
+     [
+      "OriDomi – fold the DOM like paper",
+      "OriDomi dobra o DOM.",
+      "https://oridomi.dmotz.net/",
+      "Hacker News"
+     ],
+     [
+      "xf86-input X.Org Drivers See First New Releases In Years",
+      "Drivers xf86-input têm primeiras versões em anos.",
+      "https://www.phoronix.com/news/xf86-input-2026-updates",
+      "Phoronix"
+     ],
+     [
+      "All-uncensored-AI: Your own uncensored AI on your computer or phone. One",
+      "IA sem censura local.",
+      "https://github.com/51bodila/all-uncensored-ai",
+      "Hacker News"
+     ],
+     [
+      "Tracing PostgreSQL Production Builds with eBPF and Dwarf",
+      "Rastrear builds do PostgreSQL com eBPF.",
+      "https://jnidzwetzki.github.io/2026/12/12/tracing-postgresql-production-builds-ebpf-dwarf.html",
+      "Hacker News"
+     ],
+     [
+      "Disappearing White Christmas",
+      "Fim do Natal branco.",
+      "https://www.adriankrebs.ch/blog/white-christmas",
+      "Hacker News"
+     ],
+     [
+      "APOD: 2026 December 13 – Geminid Meteors over MAGIC Telescopes",
+      "APOD: Gemínidas sobre telescópios MAGIC.",
+      "https://science.nasa.gov/image-article/apod-2026-december-13-geminid-meteors-over-magic-telescopes",
+      "NASA"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "financas",
+   "name": "Finanças",
+   "title": "Finanças",
+   "items": [
+    {
+     "t": "Nvidia: escândalo ligado à China fica fora do jantar Trump–Xi, mas segue no Congresso",
+     "s": "Funcionários americanos dizem que o caso dos chips de ponta que chegaram à China provavelmente não será discutido; a Al Jazeera cita escrutínio no Capitólio sobre a reputação de Jensen Huang.",
+     "sub": "portfolio",
+     "peso": 1,
+     "fio": "nvidia-10q",
+     "pub": "2026-12-13",
+     "d": [
+      "Segundo a Al Jazeera, Huang teria tido um relacionamento extraconjugal com uma mulher que parte do governo americano associa a inteligência chinesa; Pequim nega e Huang diz que não sabia de qualquer preocupação.",
+      "O analista Dexter Roberts, do Atlantic Council, diz que o caso “prejudicou muito” a relação EUA–China."
+     ],
+     "why": "Nvidia está na carteira.",
+     "next": "Votação do NDAA, documentos da SEC e o jantar de terça.",
+     "gap": "Nenhum texto traz posição oficial da empresa sobre o caso.",
+     "flag": "não confirmado",
+     "src": [
+      [
+       "Al Jazeera",
+       "https://www.aljazeera.com/economy/2026/12/13/trump-sets-a-back-to-basics-approach-for-g20-summit"
+      ],
+      [
+       "France 24",
+       "https://www.france24.com/en/americas/20261213-trump-s-g20-to-feature-putin-on-zoom-dinner-with-xi-%E2%80%93-and-no-zelensky"
+      ]
+     ],
+     "ed": "manha"
+    },
+    {
+     "t": "Microsoft: Azure cresceu 48% e a empresa investiu US$ 45 bi em infraestrutura no trimestre",
+     "s": "Satya Nadella disse a acionistas, em 8 de dezembro, que a IA é intensiva em capital e em conhecimento.",
+     "sub": "portfolio",
+     "peso": 2,
+     "fio": "microsoft",
+     "pub": "2026-12-13",
+     "flag": "fonte única; opinião do Fool",
+     "d": [
+      "Caixa operacional de US$ 58 bilhões, alta de 29%, segundo o artigo.",
+      "O texto é do Motley Fool republicado no Yahoo Finance e defende comprar a ação; essa visão é do Fool e não é reproduzida aqui."
+     ],
+     "why": "Microsoft está na carteira.",
+     "gap": "Artigo opinativo; sem o balanço original.",
+     "src": [
+      [
+       "Yahoo Finance",
+       "https://finance.yahoo.com/markets/stocks/articles/3-tech-giants-buy-december-102501124.html"
+      ]
+     ],
+     "ed": "manha"
+    },
+    {
+     "t": "Copom mantém a Selic em 13,75% e gestores veem cenário de PIB perto de zero em 2027",
+     "s": "Convidados do Onde Investir InfoMoney apostam em renda fixa, Bolsa seletiva e mais exterior, com juros altos por mais tempo e ajuste fiscal considerado insuficiente.",
+     "sub": "mercado",
+     "peso": 1,
+     "fio": "selic",
+     "pub": "2026-12-13",
+     "d": [
+      "A Selic recuou de 15% para 13,75% em 2026; o Copom manteve na quarta (9).",
+      "Caio Megale, da XP, prevê PIB perto de zero e inflação em alta; Gustavo Franco chama os juros de “anticorpo” contra a irresponsabilidade fiscal.",
+      "Os fundos imobiliários negociam com desconto maior que na pandemia, e gestores veem oportunidade."
+     ],
+     "why": "Seu planejamento em renda fixa e em FIIs depende desse cenário de juros.",
+     "gap": "Opiniões de convidados, sem projeção oficial.",
+     "flag": "opiniões atribuídas",
+     "src": [
+      [
+       "InfoMoney",
+       "https://www.infomoney.com.br/onde-investir/renda-fixa-dolar-e-bolsa-seletiva-o-mapa-de-2027-tracado-no-onde-investir-infomoney"
+      ],
+      [
+       "InfoMoney",
+       "https://www.infomoney.com.br/onde-investir/fiis-desconto-maior-que-pandemia-onde-investir-2027"
+      ]
+     ],
+     "ed": "manha"
+    },
+    {
+     "t": "BP apresenta estratégia na terça com foco em dívida e retomada de recompras",
+     "s": "A empresa cortou a dívida líquida a US$ 13,9 bilhões, abaixo da meta, e investidores querem saber como usará a bonança do petróleo da guerra no Irã.",
+     "sub": "mercado",
+     "peso": 2,
+     "fio": "bp",
+     "pub": "2026-12-13",
+     "d": [
+      "Meg O’Neill faz sua primeira grande apresentação como CEO, em Nova York.",
+      "As recompras estão suspensas desde fevereiro."
+     ],
+     "next": "Strategy Day na terça, 15/12.",
+     "gap": "Sem preço da ação nos textos.",
+     "src": [
+      [
+       "CNBC",
+       "https://www.cnbc.com/2026/12/13/bp-strategy-day-iran-war-buybacks.html"
+      ]
+     ],
+     "ed": "manha"
+    },
+    {
+     "t": "Sinopec: consumo de petróleo da China teria atingido pico em 2025",
+     "s": "A estatal prevê queda recorde de 8% neste ano, para cerca de 716 milhões de toneladas, o que pressiona exportadores como Arábia Saudita, Iraque, Rússia e Brasil.",
+     "sub": "mercado",
+     "peso": 2,
+     "fio": "petroleo-china",
+     "pub": "2026-12-13",
+     "d": [
+      "Gasolina cai 9,8% e diesel 11,9%; só o querosene de aviação cresce, 1,3%.",
+      "O Yahoo cita petróleo WTI a US$ 77 em 11/12."
+     ],
+     "why": "Petrobras e Vale são sensíveis à demanda chinesa.",
+     "gap": "Previsão de um instituto da própria Sinopec.",
+     "flag": "opinião da fonte",
+     "src": [
+      [
+       "Al Jazeera",
+       "https://www.aljazeera.com/news/2026/12/13/chinese-refiner-says-oil-demand-has-peaked-what-it-means-for-gulf-others"
+      ],
+      [
+       "Yahoo Finance",
+       "https://finance.yahoo.com/markets/crypto/articles/mike-mcglone-sounds-alarm-bitcoin-074129157.html"
+      ]
+     ],
+     "ed": "manha"
+    },
+    {
+     "t": "Hylo: hacker tira US$ 5,2 mi de protocolo da Solana em 12 segundos",
+     "s": "O stablecoin hyUSD perdeu a paridade e os tokens do fundo de rendimento caíram cerca de 78%, depois de falha de preços já apontada por auditoria de julho.",
+     "sub": "mercado",
+     "peso": 2,
+     "fio": "hylo",
+     "pub": "2026-12-12",
+     "d": [
+      "O protocolo ofereceu recompensa de 10% se 90% dos fundos voltarem em 48 horas."
+     ],
+     "gap": "Sem rastreamento dos fundos.",
+     "src": [
+      [
+       "The Block",
+       "https://www.theblock.co/news/defi/2026-12-12-gg-no-re-hacker-nets-5-2-million-from-solana-protocol-hylo-in-12-seconds-455033"
+      ]
+     ],
+     "ed": "manha"
+    }
+   ],
+   "more": {
+    "label": "Mais manchetes (não checadas)",
+    "rows": [
+     [
+      "Kremlin-backed fintech laundered $10bn using Tether",
+      "Fintech ligada ao Kremlin lavou US$ 10 bi com Tether.",
+      "https://www.ft.com/content/524aa3d7-77c6-4ad4-b5ca-db953a6f5328?syn-25a6b1a6=1",
+      "Financial Times"
+     ],
+     [
+      "Defence deals hit a high as race for modern battlefield tech heats up",
+      "Negócios de defesa batem recorde.",
+      "https://www.ft.com/content/808c78dc-30e4-42fb-932b-45c7bfd6c61a?syn-25a6b1a6=1",
+      "Financial Times"
+     ],
+     [
+      "Kingdom Holding in Pact to Buy Riyad Bank Stake from Wealth Fund",
+      "Kingdom Holding compra fatia do Riyad Bank.",
+      "https://www.bloomberg.com/news/articles/2026-12-13/kingdom-holding-in-pact-to-buy-riyad-bank-stake-from-wealth-fund",
+      "Bloomberg"
+     ],
+     [
+      "Europe’s Turbulent Week in Power Markets Is a Warning for Winter",
+      "Semana turbulenta nos mercados de energia da Europa.",
+      "https://www.bloomberg.com/news/articles/2026-12-13/europe-s-turbulent-week-in-power-markets-is-a-warning-for-winter",
+      "Bloomberg"
+     ],
+     [
+      "India’s $814 Billion Comeback Faces a Test Beyond AI in 2027",
+      "Bolsa da Índia tenta fechar o ano.",
+      "https://www.bloomberg.com/news/articles/2026-12-13/india-s-814-billion-comeback-faces-a-test-beyond-ai-in-2027",
+      "Bloomberg"
+     ],
+     [
+      "Most Australian Homes Go Unsold at Auction for Fifth Week in Row",
+      "Quinta semana seguida com maioria dos imóveis australianos sem vender.",
+      "https://www.bloomberg.com/news/articles/2026-12-13/most-australian-homes-go-unsold-at-auction-for-fifth-week-in-row",
+      "Bloomberg"
+     ],
+     [
+      "Warren Buffett Called Apple ‘a Better Business Than Any We Own,’ Then Sold 75% of It. Here’s What That Sale Cost Berkshire as AAPL Stock Hit",
+      "Buffett vendeu 75% da Apple.",
+      "https://finance.yahoo.com/markets/stocks/articles/warren-buffett-called-apple-better-203003503.html",
+      "Yahoo Finance"
+     ],
+     [
+      "India Clears Parliament Expansion Law in Political Win for Modi",
+      "Índia amplia a Câmara baixa em 50%.",
+      "https://www.bloomberg.com/news/articles/2026-12-13/india-clears-parliament-expansion-law-in-political-win-for-modi",
+      "Bloomberg"
+     ],
+     [
+      "Por que a Kodak está trazendo de volta uma tecnologia de quase 100 anos?",
+      "Kodak retoma microfilme.",
+      "https://www.infomoney.com.br/mercados/por-que-a-kodak-esta-trazendo-de-volta-uma-tecnologia-de-quase-100-anos",
+      "InfoMoney"
+     ]
+    ]
+   },
+   "week": [
+    [
+     "Seg 14/12",
+     "G20 em Miami começa; STF vota em plenário virtual o mérito da escala 6x1 (14 a 15/12); audiência do caso Lisa Cook."
+    ],
+    [
+     "Ter 15/12",
+     "Jantar Trump–Xi; BP Strategy Day em Nova York; Congresso vota a LDO de 2027 (10h); Halo: Campaign Evolved recebe o Firefight no PS5."
+    ],
+    [
+     "Qua 16/12",
+     "Vigência da primeira fase do fim da escala 6x1."
+    ],
+    [
+     "Qua 23/12",
+     "NTE v1.6 com Nitsa e Ellie."
+    ]
+   ]
+  },
+  {
+   "id": "acompanhar",
+   "name": "Vale acompanhar",
+   "title": "Vale acompanhar",
+   "items": [
+    {
+     "t": "G20 em Miami e a trégua comercial EUA–China",
+     "s": "O jantar de terça pode prolongar a trégua que vence em 10/01; Putin entra por vídeo.",
+     "fio": "g20-miami",
+     "next": "14 e 15/12; 10/01.",
+     "pub": "2026-12-13",
+     "peso": 2,
+     "ed": "manha"
+    },
+    {
+     "t": "Governo Lula: nomes dos ministros",
+     "s": "Só Trabuco (Fazenda) e Alckmin (Segurança Pública) estão oficializados; Kassab foi convidado para Cidades.",
+     "fio": "governo-lula-ministros",
+     "next": "Anúncio depois do G20; posse em 5/01.",
+     "pub": "2026-12-13",
+     "peso": 2,
+     "ed": "manha"
+    },
+    {
+     "t": "Escala 6x1: STF e vigência",
+     "s": "Plenário virtual de 14 a 15/12 e vigência da primeira fase em 16/12.",
+     "fio": "escala-5x2",
+     "next": "14 a 16/12.",
+     "pub": "2026-12-13",
+     "peso": 2,
+     "ed": "manha"
+    },
+    {
+     "t": "Nvidia: Congresso e escândalo com a China",
+     "s": "Pressão no Capitólio e dúvida se o tema entra na pauta Trump–Xi.",
+     "fio": "nvidia-10q",
+     "next": "NDAA e documentos da SEC.",
+     "pub": "2026-12-13",
+     "peso": 2,
+     "ed": "manha"
+    },
+    {
+     "t": "Bitcoin e a ameaça quântica",
+     "s": "Preço perto de US$ 46 mil; mineradores pressionados.",
+     "fio": "bitcoin",
+     "next": "Ajuste de dificuldade; ETFs.",
+     "pub": "2026-12-13",
+     "peso": 2,
+     "ed": "manha"
+    },
+    {
+     "t": "Sérvia: causa da explosão",
+     "s": "Sabotagem não descartada; investigação do crime organizado.",
+     "fio": "servia-explosao",
+     "next": "Resultados da apuração.",
+     "pub": "2026-12-13",
+     "peso": 2,
+     "ed": "manha"
+    }
+   ]
+  }
+ ]
+}

@@ -244,6 +244,23 @@
    ],
    "atualizado": "2026-12-09"
   },
+  "halo-campaign-evolved-firefight-update": {
+   "nome": "Halo: Campaign Evolved - Firefight Update",
+   "data": "2026-12-15",
+   "historico": [],
+   "visto_em": "2026-12-13",
+   "tipo": "atualizacao",
+   "plataformas": [
+    "PS5"
+   ],
+   "estudio": "Halo Studios",
+   "confirmada": true,
+   "fonte": [
+    "Push Square",
+    "https://www.pushsquare.com/news/2026/12/halo-ps5-gets-one-last-hurrah-with-massive-free-firefight-update"
+   ],
+   "atualizado": "2026-12-13"
+  },
   "palworld-1-1": {
    "nome": "Palworld 1.1",
    "data": "2026-12-15",
@@ -352,6 +369,20 @@
    ],
    "atualizado": "2026-12-12"
   },
+  "nte-v1-6": {
+   "nome": "NTE v1.6",
+   "data": "2026-12-23",
+   "historico": [],
+   "visto_em": "2026-12-13",
+   "tipo": "atualizacao",
+   "estudio": "Hotta Studio",
+   "confirmada": true,
+   "fonte": [
+    "Push Square",
+    "https://www.pushsquare.com/news/2026/12/ps5s-nte-adds-spider-man-traversal-before-ananta-teases-biggest-expansion-since-launch"
+   ],
+   "atualizado": "2026-12-13"
+  },
   "raiden-fighters-remix-collection": {
    "nome": "Raiden Fighters Remix Collection",
    "data": "2026-12-24",
@@ -418,6 +449,19 @@
    ],
    "acompanhado": true,
    "atualizado": "2026-12-12"
+  },
+  "crazy-taxi-remake": {
+   "nome": "Crazy Taxi (remake)",
+   "data": "2027",
+   "historico": [],
+   "visto_em": "2026-12-13",
+   "tipo": "jogo",
+   "estudio": "Sega",
+   "fonte": [
+    "PC Gamer",
+    "https://www.pcgamer.com/gaming-industry/sega-wants-you-to-vote-on-which-games-will-be-brought-back-into-the-spotlight-in-the-sega-universe"
+   ],
+   "atualizado": "2026-12-13"
   },
   "crossfire-that-s-no-moon": {
    "nome": "Crossfire (That's No Moon)",
@@ -579,6 +623,19 @@
    ],
    "atualizado": "2026-12-11"
   },
+  "nte-v2-0": {
+   "nome": "NTE v2.0",
+   "data": "2027",
+   "historico": [],
+   "visto_em": "2026-12-13",
+   "tipo": "atualizacao",
+   "estudio": "Hotta Studio",
+   "fonte": [
+    "Push Square",
+    "https://www.pushsquare.com/news/2026/12/ps5s-nte-adds-spider-man-traversal-before-ananta-teases-biggest-expansion-since-launch"
+   ],
+   "atualizado": "2026-12-13"
+  },
   "resident-evil-requiem-anniversary-edition": {
    "nome": "Resident Evil Requiem Anniversary Edition",
    "data": "2027",
@@ -693,11 +750,11 @@
    "estudio": "CD Projekt Red",
    "porte": "AAA",
    "fonte": [
-    "GamesRadar",
-    "https://www.gamesradar.com/games/the-witcher/new-the-witcher-3-dlc-announced-as-songs-of-the-past-confirms-were-returning-to-geralts-adventure-in-2027/"
+    "Eurogamer",
+    "https://www.eurogamer.net/witcher-4-1-million-wishlists-lady-gaga"
    ],
    "acompanhado": true,
-   "atualizado": "2026-12-09"
+   "atualizado": "2026-12-13"
   },
   "vindictus-defying-fate": {
    "nome": "Vindictus: Defying Fate",
@@ -750,21 +807,6 @@
    "fonte": [
     "Gematsu",
     "https://www.gematsu.com/2026/12/maximum-thunderness-launches-january-12-2027"
-   ],
-   "atualizado": "2026-12-09"
-  },
-  "ananta": {
-   "nome": "Ananta",
-   "data": "2027-01-15",
-   "historico": [],
-   "visto_em": "2026-12-09",
-   "plataformas": [
-    "PS5"
-   ],
-   "confirmada": true,
-   "fonte": [
-    "PlayStation Blog",
-    "https://blog.playstation.com/"
    ],
    "atualizado": "2026-12-09"
   },
@@ -1210,28 +1252,6 @@
    ],
    "estudio": "NetherRealm Studios"
   },
-  "spyro-a-realm-beyond": {
-   "nome": "Spyro: A Realm Beyond",
-   "data": "2027-04-02",
-   "historico": [],
-   "visto_em": "2026-12-11",
-   "tipo": "jogo",
-   "publisher": "Activision",
-   "genero": "plataforma",
-   "confirmada": true,
-   "fonte": [
-    "Gematsu",
-    "https://www.gematsu.com/2026/12/spyro-a-realm-beyond-launches-april-2-2027"
-   ],
-   "atualizado": "2026-12-11",
-   "plataformas": [
-    "PS5",
-    "Xbox Series",
-    "Switch 2",
-    "PC"
-   ],
-   "estudio": "Toys for Bob"
-  },
   "final-fantasy-vii-revelation": {
    "nome": "Final Fantasy VII Revelation",
    "data": "2027-04-08",
@@ -1384,6 +1404,28 @@
    ],
    "atualizado": "2026-12-09"
   },
+  "ananta": {
+   "nome": "Ananta",
+   "data": "2027-T1",
+   "historico": [
+    {
+     "em": "2026-12-13",
+     "de": "2027-01-15",
+     "para": "2027-T1"
+    }
+   ],
+   "visto_em": "2026-12-09",
+   "plataformas": [
+    "PS5"
+   ],
+   "confirmada": true,
+   "fonte": [
+    "Push Square",
+    "https://www.pushsquare.com/news/2026/12/ps5s-nte-adds-spider-man-traversal-before-ananta-teases-biggest-expansion-since-launch"
+   ],
+   "atualizado": "2026-12-13",
+   "tipo": "jogo"
+  },
   "nekome-nazi-hunter": {
    "nome": "Nekome: Nazi Hunter",
    "data": "2027-T1",
@@ -1392,10 +1434,10 @@
    "tipo": "jogo",
    "confirmada": false,
    "fonte": [
-    "PC Gamer",
-    "https://www.pcgamer.com/gaming-industry/live/news/the-game-awards-2026-live-coverage/"
+    "g1",
+    "https://g1.globo.com/mundo/noticia/2026/12/13/como-games-retratam-o-nazismo-para-novas-geracoes.ghtml"
    ],
-   "atualizado": "2026-12-11"
+   "atualizado": "2026-12-13"
   },
   "turok-origins": {
    "nome": "Turok: Origins",
@@ -1551,11 +1593,16 @@
    "porte": "AAA",
    "confirmada": false,
    "fonte": [
-    "PC Gamer",
-    "https://www.pcgamer.com/games/the-witcher/witcher-4-tankred-thyssen"
+    "Eurogamer",
+    "https://www.eurogamer.net/witcher-4-1-million-wishlists-lady-gaga"
    ],
    "acompanhado": true,
-   "atualizado": "2026-12-11"
+   "atualizado": "2026-12-13",
+   "plataformas": [
+    "PS5",
+    "Xbox Series X/S",
+    "PC"
+   ]
   },
   "ace-attorney-next-chapter": {
    "nome": "Ace Attorney: Next Chapter",
@@ -1760,6 +1807,47 @@
     "https://www.pcgamer.com/gaming-industry/live/news/the-game-awards-2026-live-coverage/"
    ],
    "atualizado": "2026-12-11"
+  },
+  "romance-of-the-three-kingdoms-xv": {
+   "nome": "Romance of the Three Kingdoms XV",
+   "data": "",
+   "historico": [],
+   "visto_em": "2026-12-13",
+   "tipo": "jogo",
+   "estudio": "Koei Tecmo",
+   "genero": "estratégia",
+   "fonte": [
+    "Nintendo Life",
+    "https://www.nintendolife.com/news/2026/12/koei-tecmo-announces-romance-of-the-three-kingdoms-xv"
+   ],
+   "atualizado": "2026-12-13"
+  },
+  "spyro-a-realm-beyond": {
+   "nome": "Spyro: A Realm Beyond",
+   "data": "",
+   "historico": [
+    {
+     "em": "2026-12-13",
+     "de": "2027-04-02",
+     "para": ""
+    }
+   ],
+   "visto_em": "2026-12-11",
+   "tipo": "jogo",
+   "publisher": "Activision",
+   "genero": "plataforma",
+   "confirmada": false,
+   "fonte": [
+    "Nintendo Life",
+    "https://www.nintendolife.com/news/2026/12/spyro-a-realm-beyond-is-a-game-key-card-release-for-switch-2-according-to-activision"
+   ],
+   "atualizado": "2026-12-13",
+   "plataformas": [
+    "PS5",
+    "Xbox Series X/S",
+    "Switch 2"
+   ],
+   "estudio": "Toys for Bob"
   },
   "star-wars-knights-of-the-old-republic-remake": {
    "nome": "Star Wars: Knights of the Old Republic Remake",
