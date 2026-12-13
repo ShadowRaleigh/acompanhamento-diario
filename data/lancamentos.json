@@ -168,6 +168,22 @@
    ],
    "genero": "RPG de ação"
   },
+  "dome-keeper": {
+   "nome": "Dome Keeper",
+   "data": "2026-12-14",
+   "historico": [],
+   "visto_em": "2026-12-12",
+   "plataformas": [
+    "PS5"
+   ],
+   "genero": "roguelike",
+   "porte": "indie",
+   "fonte": [
+    "Push Square",
+    "https://www.pushsquare.com/guides/these-25plus-ps5-and-ps-plus-games-are-coming-out-next-week-14th-20th-december"
+   ],
+   "atualizado": "2026-12-12"
+  },
   "lumines-arise-vr": {
    "nome": "Lumines Arise VR",
    "data": "2026-12-14",
@@ -189,19 +205,16 @@
    "historico": [],
    "visto_em": "2026-12-09",
    "plataformas": [
-    "PS5",
-    "PC",
-    "iOS",
-    "Android"
+    "PS5"
    ],
    "estudio": "Silver Studio",
    "publisher": "Elementa",
-   "genero": "RPG de ação",
+   "genero": "RPG",
    "fonte": [
-    "Gematsu",
-    "https://www.gematsu.com/2026/10/silver-palace-launches-december-14"
+    "Push Square",
+    "https://www.pushsquare.com/guides/these-25plus-ps5-and-ps-plus-games-are-coming-out-next-week-14th-20th-december"
    ],
-   "atualizado": "2026-12-09"
+   "atualizado": "2026-12-12"
   },
   "standard-procedures": {
    "nome": "Standard Procedures",
@@ -271,12 +284,31 @@
    "historico": [],
    "visto_em": "2026-12-09",
    "plataformas": [
-    "PS5",
-    "Xbox Series",
-    "PS4",
-    "PC"
+    "Xbox"
    ],
-   "atualizado": "2026-12-09"
+   "atualizado": "2026-12-12",
+   "genero": "aventura",
+   "confirmada": true,
+   "fonte": [
+    "Xbox Wire",
+    "https://news.xbox.com/en-us/2026/12/11/next-week-on-xbox-new-games-for-december-14-to-18"
+   ]
+  },
+  "pba-pro-bowling-2027": {
+   "nome": "PBA Pro Bowling 2027",
+   "data": "2026-12-17",
+   "historico": [],
+   "visto_em": "2026-12-12",
+   "plataformas": [
+    "Xbox"
+   ],
+   "genero": "corrida/esporte",
+   "confirmada": true,
+   "fonte": [
+    "Xbox Wire",
+    "https://news.xbox.com/en-us/2026/12/11/next-week-on-xbox-new-games-for-december-14-to-18"
+   ],
+   "atualizado": "2026-12-12"
   },
   "the-precinct-switch-2": {
    "nome": "The Precinct (Switch 2)",
@@ -291,6 +323,34 @@
     "https://www.gematsu.com/2026/12/the-precinct-coming-to-switch-2-on-december-17"
    ],
    "atualizado": "2026-12-09"
+  },
+  "wuthering-waves-4-0": {
+   "nome": "Wuthering Waves 4.0",
+   "data": "2026-12-22",
+   "historico": [],
+   "visto_em": "2026-12-12",
+   "tipo": "atualizacao",
+   "estudio": "Kuro Games",
+   "genero": "RPG",
+   "fonte": [
+    "Gematsu",
+    "https://www.gematsu.com/2026/12/wuthering-waves-version-4-0-update-embers-of-the-everbright-launches-december-22"
+   ],
+   "atualizado": "2026-12-12"
+  },
+  "honkai-star-rail-4-8": {
+   "nome": "Honkai: Star Rail 4.8",
+   "data": "2026-12-23",
+   "historico": [],
+   "visto_em": "2026-12-12",
+   "tipo": "atualizacao",
+   "estudio": "miHoYo",
+   "genero": "RPG",
+   "fonte": [
+    "Gematsu",
+    "https://www.gematsu.com/2026/12/honkai-star-rail-version-4-8-update-traveler-from-the-film-reel-launches-december-23"
+   ],
+   "atualizado": "2026-12-12"
   },
   "raiden-fighters-remix-collection": {
    "nome": "Raiden Fighters Remix Collection",
@@ -307,6 +367,21 @@
     "https://www.gematsu.com/2026/12/raiden-fighters-remix-collection-coming-to-pc-on-december-24"
    ],
    "atualizado": "2026-12-10"
+  },
+  "vivid-world": {
+   "nome": "Vivid World",
+   "data": "2026-12-28",
+   "historico": [],
+   "visto_em": "2026-12-12",
+   "plataformas": [
+    "Switch 2",
+    "Switch"
+   ],
+   "fonte": [
+    "Gematsu",
+    "https://www.gematsu.com/2026/12/vivid-world-coming-to-switch-2-and-switch-on-december-24-in-japan-and-asia-december-28-in-the-west"
+   ],
+   "atualizado": "2026-12-12"
   },
   "armored-core-prisoner-s-vigil": {
    "nome": "Armored Core: Prisoner's Vigil",
@@ -330,6 +405,19 @@
    "acompanhado": true,
    "atualizado": "2026-12-11",
    "publisher": "Bandai Namco"
+  },
+  "armored-core-prisoners-vigil": {
+   "nome": "Armored Core: Prisoner’s Vigil",
+   "data": "2027",
+   "historico": [],
+   "visto_em": "2026-12-12",
+   "estudio": "FromSoftware",
+   "fonte": [
+    "Automaton",
+    "https://automaton-media.com/en/news/fromsoftware-announces-armored-core-prisoners-vigil-releasing-in-2027-with-multiplayer-and-crossplay-support"
+   ],
+   "acompanhado": true,
+   "atualizado": "2026-12-12"
   },
   "crossfire-that-s-no-moon": {
    "nome": "Crossfire (That's No Moon)",
@@ -513,6 +601,40 @@
    ],
    "atualizado": "2026-12-11"
   },
+  "resident-evil-veronica": {
+   "nome": "Resident Evil Veronica",
+   "data": "2027",
+   "historico": [
+    {
+     "em": "2026-12-11",
+     "de": "2027",
+     "para": "2027-T3"
+    },
+    {
+     "em": "2026-12-12",
+     "de": "2027-T3",
+     "para": "2027"
+    }
+   ],
+   "visto_em": "2026-12-09",
+   "porte": "AAA",
+   "atualizado": "2026-12-12",
+   "tipo": "jogo",
+   "plataformas": [
+    "PS5",
+    "Xbox Series",
+    "Switch 2",
+    "PC"
+   ],
+   "estudio": "Capcom",
+   "publisher": "Capcom",
+   "genero": "terror",
+   "confirmada": false,
+   "fonte": [
+    "Automaton",
+    "https://automaton-media.com/en/news/resident-evil-veronica-gets-autumn-2027-release-window-new-trailer-showcases-gameplay"
+   ]
+  },
   "salt-and-sacrilege": {
    "nome": "Salt and Sacrilege",
    "data": "2027",
@@ -552,10 +674,10 @@
    "genero": "RPG",
    "confirmada": false,
    "fonte": [
-    "PC Gamer",
-    "https://www.pcgamer.com/gaming-industry/live/news/the-game-awards-2026-live-coverage/"
+    "Game Informer",
+    "https://gameinformer.com/the-game-awards-2026/2026/12/10/tales-of-the-abyss-reprise-will-reimagine-a-classic-for-modern"
    ],
-   "atualizado": "2026-12-11"
+   "atualizado": "2026-12-12"
   },
   "the-witcher-3-songs-of-the-past": {
    "nome": "The Witcher 3: Songs of the Past",
@@ -797,13 +919,13 @@
    "visto_em": "2026-12-11",
    "tipo": "atualizacao",
    "estudio": "IO Interactive",
-   "genero": "Ação",
+   "genero": "ação",
    "confirmada": false,
    "fonte": [
-    "PC Gamer",
-    "https://www.pcgamer.com/gaming-industry/live/news/the-game-awards-2026-live-coverage/"
+    "Eurogamer",
+    "https://www.eurogamer.net/007-first-light-5-million-copies-sold"
    ],
-   "atualizado": "2026-12-11"
+   "atualizado": "2026-12-12"
   },
   "dungeons-of-dusk": {
    "nome": "Dungeons of DUSK",
@@ -881,13 +1003,17 @@
    "visto_em": "2026-12-11",
    "tipo": "atualizacao",
    "estudio": "The Astronauts",
-   "genero": "Tiro",
+   "genero": "tiro",
    "confirmada": false,
    "fonte": [
-    "PC Gamer",
-    "https://www.pcgamer.com/gaming-industry/live/news/the-game-awards-2026-live-coverage/"
+    "Game Informer",
+    "https://gameinformer.com/the-game-awards-2026/2026/12/10/rpg-shooter-witchfire-hits-10-in-february-2027"
    ],
-   "atualizado": "2026-12-11"
+   "atualizado": "2026-12-12",
+   "plataformas": [
+    "PC"
+   ],
+   "porte": "indie"
   },
   "fable": {
    "nome": "Fable",
@@ -913,6 +1039,34 @@
     "https://www.pcgamer.com/gaming-industry/live/news/the-game-awards-2026-live-coverage/"
    ],
    "atualizado": "2026-12-11"
+  },
+  "resident-evil-requiem-echoes-of-spencer": {
+   "nome": "Resident Evil Requiem: Echoes of Spencer",
+   "data": "2027-03",
+   "historico": [
+    {
+     "em": "2026-12-12",
+     "de": "2027-03-19",
+     "para": "2027-03"
+    }
+   ],
+   "visto_em": "2026-12-11",
+   "tipo": "atualizacao",
+   "plataformas": [
+    "PS5",
+    "Xbox Series",
+    "Switch 2",
+    "PC"
+   ],
+   "estudio": "Capcom",
+   "publisher": "Capcom",
+   "genero": "terror",
+   "confirmada": false,
+   "fonte": [
+    "Automaton",
+    "https://automaton-media.com/en/news/capcom-announces-resident-evil-requiem-echoes-of-spencer-a-brand-new-story-dlc"
+   ],
+   "atualizado": "2026-12-12"
   },
   "the-granny-detective-society": {
    "nome": "The Granny Detective Society",
@@ -1003,33 +1157,29 @@
    "porte": "AAA",
    "confirmada": true,
    "fonte": [
-    "Nintendo Life",
-    "https://www.nintendolife.com/news/2026/12/the-duskbloods-is-officially-arriving-on-switch-2-in-march-2027"
+    "Nintendo",
+    "https://www.nintendo.com/us/whatsnew/fromsoftwares-the-duskbloods-launch-date-announced-at-the-game-awards-2026-coming-exclusively-for-nintendo-switch-2-on-march-18-2027"
    ],
    "acompanhado": true,
-   "atualizado": "2026-12-11"
+   "atualizado": "2026-12-12"
   },
-  "resident-evil-requiem-echoes-of-spencer": {
-   "nome": "Resident Evil Requiem: Echoes of Spencer",
-   "data": "2027-03-19",
+  "wandering-sword": {
+   "nome": "Wandering Sword",
+   "data": "2027-03-18",
    "historico": [],
-   "visto_em": "2026-12-11",
-   "tipo": "atualizacao",
+   "visto_em": "2026-12-12",
    "plataformas": [
     "PS5",
     "Xbox Series",
     "Switch 2",
-    "PC"
+    "Switch"
    ],
-   "estudio": "Capcom",
-   "publisher": "Capcom",
-   "genero": "Terror",
-   "confirmada": false,
+   "genero": "RPG",
    "fonte": [
-    "IGN",
-    "https://www.ign.com/articles/resident-evil-requiem-dlc-echoes-of-spencer-releasing-on-march-19-2027"
+    "Gematsu",
+    "https://www.gematsu.com/2026/12/wandering-sword-for-ps5-xbox-series-switch-2-and-switch-delayed-to-march-18-2027"
    ],
-   "atualizado": "2026-12-11"
+   "atualizado": "2026-12-12"
   },
   "injustice-3": {
    "nome": "Injustice 3",
@@ -1153,27 +1303,6 @@
    ],
    "publisher": "CI Games"
   },
-  "back-4-blood-2": {
-   "nome": "Back 4 Blood 2",
-   "data": "2027-05",
-   "historico": [
-    {
-     "em": "2026-12-11",
-     "de": "2027-05-27",
-     "para": "2027-05"
-    }
-   ],
-   "visto_em": "2026-12-11",
-   "tipo": "jogo",
-   "genero": "tiro",
-   "confirmada": false,
-   "fonte": [
-    "Game Informer",
-    "https://gameinformer.com/the-game-awards-2026/2026/12/10/back-4-blood-2-announced-with-a-may-release-date"
-   ],
-   "atualizado": "2026-12-11",
-   "estudio": "Turtle Rock Studios"
-  },
   "god-of-war-laufey": {
    "nome": "God of War Laufey",
    "data": "2027-05-20",
@@ -1193,6 +1322,35 @@
     "https://www.pcgamer.com/gaming-industry/live/news/the-game-awards-2026-live-coverage/"
    ],
    "atualizado": "2026-12-11"
+  },
+  "back-4-blood-2": {
+   "nome": "Back 4 Blood 2",
+   "data": "2027-05-27",
+   "historico": [
+    {
+     "em": "2026-12-11",
+     "de": "2027-05-27",
+     "para": "2027-05"
+    },
+    {
+     "em": "2026-12-12",
+     "de": "2027-05",
+     "para": "2027-05-27"
+    }
+   ],
+   "visto_em": "2026-12-11",
+   "tipo": "jogo",
+   "genero": "tiro",
+   "confirmada": false,
+   "fonte": [
+    "Push Square",
+    "https://www.pushsquare.com/news/2026/12/back-4-blood-2-is-official-with-a-ps5-release-in-may-2027"
+   ],
+   "atualizado": "2026-12-12",
+   "estudio": "Turtle Rock Studios",
+   "plataformas": [
+    "PS5"
+   ]
   },
   "sword-fairy-the-twin-blades": {
    "nome": "Sword & Fairy: The Twin Blades",
@@ -1267,35 +1425,6 @@
    ],
    "atualizado": "2026-12-11"
   },
-  "resident-evil-veronica": {
-   "nome": "Resident Evil Veronica",
-   "data": "2027-T3",
-   "historico": [
-    {
-     "em": "2026-12-11",
-     "de": "2027",
-     "para": "2027-T3"
-    }
-   ],
-   "visto_em": "2026-12-09",
-   "porte": "AAA",
-   "atualizado": "2026-12-11",
-   "tipo": "jogo",
-   "plataformas": [
-    "PS5",
-    "Xbox Series",
-    "Switch 2",
-    "PC"
-   ],
-   "estudio": "Capcom",
-   "publisher": "Capcom",
-   "genero": "terror",
-   "confirmada": false,
-   "fonte": [
-    "Game Informer",
-    "https://gameinformer.com/the-game-awards-2026/2026/12/10/resident-evil-veronica-capcoms-next-re-remake-launches-fall-2027"
-   ]
-  },
   "secret-level-2a-temporada": {
    "nome": "Secret Level (2ª temporada)",
    "data": "2027-T3",
@@ -1366,16 +1495,16 @@
    "historico": [],
    "visto_em": "2026-12-11",
    "tipo": "jogo",
-   "estudio": "2K",
-   "publisher": "2K",
+   "estudio": "Certain Affinity",
+   "publisher": "2K Games",
    "genero": "tiro",
    "porte": "AAA",
    "confirmada": false,
    "fonte": [
-    "Eurogamer",
-    "https://www.eurogamer.net/bioshock-remake-game-awards-reveal-trailer"
+    "Game Informer",
+    "https://gameinformer.com/2026/12/11/bioshock-remake-will-include-dual-wielding-thank-goodness-and-well-see-the-game-again-in"
    ],
-   "atualizado": "2026-12-11"
+   "atualizado": "2026-12-12"
   },
   "dead-rising-wreckoning": {
    "nome": "Dead Rising: Wreckoning",
@@ -1389,10 +1518,10 @@
    "porte": "AAA",
    "confirmada": false,
    "fonte": [
-    "Eurogamer",
-    "https://www.eurogamer.net/dead-rising-wreckoning-the-game-awards-2028"
+    "Automaton",
+    "https://automaton-media.com/en/news/capcom-announces-dead-rising-wreckoning-coming-in-2028"
    ],
-   "atualizado": "2026-12-11"
+   "atualizado": "2026-12-12"
   },
   "it-takes-another-two": {
    "nome": "It Takes Another Two",
