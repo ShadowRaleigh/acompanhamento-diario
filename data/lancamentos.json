@@ -244,6 +244,22 @@
    ],
    "atualizado": "2026-12-09"
   },
+  "halo-campaign-evolved-firefight": {
+   "nome": "Halo: Campaign Evolved - Firefight",
+   "data": "2026-12-15",
+   "historico": [],
+   "visto_em": "2026-12-13",
+   "tipo": "atualizacao",
+   "estudio": "Halo Studios",
+   "publisher": "Xbox Game Studios",
+   "confirmada": false,
+   "fonte": [
+    "Gematsu",
+    "https://www.gematsu.com/"
+   ],
+   "acompanhado": true,
+   "atualizado": "2026-12-13"
+  },
   "halo-campaign-evolved-firefight-update": {
    "nome": "Halo: Campaign Evolved - Firefight Update",
    "data": "2026-12-15",
@@ -258,6 +274,21 @@
    "fonte": [
     "Push Square",
     "https://www.pushsquare.com/news/2026/12/halo-ps5-gets-one-last-hurrah-with-massive-free-firefight-update"
+   ],
+   "atualizado": "2026-12-13"
+  },
+  "marathon-cryo-archive-pve": {
+   "nome": "Marathon - Cryo Archive PvE",
+   "data": "2026-12-15",
+   "historico": [],
+   "visto_em": "2026-12-13",
+   "tipo": "atualizacao",
+   "estudio": "Bungie",
+   "genero": "tiro de extração",
+   "confirmada": false,
+   "fonte": [
+    "PC Gamer",
+    "https://www.pcgamer.com/"
    ],
    "atualizado": "2026-12-13"
   },
@@ -413,29 +444,6 @@
     "https://www.gematsu.com/2026/12/vivid-world-coming-to-switch-2-and-switch-on-december-24-in-japan-and-asia-december-28-in-the-west"
    ],
    "atualizado": "2026-12-12"
-  },
-  "armored-core-prisoner-s-vigil": {
-   "nome": "Armored Core: Prisoner's Vigil",
-   "data": "2027",
-   "historico": [],
-   "visto_em": "2026-12-11",
-   "tipo": "jogo",
-   "plataformas": [
-    "PC",
-    "PS5",
-    "Xbox Series"
-   ],
-   "estudio": "FromSoftware",
-   "genero": "Ação / mecha",
-   "porte": "AAA",
-   "confirmada": true,
-   "fonte": [
-    "Eurogamer",
-    "https://www.eurogamer.net/armored-core-prisoners-vigil-fromsoftware-the-game-awards-2026"
-   ],
-   "acompanhado": true,
-   "atualizado": "2026-12-11",
-   "publisher": "Bandai Namco"
   },
   "armored-core-prisoners-vigil": {
    "nome": "Armored Core: Prisoner’s Vigil",
@@ -791,10 +799,15 @@
    "tipo": "evento",
    "estudio": "Nexon",
    "fonte": [
-    "Gematsu",
-    "https://www.gematsu.com/2026/12/vindictus-defying-fate-beta-test-set-for-january-6-to-13-2027"
+    "Push Square",
+    "https://www.pushsquare.com/"
    ],
-   "atualizado": "2026-12-11"
+   "atualizado": "2026-12-13",
+   "plataformas": [
+    "PS5"
+   ],
+   "genero": "ação cooperativa",
+   "confirmada": false
   },
   "maximum-thunderness": {
    "nome": "Maximum Thunderness",
@@ -1108,6 +1121,21 @@
     "https://www.pcgamer.com/gaming-industry/live/news/the-game-awards-2026-live-coverage/"
    ],
    "atualizado": "2026-12-11"
+  },
+  "marathon-novo-mapa-em-tau-ceti-iv": {
+   "nome": "Marathon - novo mapa em Tau Ceti IV",
+   "data": "2027-03",
+   "historico": [],
+   "visto_em": "2026-12-13",
+   "tipo": "atualizacao",
+   "estudio": "Bungie",
+   "genero": "tiro de extração",
+   "confirmada": false,
+   "fonte": [
+    "PC Gamer",
+    "https://www.pcgamer.com/"
+   ],
+   "atualizado": "2026-12-13"
   },
   "resident-evil-requiem-echoes-of-spencer": {
    "nome": "Resident Evil Requiem: Echoes of Spencer",
@@ -1656,6 +1684,35 @@
     "https://www.pcgamer.com/gaming-industry/live/news/the-game-awards-2026-live-coverage/"
    ],
    "atualizado": "2026-12-11"
+  },
+  "armored-core-prisoner-s-vigil": {
+   "nome": "Armored Core: Prisoner's Vigil",
+   "data": "",
+   "historico": [
+    {
+     "em": "2026-12-13",
+     "de": "2027",
+     "para": ""
+    }
+   ],
+   "visto_em": "2026-12-11",
+   "tipo": "jogo",
+   "plataformas": [
+    "PC",
+    "PS5",
+    "Xbox Series"
+   ],
+   "estudio": "FromSoftware",
+   "genero": "ação",
+   "porte": "AAA",
+   "confirmada": false,
+   "fonte": [
+    "PC Gamer",
+    "https://www.pcgamer.com/"
+   ],
+   "acompanhado": true,
+   "atualizado": "2026-12-13",
+   "publisher": "Bandai Namco"
   },
   "atomic-heart-ovates-of-the-wheel": {
    "nome": "Atomic Heart: Ovates of the Wheel",
