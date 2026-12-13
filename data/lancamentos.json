@@ -810,6 +810,33 @@
    ],
    "atualizado": "2026-12-09"
   },
+  "ananta": {
+   "nome": "Ananta",
+   "data": "2027-01-15",
+   "historico": [
+    {
+     "em": "2026-12-13",
+     "de": "2027-01-15",
+     "para": "2027-T1"
+    },
+    {
+     "em": "2026-12-13",
+     "de": "2027-T1",
+     "para": "2027-01-15"
+    }
+   ],
+   "visto_em": "2026-12-09",
+   "plataformas": [
+    "PS5"
+   ],
+   "confirmada": true,
+   "fonte": [
+    "Push Square",
+    "https://www.pushsquare.com/news/2026/12/ps5s-nte-adds-spider-man-traversal-before-ananta-teases-biggest-expansion-since-launch"
+   ],
+   "atualizado": "2026-12-13",
+   "tipo": "jogo"
+  },
   "tankrat": {
    "nome": "TankRat",
    "data": "2027-01-15",
@@ -1252,6 +1279,38 @@
    ],
    "estudio": "NetherRealm Studios"
   },
+  "spyro-a-realm-beyond": {
+   "nome": "Spyro: A Realm Beyond",
+   "data": "2027-04-02",
+   "historico": [
+    {
+     "em": "2026-12-13",
+     "de": "2027-04-02",
+     "para": ""
+    },
+    {
+     "em": "2026-12-13",
+     "de": "",
+     "para": "2027-04-02"
+    }
+   ],
+   "visto_em": "2026-12-11",
+   "tipo": "jogo",
+   "publisher": "Activision",
+   "genero": "plataforma",
+   "confirmada": false,
+   "fonte": [
+    "Nintendo Life",
+    "https://www.nintendolife.com/news/2026/12/spyro-a-realm-beyond-is-a-game-key-card-release-for-switch-2-according-to-activision"
+   ],
+   "atualizado": "2026-12-13",
+   "plataformas": [
+    "PS5",
+    "Xbox Series X/S",
+    "Switch 2"
+   ],
+   "estudio": "Toys for Bob"
+  },
   "final-fantasy-vii-revelation": {
    "nome": "Final Fantasy VII Revelation",
    "data": "2027-04-08",
@@ -1403,28 +1462,6 @@
     "https://www.gematsu.com/2026/12/corpse-party-ii-darkness-distortion-adds-switch-2-version-delayed-to-july-22-2027"
    ],
    "atualizado": "2026-12-09"
-  },
-  "ananta": {
-   "nome": "Ananta",
-   "data": "2027-T1",
-   "historico": [
-    {
-     "em": "2026-12-13",
-     "de": "2027-01-15",
-     "para": "2027-T1"
-    }
-   ],
-   "visto_em": "2026-12-09",
-   "plataformas": [
-    "PS5"
-   ],
-   "confirmada": true,
-   "fonte": [
-    "Push Square",
-    "https://www.pushsquare.com/news/2026/12/ps5s-nte-adds-spider-man-traversal-before-ananta-teases-biggest-expansion-since-launch"
-   ],
-   "atualizado": "2026-12-13",
-   "tipo": "jogo"
   },
   "nekome-nazi-hunter": {
    "nome": "Nekome: Nazi Hunter",
@@ -1821,33 +1858,6 @@
     "https://www.nintendolife.com/news/2026/12/koei-tecmo-announces-romance-of-the-three-kingdoms-xv"
    ],
    "atualizado": "2026-12-13"
-  },
-  "spyro-a-realm-beyond": {
-   "nome": "Spyro: A Realm Beyond",
-   "data": "",
-   "historico": [
-    {
-     "em": "2026-12-13",
-     "de": "2027-04-02",
-     "para": ""
-    }
-   ],
-   "visto_em": "2026-12-11",
-   "tipo": "jogo",
-   "publisher": "Activision",
-   "genero": "plataforma",
-   "confirmada": false,
-   "fonte": [
-    "Nintendo Life",
-    "https://www.nintendolife.com/news/2026/12/spyro-a-realm-beyond-is-a-game-key-card-release-for-switch-2-according-to-activision"
-   ],
-   "atualizado": "2026-12-13",
-   "plataformas": [
-    "PS5",
-    "Xbox Series X/S",
-    "Switch 2"
-   ],
-   "estudio": "Toys for Bob"
   },
   "star-wars-knights-of-the-old-republic-remake": {
    "nome": "Star Wars: Knights of the Old Republic Remake",
