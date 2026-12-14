@@ -1063,6 +1063,27 @@
    ],
    "atualizado": "2026-12-11"
   },
+  "they-are-here-alien-abduction-horror": {
+   "nome": "They Are Here: Alien Abduction Horror",
+   "data": "2027-02-04",
+   "historico": [],
+   "visto_em": "2026-12-14",
+   "tipo": "jogo",
+   "plataformas": [
+    "PS5",
+    "Xbox Series",
+    "PC"
+   ],
+   "estudio": "DEKLAZON",
+   "publisher": "PQube",
+   "genero": "terror",
+   "porte": "indie",
+   "fonte": [
+    "Gematsu",
+    "https://www.gematsu.com/2026/12/they-are-here-alien-abduction-horror-launches-february-4-2027"
+   ],
+   "atualizado": "2026-12-14"
+  },
   "rizz-dungeon-skeleton-key-to-my-heart": {
    "nome": "Rizz Dungeon: Skeleton Key to My Heart",
    "data": "2027-02-09",
@@ -1108,6 +1129,31 @@
     "PC"
    ],
    "porte": "indie"
+  },
+  "wow-midnight-12-2-eclipse": {
+   "nome": "WoW Midnight 12.2 Eclipse",
+   "data": "2027-02-16",
+   "historico": [],
+   "visto_em": "2026-12-14",
+   "tipo": "atualizacao",
+   "estudio": "Blizzard",
+   "fonte": [
+    "Blizzard",
+    "https://news.blizzard.com/en-us/article/24317870/eclipse-and-the-road-ahead-for-the-worldsoul-saga"
+   ],
+   "atualizado": "2026-12-14"
+  },
+  "discovery-days-games-week": {
+   "nome": "Discovery Days Games Week",
+   "data": "2027-02-22",
+   "historico": [],
+   "visto_em": "2026-12-14",
+   "tipo": "evento",
+   "fonte": [
+    "GamesIndustry.biz",
+    "https://www.gamesindustry.biz/new-games-showcase-discovery-games-week-to-take-place-in-february-2027"
+   ],
+   "atualizado": "2026-12-14"
   },
   "fable": {
    "nome": "Fable",
@@ -1290,35 +1336,6 @@
    ],
    "atualizado": "2026-12-12"
   },
-  "injustice-3": {
-   "nome": "Injustice 3",
-   "data": "2027-04",
-   "historico": [
-    {
-     "em": "2026-12-11",
-     "de": "2027-04-27",
-     "para": "2027-04"
-    }
-   ],
-   "visto_em": "2026-12-11",
-   "tipo": "jogo",
-   "publisher": "Warner Bros. Games",
-   "genero": "Luta",
-   "porte": "AAA",
-   "confirmada": false,
-   "fonte": [
-    "VGC",
-    "https://www.videogameschronicle.com/news/injustice-3-has-been-officially-confirmed-with-an-april-2027-release-date"
-   ],
-   "atualizado": "2026-12-11",
-   "plataformas": [
-    "PS5",
-    "Xbox Series",
-    "Switch 2",
-    "PC"
-   ],
-   "estudio": "NetherRealm Studios"
-  },
   "spyro-a-realm-beyond": {
    "nome": "Spyro: A Realm Beyond",
    "data": "2027-04-02",
@@ -1368,6 +1385,19 @@
    ],
    "atualizado": "2026-12-11"
   },
+  "divinity-revelacao-de-gameplay-na-pax-east": {
+   "nome": "Divinity (revelação de gameplay na PAX East)",
+   "data": "2027-04-22",
+   "historico": [],
+   "visto_em": "2026-12-14",
+   "tipo": "evento",
+   "estudio": "Larian Studios",
+   "fonte": [
+    "Eurogamer",
+    "https://www.eurogamer.net/after-the-runaway-success-of-baldurs-gate-3-were-finally-getting-our-first-look-at-larians-divinity-gameplay-in-april-2027"
+   ],
+   "atualizado": "2026-12-14"
+  },
   "kitaria-fables-2": {
    "nome": "Kitaria Fables 2",
    "data": "2027-04-22",
@@ -1396,6 +1426,40 @@
     "https://www.gematsu.com/2026/12/cozy-magic-decorating-game-design-conjure-launches-april-23-2027-for-ps5-xbox-series-switch-and-pc"
    ],
    "atualizado": "2026-12-10"
+  },
+  "injustice-3": {
+   "nome": "Injustice 3",
+   "data": "2027-04-27",
+   "historico": [
+    {
+     "em": "2026-12-11",
+     "de": "2027-04-27",
+     "para": "2027-04"
+    },
+    {
+     "em": "2026-12-14",
+     "de": "2027-04",
+     "para": "2027-04-27"
+    }
+   ],
+   "visto_em": "2026-12-11",
+   "tipo": "jogo",
+   "publisher": "Warner Bros. Games",
+   "genero": "luta",
+   "porte": "AAA",
+   "confirmada": false,
+   "fonte": [
+    "IGN",
+    "https://www.ign.com/articles/injustice-3-where-to-buy"
+   ],
+   "atualizado": "2026-12-14",
+   "plataformas": [
+    "PS5",
+    "Switch 2",
+    "Xbox Series",
+    "PC"
+   ],
+   "estudio": "NetherRealm Studios"
   },
   "lords-of-the-fallen-ii": {
    "nome": "Lords of the Fallen II",
