@@ -254,11 +254,16 @@
    "publisher": "Xbox Game Studios",
    "confirmada": false,
    "fonte": [
-    "Gematsu",
-    "https://www.gematsu.com/"
+    "Eurogamer",
+    "https://www.eurogamer.net/halo-campaign-firefight-update-release-date"
    ],
    "acompanhado": true,
-   "atualizado": "2026-12-13"
+   "atualizado": "2026-12-14",
+   "plataformas": [
+    "Xbox",
+    "PS5",
+    "PC"
+   ]
   },
   "halo-campaign-evolved-firefight-update": {
    "nome": "Halo: Campaign Evolved - Firefight Update",
@@ -453,10 +458,15 @@
    "estudio": "FromSoftware",
    "fonte": [
     "Automaton",
-    "https://automaton-media.com/en/news/fromsoftware-announces-armored-core-prisoners-vigil-releasing-in-2027-with-multiplayer-and-crossplay-support"
+    "https://automaton-media.com/en/news/armored-core-prisoners-vigil-comes-with-a-robust-singleplayer-campaign-that-offers-roughly-the-same-playtime-as-ac6-according-to-devs"
    ],
    "acompanhado": true,
-   "atualizado": "2026-12-12"
+   "atualizado": "2026-12-14",
+   "tipo": "jogo",
+   "publisher": "Bandai Namco Entertainment",
+   "genero": "ação mecha",
+   "porte": "AAA",
+   "confirmada": false
   },
   "crazy-taxi-remake": {
    "nome": "Crazy Taxi (remake)",
@@ -1018,12 +1028,14 @@
    "plataformas": [
     "PC"
    ],
-   "genero": "RPG",
+   "genero": "RPG de masmorra por turnos",
    "fonte": [
-    "Gematsu",
-    "https://www.gematsu.com/2026/12/dungeons-of-dusk-launches-in-early-access-for-pc-in-february-2027"
+    "GamingOnLinux",
+    "https://www.gamingonlinux.com/2026/12/dungeons-of-dusk-comes-to-early-access-in-february-2027"
    ],
-   "atualizado": "2026-12-10"
+   "atualizado": "2026-12-14",
+   "porte": "indie",
+   "confirmada": false
   },
   "little-sheep-valley": {
    "nome": "Little Sheep Valley",
@@ -1602,16 +1614,17 @@
    "historico": [],
    "visto_em": "2026-12-11",
    "tipo": "jogo",
-   "estudio": "Certain Affinity",
-   "publisher": "2K Games",
-   "genero": "tiro",
+   "estudio": "Certain Affinity e Lightkeeper",
+   "publisher": "2K",
+   "genero": "tiro em primeira pessoa",
    "porte": "AAA",
    "confirmada": false,
    "fonte": [
-    "Game Informer",
-    "https://gameinformer.com/2026/12/11/bioshock-remake-will-include-dual-wielding-thank-goodness-and-well-see-the-game-again-in"
+    "80 Level",
+    "https://80.lv/articles/bioshock-remake-will-expand-rapture-modernize-combat-more"
    ],
-   "atualizado": "2026-12-12"
+   "atualizado": "2026-12-14",
+   "acompanhado": true
   },
   "dead-rising-wreckoning": {
    "nome": "Dead Rising: Wreckoning",
@@ -1776,11 +1789,13 @@
    "genero": "tiro",
    "confirmada": false,
    "fonte": [
-    "Eurogamer",
-    "https://www.eurogamer.net/bioshock-4-game-awards-2k-reveal"
+    "80 Level",
+    "https://80.lv/articles/bioshock-remake-will-expand-rapture-modernize-combat-more"
    ],
-   "atualizado": "2026-12-11",
-   "estudio": "Cloud Chamber"
+   "atualizado": "2026-12-14",
+   "estudio": "Lightkeeper",
+   "porte": "AAA",
+   "acompanhado": true
   },
   "blight-survival": {
    "nome": "Blight: Survival",
@@ -1932,10 +1947,10 @@
    "genero": "RPG",
    "porte": "AAA",
    "fonte": [
-    "Gematsu",
-    "https://www.gematsu.com/2026/12/star-wars-knights-of-the-old-republic-remake-re-revealed-for-ps5-xbox-series-switch-2-and-pc"
+    "Eurogamer",
+    "https://www.eurogamer.net/knights-of-the-old-republic-remake-game-pay-day-one-deal-not-signed-yet"
    ],
-   "atualizado": "2026-12-11",
+   "atualizado": "2026-12-14",
    "confirmada": false
   },
   "the-lord-of-the-rings-legolas": {
