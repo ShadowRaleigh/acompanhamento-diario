@@ -555,16 +555,14 @@
    "estudio": "Ghost Story Games",
    "genero": "tiro",
    "porte": "AA",
-   "confirmada": false,
+   "confirmada": true,
    "fonte": [
-    "Game Informer",
-    "https://gameinformer.com/the-game-awards-2026/2026/12/10/judas-gets-2027-release-window-in-new-gameplay-trailer-that"
+    "Xbox Wire",
+    "https://news.xbox.com/"
    ],
-   "atualizado": "2026-12-11",
+   "atualizado": "2026-12-15",
    "plataformas": [
-    "PS5",
-    "Xbox Series",
-    "PC"
+    "Xbox Series X|S"
    ]
   },
   "lost-order": {
@@ -773,6 +771,20 @@
    ],
    "acompanhado": true,
    "atualizado": "2026-12-13"
+  },
+  "the-witcher-3-terceira-expansao": {
+   "nome": "The Witcher 3: terceira expansão",
+   "data": "2027",
+   "historico": [],
+   "visto_em": "2026-12-15",
+   "tipo": "atualizacao",
+   "estudio": "CD Projekt Red",
+   "fonte": [
+    "Push Square",
+    "https://www.pushsquare.com/"
+   ],
+   "acompanhado": true,
+   "atualizado": "2026-12-15"
   },
   "vindictus-defying-fate": {
    "nome": "Vindictus: Defying Fate",
@@ -1036,6 +1048,18 @@
    "atualizado": "2026-12-14",
    "porte": "indie",
    "confirmada": false
+  },
+  "midnight-horde": {
+   "nome": "Midnight Horde",
+   "data": "2027-02",
+   "historico": [],
+   "visto_em": "2026-12-15",
+   "tipo": "jogo",
+   "fonte": [
+    "GamingOnLinux",
+    "https://www.gamingonlinux.com/"
+   ],
+   "atualizado": "2026-12-15"
   },
   "little-sheep-valley": {
    "nome": "Little Sheep Valley",
@@ -1549,6 +1573,17 @@
    ],
    "atualizado": "2026-12-11"
   },
+  "half-life-2-raising-the-bar-livro-edicao-revista": {
+   "nome": "Half-Life 2: Raising the Bar (livro, edição revista)",
+   "data": "2027-06-15",
+   "historico": [],
+   "visto_em": "2026-12-15",
+   "tipo": "evento",
+   "estudio": "Valve",
+   "confirmada": true,
+   "acompanhado": true,
+   "atualizado": "2026-12-15"
+  },
   "corpse-party-ii-darkness-distortion": {
    "nome": "Corpse Party II: Darkness Distortion",
    "data": "2027-07-22",
@@ -1579,6 +1614,19 @@
     "https://g1.globo.com/mundo/noticia/2026/12/13/como-games-retratam-o-nazismo-para-novas-geracoes.ghtml"
    ],
    "atualizado": "2026-12-13"
+  },
+  "blockstein": {
+   "nome": "Blockstein",
+   "data": "2027-T2",
+   "historico": [],
+   "visto_em": "2026-12-15",
+   "tipo": "jogo",
+   "genero": "roguelite",
+   "fonte": [
+    "GamingOnLinux",
+    "https://www.gamingonlinux.com/"
+   ],
+   "atualizado": "2026-12-15"
   },
   "turok-origins": {
    "nome": "Turok: Origins",
