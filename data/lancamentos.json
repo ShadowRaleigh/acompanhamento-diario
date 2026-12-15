@@ -377,6 +377,21 @@
    ],
    "atualizado": "2026-12-09"
   },
+  "cast-n-chill": {
+   "nome": "Cast n Chill",
+   "data": "2026-12-21",
+   "historico": [],
+   "visto_em": "2026-12-15",
+   "plataformas": [
+    "PS5"
+   ],
+   "confirmada": true,
+   "fonte": [
+    "PlayStation Blog",
+    "https://blog.playstation.com/2026/12/15/cast-n-chill-brings-laid-back-fishing-to-ps5-on-december-21"
+   ],
+   "atualizado": "2026-12-15"
+  },
   "wuthering-waves-4-0": {
    "nome": "Wuthering Waves 4.0",
    "data": "2026-12-22",
@@ -450,24 +465,6 @@
    ],
    "atualizado": "2026-12-12"
   },
-  "armored-core-prisoners-vigil": {
-   "nome": "Armored Core: Prisoner’s Vigil",
-   "data": "2027",
-   "historico": [],
-   "visto_em": "2026-12-12",
-   "estudio": "FromSoftware",
-   "fonte": [
-    "Automaton",
-    "https://automaton-media.com/en/news/armored-core-prisoners-vigil-comes-with-a-robust-singleplayer-campaign-that-offers-roughly-the-same-playtime-as-ac6-according-to-devs"
-   ],
-   "acompanhado": true,
-   "atualizado": "2026-12-14",
-   "tipo": "jogo",
-   "publisher": "Bandai Namco Entertainment",
-   "genero": "ação mecha",
-   "porte": "AAA",
-   "confirmada": false
-  },
   "crazy-taxi-remake": {
    "nome": "Crazy Taxi (remake)",
    "data": "2027",
@@ -512,32 +509,17 @@
    "acompanhado": true,
    "atualizado": "2026-12-11"
   },
-  "exodus": {
-   "nome": "Exodus",
+  "guns-undarkness": {
+   "nome": "Guns Undarkness",
    "data": "2027",
-   "historico": [
-    {
-     "em": "2026-12-11",
-     "de": "2027-04-07",
-     "para": "2027"
-    }
-   ],
-   "visto_em": "2026-12-11",
-   "tipo": "jogo",
+   "historico": [],
+   "visto_em": "2026-12-15",
    "genero": "RPG",
-   "porte": "AAA",
-   "confirmada": false,
    "fonte": [
-    "Eurogamer",
-    "https://www.eurogamer.net/exodus-demo-released-mass-effect-sci-fi-rpg"
+    "Automaton",
+    "https://automaton-media.com/en/news/persona-composer-shoji-meguros-stealth-jrpg-guns-undarkness-seemingly-delayed-again-2027-listed-as-new-release-window"
    ],
-   "atualizado": "2026-12-11",
-   "plataformas": [
-    "PC",
-    "PS5",
-    "Xbox Series"
-   ],
-   "estudio": "Archetype Entertainment"
+   "atualizado": "2026-12-15"
   },
   "ill": {
    "nome": "ILL",
@@ -813,6 +795,30 @@
    ],
    "atualizado": "2026-12-11"
   },
+  "until-dawn-2": {
+   "nome": "Until Dawn 2",
+   "data": "2027-01",
+   "historico": [
+    {
+     "em": "2026-12-15",
+     "de": "2027-01-28",
+     "para": "2027-01"
+    }
+   ],
+   "visto_em": "2026-12-11",
+   "tipo": "jogo",
+   "plataformas": [
+    "PS5"
+   ],
+   "genero": "terror",
+   "porte": "AAA",
+   "confirmada": false,
+   "fonte": [
+    "Push Square",
+    "https://www.pushsquare.com/news/2026/12/until-dawn-2-is-a-30fps-only-game-on-base-ps5-and-ps5-pro"
+   ],
+   "atualizado": "2026-12-15"
+  },
   "vindictus-defying-fate-beta": {
    "nome": "Vindictus: Defying Fate (beta)",
    "data": "2027-01-06",
@@ -830,6 +836,23 @@
    ],
    "genero": "ação cooperativa",
    "confirmada": false
+  },
+  "metroid-ravenous-direct": {
+   "nome": "Metroid Ravenous Direct",
+   "data": "2027-01-07",
+   "historico": [],
+   "visto_em": "2026-12-15",
+   "tipo": "evento",
+   "plataformas": [
+    "Switch 2"
+   ],
+   "estudio": "Nintendo",
+   "confirmada": true,
+   "fonte": [
+    "Nintendo",
+    "https://www.nintendo.com/us/whatsnew/tune-in-to-the-metroid-ravenous-direct-on-jan-7-at-6am-pt"
+   ],
+   "atualizado": "2026-12-15"
   },
   "maximum-thunderness": {
    "nome": "Maximum Thunderness",
@@ -987,23 +1010,53 @@
    ],
    "atualizado": "2026-12-09"
   },
-  "until-dawn-2": {
-   "nome": "Until Dawn 2",
+  "mago-hyperdelicious-edition": {
+   "nome": "Mago Hyperdelicious Edition",
    "data": "2027-01-28",
    "historico": [],
-   "visto_em": "2026-12-11",
-   "tipo": "jogo",
+   "visto_em": "2026-12-15",
    "plataformas": [
-    "PS5"
+    "PS5",
+    "Switch"
    ],
-   "genero": "Terror",
-   "porte": "AAA",
-   "confirmada": false,
+   "genero": "plataforma",
    "fonte": [
-    "Worthplaying",
-    "https://www.worthplaying.com/article/2026/12/10/news/151635-the-game-awards-2026-every-game-announcement-trailer-updating-live/"
+    "Gematsu",
+    "https://www.gematsu.com/2026/12/mago-hyperdelicious-edition-for-ps5-switch-launches-january-28-2027"
    ],
-   "atualizado": "2026-12-11"
+   "atualizado": "2026-12-15"
+  },
+  "metroid-ravenous": {
+   "nome": "Metroid Ravenous",
+   "data": "2027-01-28",
+   "historico": [],
+   "visto_em": "2026-12-15",
+   "plataformas": [
+    "Switch 2"
+   ],
+   "publisher": "Nintendo",
+   "fonte": [
+    "Game Informer",
+    "https://gameinformer.com/2026/12/15/metroid-ravenous-gets-its-own-nintendo-direct-next-month"
+   ],
+   "atualizado": "2026-12-15"
+  },
+  "the-9th-dragon": {
+   "nome": "The 9th Dragon",
+   "data": "2027-01-28",
+   "historico": [],
+   "visto_em": "2026-12-15",
+   "plataformas": [
+    "PC"
+   ],
+   "estudio": "FrameOver",
+   "publisher": "Headup",
+   "genero": "ação",
+   "fonte": [
+    "Gematsu",
+    "https://www.gematsu.com/2026/12/the-9th-dragon-for-pc-launches-january-28-2027"
+   ],
+   "atualizado": "2026-12-15"
   },
   "witchbrook": {
    "nome": "Witchbrook",
@@ -1058,6 +1111,19 @@
    "fonte": [
     "GamingOnLinux",
     "https://www.gamingonlinux.com/"
+   ],
+   "atualizado": "2026-12-15"
+  },
+  "vampire-survivors-atualizacao-final-colaboracao-com-terraria": {
+   "nome": "Vampire Survivors: atualização final (colaboração com Terraria)",
+   "data": "2027-02",
+   "historico": [],
+   "visto_em": "2026-12-15",
+   "tipo": "atualizacao",
+   "estudio": "poncle",
+   "fonte": [
+    "Gematsu",
+    "https://www.gematsu.com/2026/12/vampire-survivors-final-updates-roadmap-announced-including-terraria-collaboration"
    ],
    "atualizado": "2026-12-15"
   },
@@ -1166,6 +1232,41 @@
     "https://news.blizzard.com/en-us/article/24317870/eclipse-and-the-road-ahead-for-the-worldsoul-saga"
    ],
    "atualizado": "2026-12-14"
+  },
+  "wheelmates": {
+   "nome": "WheelMates",
+   "data": "2027-02-17",
+   "historico": [],
+   "visto_em": "2026-12-15",
+   "plataformas": [
+    "PS5",
+    "Xbox Series"
+   ],
+   "estudio": "Firevolt",
+   "fonte": [
+    "Gematsu",
+    "https://www.gematsu.com/2026/12/wheelmates-for-ps5-xbox-series-launches-february-17-2027-alongside-dlc-the-attic-trials"
+   ],
+   "atualizado": "2026-12-15"
+  },
+  "whisk": {
+   "nome": "Whisk",
+   "data": "2027-02-18",
+   "historico": [],
+   "visto_em": "2026-12-15",
+   "plataformas": [
+    "PS5",
+    "Xbox Series",
+    "Switch 2",
+    "PC"
+   ],
+   "estudio": "Double Dusk",
+   "genero": "plataforma",
+   "fonte": [
+    "Gematsu",
+    "https://www.gematsu.com/2026/12/co-op-platformer-whisk-launches-february-18-2027-for-ps5-xbox-series-switch-2-ps4-xbox-one-switch-and-pc"
+   ],
+   "atualizado": "2026-12-15"
   },
   "discovery-days-games-week": {
    "nome": "Discovery Days Games Week",
@@ -1294,6 +1395,23 @@
    "publisher": "Focus Entertainment",
    "genero": "corrida"
   },
+  "aliens-fireteam-elite-2": {
+   "nome": "Aliens: Fireteam Elite 2",
+   "data": "2027-03-09",
+   "historico": [],
+   "visto_em": "2026-12-15",
+   "plataformas": [
+    "Switch 2"
+   ],
+   "estudio": "Cold Iron Studios",
+   "publisher": "Daybreak Game Company",
+   "genero": "tiro",
+   "fonte": [
+    "Gematsu",
+    "https://www.gematsu.com/2026/12/aliens-fireteam-elite-2-for-switch-2-launches-march-9-2027-alongside-physical-editions"
+   ],
+   "atualizado": "2026-12-15"
+  },
   "nautus": {
    "nome": "Nautus",
    "data": "2027-03-11",
@@ -1392,6 +1510,39 @@
    ],
    "estudio": "Toys for Bob"
   },
+  "exodus": {
+   "nome": "Exodus",
+   "data": "2027-04-07",
+   "historico": [
+    {
+     "em": "2026-12-11",
+     "de": "2027-04-07",
+     "para": "2027"
+    },
+    {
+     "em": "2026-12-15",
+     "de": "2027",
+     "para": "2027-04-07"
+    }
+   ],
+   "visto_em": "2026-12-11",
+   "tipo": "jogo",
+   "genero": "RPG",
+   "porte": "AAA",
+   "confirmada": false,
+   "fonte": [
+    "IGN",
+    "https://www.ign.com/articles/exodus-game-where-to-buy"
+   ],
+   "atualizado": "2026-12-15",
+   "plataformas": [
+    "PS5",
+    "Xbox Series",
+    "PC"
+   ],
+   "estudio": "Archetype Entertainment",
+   "publisher": "Wizards of the Coast"
+  },
   "final-fantasy-vii-revelation": {
    "nome": "Final Fantasy VII Revelation",
    "data": "2027-04-08",
@@ -1404,10 +1555,16 @@
    "porte": "AAA",
    "confirmada": false,
    "fonte": [
-    "PC Gamer",
-    "https://www.pcgamer.com/gaming-industry/live/news/the-game-awards-2026-live-coverage/"
+    "Eurogamer",
+    "https://www.eurogamer.net/final-fantasy-7-revelation-specs-250gb-or-more-ssd-gta-6"
    ],
-   "atualizado": "2026-12-11"
+   "atualizado": "2026-12-15",
+   "plataformas": [
+    "PS5",
+    "Xbox Series",
+    "PC",
+    "Switch 2"
+   ]
   },
   "divinity-revelacao-de-gameplay-na-pax-east": {
    "nome": "Divinity (revelação de gameplay na PAX East)",
@@ -1771,29 +1928,6 @@
    "atualizado": "2026-12-11",
    "publisher": "EA"
   },
-  "the-witcher-4": {
-   "nome": "The Witcher 4",
-   "data": "2028",
-   "historico": [],
-   "visto_em": "2026-12-11",
-   "tipo": "jogo",
-   "estudio": "CD Projekt Red",
-   "publisher": "CD Projekt",
-   "genero": "RPG",
-   "porte": "AAA",
-   "confirmada": false,
-   "fonte": [
-    "Eurogamer",
-    "https://www.eurogamer.net/witcher-4-1-million-wishlists-lady-gaga"
-   ],
-   "acompanhado": true,
-   "atualizado": "2026-12-13",
-   "plataformas": [
-    "PS5",
-    "Xbox Series X/S",
-    "PC"
-   ]
-  },
   "ace-attorney-next-chapter": {
    "nome": "Ace Attorney: Next Chapter",
    "data": "",
@@ -1838,6 +1972,30 @@
    "acompanhado": true,
    "atualizado": "2026-12-13",
    "publisher": "Bandai Namco"
+  },
+  "armored-core-prisoners-vigil": {
+   "nome": "Armored Core: Prisoner’s Vigil",
+   "data": "",
+   "historico": [
+    {
+     "em": "2026-12-15",
+     "de": "2027",
+     "para": ""
+    }
+   ],
+   "visto_em": "2026-12-12",
+   "estudio": "FromSoftware",
+   "fonte": [
+    "Rock Paper Shotgun",
+    "https://www.rockpapershotgun.com/armored-core-prisoners-vigil-might-not-be-a-numbered-sequel-but-fromsoft-want-you-to-know-its-a-true-followup-to-ac6-with-more-to-it-than-just-its-new-co-op-crossplay"
+   ],
+   "acompanhado": true,
+   "atualizado": "2026-12-15",
+   "tipo": "jogo",
+   "publisher": "Bandai Namco Entertainment",
+   "genero": "ação mecha",
+   "porte": "AAA",
+   "confirmada": false
   },
   "atomic-heart-ovates-of-the-wheel": {
    "nome": "Atomic Heart: Ovates of the Wheel",
@@ -2078,6 +2236,35 @@
     "https://www.pcgamer.com/gaming-industry/live/news/the-game-awards-2026-live-coverage/"
    ],
    "atualizado": "2026-12-11"
+  },
+  "the-witcher-4": {
+   "nome": "The Witcher 4",
+   "data": "",
+   "historico": [
+    {
+     "em": "2026-12-15",
+     "de": "2028",
+     "para": ""
+    }
+   ],
+   "visto_em": "2026-12-11",
+   "tipo": "jogo",
+   "estudio": "CD Projekt Red",
+   "publisher": "CD Projekt",
+   "genero": "RPG",
+   "porte": "AAA",
+   "confirmada": false,
+   "fonte": [
+    "Eurogamer",
+    "https://www.eurogamer.net/geralt-of-rivia-the-witcher-4-not-playable"
+   ],
+   "acompanhado": true,
+   "atualizado": "2026-12-15",
+   "plataformas": [
+    "PS5",
+    "Xbox Series X/S",
+    "PC"
+   ]
   },
   "total-war-warhammer-40-000": {
    "nome": "Total War: Warhammer 40,000",
