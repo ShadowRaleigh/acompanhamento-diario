@@ -1,5 +1,20 @@
 {
  "jogos": {
+  "warframe-tau-update-45": {
+   "nome": "Warframe: Tau (Update 45)",
+   "data": "2026-12",
+   "historico": [],
+   "visto_em": "2026-12-16",
+   "tipo": "atualizacao",
+   "estudio": "Digital Extremes",
+   "confirmada": false,
+   "fonte": [
+    "Nintendo Life",
+    "https://www.nintendolife.com"
+   ],
+   "acompanhado": true,
+   "atualizado": "2026-12-16"
+  },
   "professor-layton-and-the-new-world-of-steam": {
    "nome": "Professor Layton and the New World of Steam",
    "data": "2026-12-09",
@@ -347,6 +362,23 @@
     "https://news.xbox.com/en-us/2026/12/11/next-week-on-xbox-new-games-for-december-14-to-18"
    ]
   },
+  "warriors-of-the-nile-2": {
+   "nome": "Warriors of the Nile 2",
+   "data": "2026-12-15",
+   "historico": [],
+   "visto_em": "2026-12-16",
+   "plataformas": [
+    "Xbox Series X|S",
+    "Xbox no PC"
+   ],
+   "genero": "estratégia roguelite",
+   "confirmada": true,
+   "fonte": [
+    "Xbox Wire",
+    "https://news.xbox.com"
+   ],
+   "atualizado": "2026-12-16"
+  },
   "pba-pro-bowling-2027": {
    "nome": "PBA Pro Bowling 2027",
    "data": "2026-12-17",
@@ -376,6 +408,22 @@
     "https://www.gematsu.com/2026/12/the-precinct-coming-to-switch-2-on-december-17"
    ],
    "atualizado": "2026-12-09"
+  },
+  "iron-saga-vs-ps5": {
+   "nome": "Iron Saga VS (PS5)",
+   "data": "2026-12-18",
+   "historico": [],
+   "visto_em": "2026-12-16",
+   "plataformas": [
+    "PS5"
+   ],
+   "genero": "luta",
+   "confirmada": false,
+   "fonte": [
+    "Gematsu",
+    "https://www.gematsu.com"
+   ],
+   "atualizado": "2026-12-16"
   },
   "cast-n-chill": {
    "nome": "Cast n Chill",
@@ -508,6 +556,24 @@
    ],
    "acompanhado": true,
    "atualizado": "2026-12-11"
+  },
+  "dragon-quest-rpg-the-cursed-tree-and-the-chosen-isle": {
+   "nome": "Dragon Quest RPG: The Cursed Tree and the Chosen Isle",
+   "data": "2027",
+   "historico": [],
+   "visto_em": "2026-12-16",
+   "plataformas": [
+    "iOS",
+    "Android"
+   ],
+   "publisher": "Square Enix",
+   "genero": "RPG",
+   "confirmada": false,
+   "fonte": [
+    "Automaton",
+    "https://automaton-media.com"
+   ],
+   "atualizado": "2026-12-16"
   },
   "guns-undarkness": {
    "nome": "Guns Undarkness",
@@ -1425,6 +1491,25 @@
    ],
    "atualizado": "2026-12-11"
   },
+  "empulse-versao-gratuita": {
+   "nome": "Empulse (versão gratuita)",
+   "data": "2027-03-16",
+   "historico": [],
+   "visto_em": "2026-12-16",
+   "tipo": "evento",
+   "plataformas": [
+    "Steam",
+    "PlayStation",
+    "Xbox"
+   ],
+   "estudio": "1047 Games",
+   "confirmada": false,
+   "fonte": [
+    "GamesIndustry.biz",
+    "https://www.gamesindustry.biz"
+   ],
+   "atualizado": "2026-12-16"
+  },
   "humankind-ii": {
    "nome": "Humankind II",
    "data": "2027-03-16",
@@ -1477,6 +1562,24 @@
     "https://www.gematsu.com/2026/12/wandering-sword-for-ps5-xbox-series-switch-2-and-switch-delayed-to-march-18-2027"
    ],
    "atualizado": "2026-12-12"
+  },
+  "suikoden-star-leap-versao-global": {
+   "nome": "Suikoden Star Leap (versão global)",
+   "data": "2027-03-31",
+   "historico": [],
+   "visto_em": "2026-12-16",
+   "plataformas": [
+    "Android",
+    "iOS"
+   ],
+   "publisher": "Konami",
+   "genero": "RPG",
+   "confirmada": false,
+   "fonte": [
+    "Automaton",
+    "https://automaton-media.com"
+   ],
+   "atualizado": "2026-12-16"
   },
   "spyro-a-realm-beyond": {
    "nome": "Spyro: A Realm Beyond",
@@ -1784,6 +1887,27 @@
     "https://www.gamingonlinux.com/"
    ],
    "atualizado": "2026-12-15"
+  },
+  "tainted-grail-a-king-foretold": {
+   "nome": "Tainted Grail: A King Foretold",
+   "data": "2027-T2",
+   "historico": [],
+   "visto_em": "2026-12-16",
+   "plataformas": [
+    "PC",
+    "PS5",
+    "Xbox Series X|S"
+   ],
+   "estudio": "Questline",
+   "publisher": "Awaken Realms",
+   "genero": "RPG",
+   "porte": "AA",
+   "confirmada": false,
+   "fonte": [
+    "80 Level",
+    "https://www.80.lv"
+   ],
+   "atualizado": "2026-12-16"
   },
   "turok-origins": {
    "nome": "Turok: Origins",
