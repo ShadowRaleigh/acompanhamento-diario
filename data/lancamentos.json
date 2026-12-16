@@ -975,6 +975,30 @@
    ],
    "atualizado": "2026-12-11"
   },
+  "curse-of-the-crimson-stag": {
+   "nome": "Curse of the Crimson Stag",
+   "data": "2027-01-18",
+   "historico": [],
+   "visto_em": "2026-12-16",
+   "tipo": "jogo",
+   "plataformas": [
+    "PS5",
+    "Xbox Series",
+    "Switch 2",
+    "Switch",
+    "PC"
+   ],
+   "estudio": "ONE-O-ONE Games",
+   "publisher": "Daedalic Entertainment",
+   "genero": "aventura",
+   "porte": "indie",
+   "confirmada": false,
+   "fonte": [
+    "Gematsu",
+    "https://www.gematsu.com/2026/12/curse-of-the-crimson-stag-launches-january-18-2027"
+   ],
+   "atualizado": "2026-12-16"
+  },
   "forza-horizon-6-racers-paradise": {
    "nome": "Forza Horizon 6: Racers Paradise",
    "data": "2027-01-21",
@@ -1040,6 +1064,25 @@
     "https://www.invenglobal.com/articles/29671/arcane-studio-fortiche-is-making-a-24-minute-valorant-short-film-for-january-2027"
    ],
    "atualizado": "2026-12-11"
+  },
+  "bless-you-again": {
+   "nome": "Bless You Again",
+   "data": "2027-01-26",
+   "historico": [],
+   "visto_em": "2026-12-16",
+   "tipo": "jogo",
+   "plataformas": [
+    "PC"
+   ],
+   "estudio": "Gino Inc.",
+   "genero": "roguelite",
+   "porte": "indie",
+   "confirmada": false,
+   "fonte": [
+    "Gematsu",
+    "https://www.gematsu.com/2026/12/bless-you-again-launches-january-26-2027"
+   ],
+   "atualizado": "2026-12-16"
   },
   "street-fighter-6-tifa": {
    "nome": "Street Fighter 6: Tifa",
@@ -1150,6 +1193,21 @@
    ],
    "atualizado": "2026-12-12"
   },
+  "demi-and-the-fractured-dream": {
+   "nome": "Demi and the Fractured Dream",
+   "data": "2027-02",
+   "historico": [],
+   "visto_em": "2026-12-16",
+   "tipo": "jogo",
+   "genero": "aventura",
+   "porte": "indie",
+   "confirmada": false,
+   "fonte": [
+    "Rock Paper Shotgun",
+    "https://www.rockpapershotgun.com/demi-and-the-fractured-dreams-tightly-woven-mix-of-zelda-and-jak-and-daxter-makes-its-february-release-date-all-the-more-tantalising"
+   ],
+   "atualizado": "2026-12-16"
+  },
   "dungeons-of-dusk": {
    "nome": "Dungeons of DUSK",
    "data": "2027-02",
@@ -1179,6 +1237,22 @@
     "https://www.gamingonlinux.com/"
    ],
    "atualizado": "2026-12-15"
+  },
+  "vampire-survivors-atualizacao-final": {
+   "nome": "Vampire Survivors: atualização final",
+   "data": "2027-02",
+   "historico": [],
+   "visto_em": "2026-12-16",
+   "tipo": "atualizacao",
+   "estudio": "poncle",
+   "genero": "roguelite",
+   "porte": "indie",
+   "confirmada": false,
+   "fonte": [
+    "PC Gamer",
+    "https://www.pcgamer.com/games/action/vampire-survivors-has-announced-what-its-final-update-will-be-because-were-stupid-enough-to-announce-something-like-this"
+   ],
+   "atualizado": "2026-12-16"
   },
   "vampire-survivors-atualizacao-final-colaboracao-com-terraria": {
    "nome": "Vampire Survivors: atualização final (colaboração com Terraria)",
@@ -1219,6 +1293,24 @@
    ],
    "atualizado": "2026-12-11"
   },
+  "muramasa-revenant-blades": {
+   "nome": "Muramasa: Revenant Blades",
+   "data": "2027-02-04",
+   "historico": [],
+   "visto_em": "2026-12-16",
+   "tipo": "jogo",
+   "plataformas": [
+    "Switch 2"
+   ],
+   "estudio": "Vanillaware",
+   "genero": "RPG de ação",
+   "confirmada": false,
+   "fonte": [
+    "Nintendo Life",
+    "https://www.nintendolife.com/news/2026/12/vanillawares-upcoming-wii-remaster-continues-to-shine-in-new-gameplay-footage"
+   ],
+   "atualizado": "2026-12-16"
+  },
   "they-are-here-alien-abduction-horror": {
    "nome": "They Are Here: Alien Abduction Horror",
    "data": "2027-02-04",
@@ -1239,6 +1331,44 @@
     "https://www.gematsu.com/2026/12/they-are-here-alien-abduction-horror-launches-february-4-2027"
    ],
    "atualizado": "2026-12-14"
+  },
+  "world-of-warcraft-forever-ruleset-hardcore": {
+   "nome": "World of Warcraft: Forever, Ruleset Hardcore",
+   "data": "2027-02-04",
+   "historico": [],
+   "visto_em": "2026-12-16",
+   "tipo": "atualizacao",
+   "estudio": "Blizzard",
+   "publisher": "Blizzard",
+   "genero": "RPG online",
+   "confirmada": true,
+   "fonte": [
+    "Blizzard",
+    "https://news.blizzard.com/en-us/article/24319210/the-world-of-warcraft-forever-hardcore-ruleset-goes-live-february-4"
+   ],
+   "acompanhado": true,
+   "atualizado": "2026-12-16"
+  },
+  "rideshare-stimulator": {
+   "nome": "Rideshare Stimulator",
+   "data": "2027-02-09",
+   "historico": [],
+   "visto_em": "2026-12-16",
+   "tipo": "jogo",
+   "plataformas": [
+    "PS5",
+    "Xbox Series",
+    "PC"
+   ],
+   "estudio": "UNIGINE",
+   "publisher": "Saber Interactive",
+   "genero": "corrida/esporte",
+   "confirmada": false,
+   "fonte": [
+    "Gematsu",
+    "https://www.gematsu.com/2026/12/rideshare-stimulator-launches-february-9-2027"
+   ],
+   "atualizado": "2026-12-16"
   },
   "rizz-dungeon-skeleton-key-to-my-heart": {
    "nome": "Rizz Dungeon: Skeleton Key to My Heart",
@@ -1371,6 +1501,21 @@
    ],
    "atualizado": "2026-12-11"
   },
+  "marathon-free-starter-edition-e-atualizacao-evolved": {
+   "nome": "Marathon: Free Starter Edition e atualização Evolved",
+   "data": "2027-03",
+   "historico": [],
+   "visto_em": "2026-12-16",
+   "tipo": "atualizacao",
+   "estudio": "Bungie",
+   "genero": "tiro",
+   "confirmada": false,
+   "fonte": [
+    "Eurogamer",
+    "https://www.eurogamer.net/marathon-free-starter-edition-reveal"
+   ],
+   "atualizado": "2026-12-16"
+  },
   "marathon-novo-mapa-em-tau-ceti-iv": {
    "nome": "Marathon - novo mapa em Tau Ceti IV",
    "data": "2027-03",
@@ -1477,6 +1622,28 @@
     "https://www.gematsu.com/2026/12/aliens-fireteam-elite-2-for-switch-2-launches-march-9-2027-alongside-physical-editions"
    ],
    "atualizado": "2026-12-15"
+  },
+  "into-the-dead-our-darkest-days": {
+   "nome": "Into the Dead: Our Darkest Days",
+   "data": "2027-03-10",
+   "historico": [],
+   "visto_em": "2026-12-16",
+   "tipo": "jogo",
+   "plataformas": [
+    "PS5",
+    "Xbox Series",
+    "Switch 2",
+    "PC"
+   ],
+   "estudio": "PikPok",
+   "genero": "sobrevivência",
+   "porte": "indie",
+   "confirmada": false,
+   "fonte": [
+    "Gematsu",
+    "https://www.gematsu.com/2026/12/into-the-dead-our-darkest-days-launches-march-10-2027"
+   ],
+   "atualizado": "2026-12-16"
   },
   "nautus": {
    "nome": "Nautus",
@@ -1844,6 +2011,25 @@
    "acompanhado": true,
    "atualizado": "2026-12-15"
   },
+  "squadron-42": {
+   "nome": "Squadron 42",
+   "data": "2027-06-30",
+   "historico": [],
+   "visto_em": "2026-12-16",
+   "tipo": "jogo",
+   "plataformas": [
+    "PC"
+   ],
+   "estudio": "Cloud Imperium Games",
+   "publisher": "Roberts Space Industries",
+   "genero": "ficção científica",
+   "confirmada": false,
+   "fonte": [
+    "Gematsu",
+    "https://www.gematsu.com/2026/12/squadron-42-launches-june-30-2027"
+   ],
+   "atualizado": "2026-12-16"
+  },
   "corpse-party-ii-darkness-distortion": {
    "nome": "Corpse Party II: Darkness Distortion",
    "data": "2027-07-22",
@@ -2036,6 +2222,27 @@
    ],
    "atualizado": "2026-12-12"
   },
+  "dokev": {
+   "nome": "DokeV",
+   "data": "2028",
+   "historico": [],
+   "visto_em": "2026-12-16",
+   "tipo": "jogo",
+   "plataformas": [
+    "PS5",
+    "Xbox Series",
+    "PC"
+   ],
+   "estudio": "Pearl Abyss",
+   "genero": "ação e aventura",
+   "porte": "AAA",
+   "confirmada": false,
+   "fonte": [
+    "Gematsu",
+    "https://www.gematsu.com/2026/12/dokev-launches-in-2028-for-ps5-xbox-series-and-pc-gameplay-trailer"
+   ],
+   "atualizado": "2026-12-16"
+  },
   "it-takes-another-two": {
    "nome": "It Takes Another Two",
    "data": "2028",
@@ -2051,6 +2258,40 @@
    ],
    "atualizado": "2026-12-11",
    "publisher": "EA"
+  },
+  "the-witcher-4": {
+   "nome": "The Witcher 4",
+   "data": "2028",
+   "historico": [
+    {
+     "em": "2026-12-15",
+     "de": "2028",
+     "para": ""
+    },
+    {
+     "em": "2026-12-16",
+     "de": "",
+     "para": "2028"
+    }
+   ],
+   "visto_em": "2026-12-11",
+   "tipo": "jogo",
+   "estudio": "CD Projekt Red",
+   "publisher": "CD Projekt",
+   "genero": "RPG",
+   "porte": "AAA",
+   "confirmada": false,
+   "fonte": [
+    "Game Informer",
+    "https://gameinformer.com/preview/2026/12/16/zooming-in-on-ciri-and-lady-gaga"
+   ],
+   "acompanhado": true,
+   "atualizado": "2026-12-16",
+   "plataformas": [
+    "PS5",
+    "Xbox Series",
+    "PC"
+   ]
   },
   "ace-attorney-next-chapter": {
    "nome": "Ace Attorney: Next Chapter",
@@ -2360,35 +2601,6 @@
     "https://www.pcgamer.com/gaming-industry/live/news/the-game-awards-2026-live-coverage/"
    ],
    "atualizado": "2026-12-11"
-  },
-  "the-witcher-4": {
-   "nome": "The Witcher 4",
-   "data": "",
-   "historico": [
-    {
-     "em": "2026-12-15",
-     "de": "2028",
-     "para": ""
-    }
-   ],
-   "visto_em": "2026-12-11",
-   "tipo": "jogo",
-   "estudio": "CD Projekt Red",
-   "publisher": "CD Projekt",
-   "genero": "RPG",
-   "porte": "AAA",
-   "confirmada": false,
-   "fonte": [
-    "Eurogamer",
-    "https://www.eurogamer.net/geralt-of-rivia-the-witcher-4-not-playable"
-   ],
-   "acompanhado": true,
-   "atualizado": "2026-12-15",
-   "plataformas": [
-    "PS5",
-    "Xbox Series X/S",
-    "PC"
-   ]
   },
   "total-war-warhammer-40-000": {
    "nome": "Total War: Warhammer 40,000",
