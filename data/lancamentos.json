@@ -440,6 +440,19 @@
    ],
    "atualizado": "2026-12-15"
   },
+  "kousai-toshi": {
+   "nome": "Kousai Toshi",
+   "data": "2026-12-21",
+   "historico": [],
+   "visto_em": "2026-12-17",
+   "tipo": "jogo",
+   "plataformas": [
+    "PC"
+   ],
+   "genero": "aventura",
+   "confirmada": false,
+   "atualizado": "2026-12-17"
+  },
   "wuthering-waves-4-0": {
    "nome": "Wuthering Waves 4.0",
    "data": "2026-12-22",
@@ -512,6 +525,17 @@
     "https://www.gematsu.com/2026/12/vivid-world-coming-to-switch-2-and-switch-on-december-24-in-japan-and-asia-december-28-in-the-west"
    ],
    "atualizado": "2026-12-12"
+  },
+  "blackfrost-the-long-dark-2": {
+   "nome": "BLACKFROST: The Long Dark 2",
+   "data": "2027",
+   "historico": [],
+   "visto_em": "2026-12-17",
+   "tipo": "jogo",
+   "estudio": "Hinterland Studio",
+   "genero": "sobrevivência",
+   "confirmada": false,
+   "atualizado": "2026-12-17"
   },
   "crazy-taxi-remake": {
    "nome": "Crazy Taxi (remake)",
@@ -800,6 +824,22 @@
    ],
    "atualizado": "2026-12-12"
   },
+  "the-legend-of-heroes-trails-beyond-the-horizon-ii": {
+   "nome": "The Legend of Heroes: Trails beyond the Horizon II",
+   "data": "2027",
+   "historico": [],
+   "visto_em": "2026-12-17",
+   "tipo": "jogo",
+   "plataformas": [
+    "PS5",
+    "Switch 2",
+    "PC"
+   ],
+   "estudio": "Nihon Falcom",
+   "genero": "RPG",
+   "confirmada": false,
+   "atualizado": "2026-12-17"
+  },
   "the-witcher-3-songs-of-the-past": {
    "nome": "The Witcher 3: Songs of the Past",
    "data": "2027",
@@ -1075,14 +1115,14 @@
     "PC"
    ],
    "estudio": "Gino Inc.",
-   "genero": "roguelite",
+   "genero": "roguelike",
    "porte": "indie",
    "confirmada": false,
    "fonte": [
     "Gematsu",
     "https://www.gematsu.com/2026/12/bless-you-again-launches-january-26-2027"
    ],
-   "atualizado": "2026-12-16"
+   "atualizado": "2026-12-17"
   },
   "street-fighter-6-tifa": {
    "nome": "Street Fighter 6: Tifa",
@@ -1531,6 +1571,17 @@
    ],
    "atualizado": "2026-12-13"
   },
+  "marathon-starter-edition-e-atualizacao-evolved": {
+   "nome": "Marathon: Starter Edition e atualização Evolved",
+   "data": "2027-03",
+   "historico": [],
+   "visto_em": "2026-12-17",
+   "tipo": "atualizacao",
+   "estudio": "Bungie",
+   "genero": "tiro",
+   "confirmada": false,
+   "atualizado": "2026-12-17"
+  },
   "resident-evil-requiem-echoes-of-spencer": {
    "nome": "Resident Evil Requiem: Echoes of Spencer",
    "data": "2027-03",
@@ -1730,6 +1781,23 @@
    ],
    "atualizado": "2026-12-12"
   },
+  "gungrave-g-o-r-e-blood-heat": {
+   "nome": "Gungrave G.O.R.E: Blood Heat",
+   "data": "2027-03-25",
+   "historico": [],
+   "visto_em": "2026-12-17",
+   "tipo": "jogo",
+   "plataformas": [
+    "PS5",
+    "Xbox Series",
+    "PC"
+   ],
+   "estudio": "Studio IGGYMOB",
+   "publisher": "Sega (Japão e Ásia)",
+   "genero": "tiro",
+   "confirmada": false,
+   "atualizado": "2026-12-17"
+  },
   "suikoden-star-leap-versao-global": {
    "nome": "Suikoden Star Leap (versão global)",
    "data": "2027-03-31",
@@ -1878,6 +1946,28 @@
    ],
    "atualizado": "2026-12-10"
   },
+  "mega-man-dual-override": {
+   "nome": "Mega Man: Dual Override",
+   "data": "2027-04-23",
+   "historico": [],
+   "visto_em": "2026-12-17",
+   "tipo": "jogo",
+   "plataformas": [
+    "PS5",
+    "PS4",
+    "Xbox Series X|S",
+    "Switch",
+    "Switch 2"
+   ],
+   "publisher": "Capcom",
+   "genero": "ação",
+   "confirmada": true,
+   "fonte": [
+    "PlayStation Blog",
+    "https://blog.playstation.com"
+   ],
+   "atualizado": "2026-12-17"
+  },
   "injustice-3": {
    "nome": "Injustice 3",
    "data": "2027-04-27",
@@ -2022,13 +2112,13 @@
    ],
    "estudio": "Cloud Imperium Games",
    "publisher": "Roberts Space Industries",
-   "genero": "ficção científica",
+   "genero": "ação espacial",
    "confirmada": false,
    "fonte": [
     "Gematsu",
     "https://www.gematsu.com/2026/12/squadron-42-launches-june-30-2027"
    ],
-   "atualizado": "2026-12-16"
+   "atualizado": "2026-12-17"
   },
   "corpse-party-ii-darkness-distortion": {
    "nome": "Corpse Party II: Darkness Distortion",
@@ -2286,7 +2376,7 @@
     "https://gameinformer.com/preview/2026/12/16/zooming-in-on-ciri-and-lady-gaga"
    ],
    "acompanhado": true,
-   "atualizado": "2026-12-16",
+   "atualizado": "2026-12-17",
    "plataformas": [
     "PS5",
     "Xbox Series",
@@ -2587,6 +2677,28 @@
    ],
    "atualizado": "2026-12-14",
    "confirmada": false
+  },
+  "the-legend-of-heroes-trails-from-zero-remake": {
+   "nome": "The Legend of Heroes: Trails from Zero (remake)",
+   "data": "",
+   "historico": [],
+   "visto_em": "2026-12-17",
+   "tipo": "jogo",
+   "estudio": "Nihon Falcom",
+   "genero": "RPG",
+   "confirmada": false,
+   "atualizado": "2026-12-17"
+  },
+  "the-legend-of-heroes-trails-in-the-sky-the-3rd-remake": {
+   "nome": "The Legend of Heroes: Trails in the Sky the 3rd (remake)",
+   "data": "",
+   "historico": [],
+   "visto_em": "2026-12-17",
+   "tipo": "jogo",
+   "estudio": "Nihon Falcom",
+   "genero": "RPG",
+   "confirmada": false,
+   "atualizado": "2026-12-17"
   },
   "the-lord-of-the-rings-legolas": {
    "nome": "The Lord of the Rings: Legolas",
