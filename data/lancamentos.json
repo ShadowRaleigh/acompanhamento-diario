@@ -453,6 +453,20 @@
    "confirmada": false,
    "atualizado": "2026-12-17"
   },
+  "nintendo-direct-the-legend-of-zelda-filme": {
+   "nome": "Nintendo Direct: The Legend of Zelda (filme)",
+   "data": "2026-12-22",
+   "historico": [],
+   "visto_em": "2026-12-18",
+   "tipo": "evento",
+   "publisher": "Nintendo",
+   "confirmada": true,
+   "fonte": [
+    "IGN",
+    "https://www.ign.com/articles/nintendo-announces-legend-of-zelda-movie-direct-with-a-first-look-at-the-live-action-hyrule"
+   ],
+   "atualizado": "2026-12-18"
+  },
   "wuthering-waves-4-0": {
    "nome": "Wuthering Waves 4.0",
    "data": "2026-12-22",
@@ -653,14 +667,14 @@
    "visto_em": "2026-12-11",
    "tipo": "jogo",
    "estudio": "Ghost Story Games",
-   "genero": "tiro",
+   "genero": "RPG/tiro",
    "porte": "AA",
    "confirmada": true,
    "fonte": [
-    "Xbox Wire",
-    "https://news.xbox.com/"
+    "IGN",
+    "https://www.ign.com/articles/judas-director-ken-levine-on-ai-in-game-development-it-has-no-fcking-idea-what-fun-is"
    ],
-   "atualizado": "2026-12-15",
+   "atualizado": "2026-12-18",
    "plataformas": [
     "Xbox Series X|S"
    ]
@@ -1506,6 +1520,22 @@
    ],
    "acompanhado": true,
    "atualizado": "2026-12-16"
+  },
+  "wow-forever-ruleset-hardcore": {
+   "nome": "WoW: Forever, ruleset Hardcore",
+   "data": "2027-02-04",
+   "historico": [],
+   "visto_em": "2026-12-18",
+   "tipo": "atualizacao",
+   "estudio": "Blizzard",
+   "publisher": "Blizzard",
+   "genero": "RPG",
+   "confirmada": true,
+   "fonte": [
+    "Blizzard",
+    "https://news.blizzard.com/en-us/article/24319213/wow-forever-hardcore-ruleset-midnight-season-2-eclipse-update-and-more-in-wow-weekly"
+   ],
+   "atualizado": "2026-12-18"
   },
   "rideshare-stimulator": {
    "nome": "Rideshare Stimulator",
@@ -2761,6 +2791,20 @@
    "acompanhado": true,
    "atualizado": "2026-12-09"
   },
+  "falling-frontier": {
+   "nome": "Falling Frontier",
+   "data": "",
+   "historico": [],
+   "visto_em": "2026-12-18",
+   "estudio": "Stutter Fox",
+   "publisher": "Hooded Horse",
+   "genero": "estratégia",
+   "fonte": [
+    "Rock Paper Shotgun",
+    "https://www.rockpapershotgun.com/hooded-horse-release-new-trailer-for-long-awaited-space-rts-falling-frontier-with-the-devs-now-working-on-a-demo-after-a-very-productive-2026"
+   ],
+   "atualizado": "2026-12-18"
+  },
   "for-the-stars": {
    "nome": "For the Stars",
    "data": "",
@@ -2847,6 +2891,21 @@
     "https://www.nintendolife.com/news/2026/12/koei-tecmo-announces-romance-of-the-three-kingdoms-xv"
    ],
    "atualizado": "2026-12-13"
+  },
+  "sequencia-de-007-first-light": {
+   "nome": "Sequência de 007 First Light",
+   "data": "",
+   "historico": [],
+   "visto_em": "2026-12-18",
+   "estudio": "IO Interactive",
+   "publisher": "Amazon MGM Studios",
+   "genero": "ação-aventura",
+   "confirmada": false,
+   "fonte": [
+    "Game Informer",
+    "https://gameinformer.com/2026/12/18/007-first-light-is-officially-getting-a-sequel-from-io-interactive"
+   ],
+   "atualizado": "2026-12-18"
   },
   "star-wars-knights-of-the-old-republic-remake": {
    "nome": "Star Wars: Knights of the Old Republic Remake",
@@ -2961,8 +3020,8 @@
    "porte": "AAA",
    "confirmada": false,
    "fonte": [
-    "IGN",
-    "https://www.ign.com/articles/inspired-by-red-dead-redemption-2-the-witcher-4-side-content"
+    "PC Gamer",
+    "https://www.pcgamer.com/games/the-witcher/cd-projekt-will-introduce-whole-new-monsters-in-the-witcher-4-and-is-redesigning-the-old-ones-weve-made-the-entire-beauty-pass-over-them"
    ],
    "acompanhado": true,
    "atualizado": "2026-12-18",
