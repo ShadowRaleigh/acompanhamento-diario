@@ -526,6 +526,14 @@
    ],
    "atualizado": "2026-12-12"
   },
+  "blackfrost": {
+   "nome": "BLACKFROST",
+   "data": "2027",
+   "historico": [],
+   "visto_em": "2026-12-18",
+   "tipo": "jogo",
+   "atualizado": "2026-12-18"
+  },
   "blackfrost-the-long-dark-2": {
    "nome": "BLACKFROST: The Long Dark 2",
    "data": "2027",
@@ -580,6 +588,26 @@
    ],
    "acompanhado": true,
    "atualizado": "2026-12-11"
+  },
+  "dave-the-diver-kit-de-mods": {
+   "nome": "Dave the Diver: kit de mods",
+   "data": "2027",
+   "historico": [],
+   "visto_em": "2026-12-18",
+   "tipo": "atualizacao",
+   "porte": "indie",
+   "atualizado": "2026-12-18"
+  },
+  "dispatch-versao-sem-censura-switch": {
+   "nome": "Dispatch (versão sem censura, Switch)",
+   "data": "2027",
+   "historico": [],
+   "visto_em": "2026-12-18",
+   "tipo": "jogo",
+   "plataformas": [
+    "Switch"
+   ],
+   "atualizado": "2026-12-18"
   },
   "dragon-quest-rpg-the-cursed-tree-and-the-chosen-isle": {
    "nome": "Dragon Quest RPG: The Cursed Tree and the Chosen Isle",
@@ -875,6 +903,15 @@
    ],
    "acompanhado": true,
    "atualizado": "2026-12-15"
+  },
+  "vampire-survivors-final-update": {
+   "nome": "Vampire Survivors: Final Update",
+   "data": "2027",
+   "historico": [],
+   "visto_em": "2026-12-18",
+   "tipo": "atualizacao",
+   "porte": "indie",
+   "atualizado": "2026-12-18"
   },
   "vindictus-defying-fate": {
    "nome": "Vindictus: Defying Fate",
@@ -1519,7 +1556,8 @@
     "Gematsu",
     "https://www.gematsu.com/2026/12/company-of-heroes-definitive-edition-launches-february-11-2027"
    ],
-   "atualizado": "2026-12-17"
+   "atualizado": "2026-12-18",
+   "tipo": "jogo"
   },
   "tomb-raider-legacy-of-atlantis": {
    "nome": "Tomb Raider: Legacy of Atlantis",
@@ -1583,6 +1621,16 @@
     "https://www.gematsu.com/2026/12/wheelmates-for-ps5-xbox-series-launches-february-17-2027-alongside-dlc-the-attic-trials"
    ],
    "atualizado": "2026-12-15"
+  },
+  "persona-4-revival": {
+   "nome": "Persona 4 Revival",
+   "data": "2027-02-18",
+   "historico": [],
+   "visto_em": "2026-12-18",
+   "tipo": "jogo",
+   "genero": "RPG",
+   "porte": "AAA",
+   "atualizado": "2026-12-18"
   },
   "whisk": {
    "nome": "Whisk",
@@ -2129,14 +2177,14 @@
    "visto_em": "2026-12-11",
    "tipo": "jogo",
    "publisher": "Warner Bros. Games",
-   "genero": "luta",
+   "genero": "Luta",
    "porte": "AAA",
    "confirmada": false,
    "fonte": [
     "IGN",
     "https://www.ign.com/articles/injustice-3-where-to-buy"
    ],
-   "atualizado": "2026-12-14",
+   "atualizado": "2026-12-18",
    "plataformas": [
     "PS5",
     "Switch 2",
@@ -2189,6 +2237,19 @@
     "https://www.pcgamer.com/gaming-industry/live/news/the-game-awards-2026-live-coverage/"
    ],
    "atualizado": "2026-12-11"
+  },
+  "persona-4-revival-switch-2": {
+   "nome": "Persona 4 Revival (Switch 2)",
+   "data": "2027-05-20",
+   "historico": [],
+   "visto_em": "2026-12-18",
+   "tipo": "jogo",
+   "plataformas": [
+    "Switch 2"
+   ],
+   "genero": "RPG",
+   "porte": "AAA",
+   "atualizado": "2026-12-18"
   },
   "back-4-blood-2": {
    "nome": "Back 4 Blood 2",
@@ -2713,6 +2774,14 @@
    ],
    "atualizado": "2026-12-11"
   },
+  "guild-wars-3": {
+   "nome": "Guild Wars 3",
+   "data": "",
+   "historico": [],
+   "visto_em": "2026-12-18",
+   "tipo": "jogo",
+   "atualizado": "2026-12-18"
+  },
   "hitman-elusive-target-giancarlo-esposito": {
    "nome": "Hitman: Elusive Target (Giancarlo Esposito)",
    "data": "",
@@ -2896,7 +2965,7 @@
     "https://www.ign.com/articles/inspired-by-red-dead-redemption-2-the-witcher-4-side-content"
    ],
    "acompanhado": true,
-   "atualizado": "2026-12-17",
+   "atualizado": "2026-12-18",
    "plataformas": [
     "PS5",
     "Xbox Series",
