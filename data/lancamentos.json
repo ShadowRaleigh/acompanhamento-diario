@@ -1,5 +1,20 @@
 {
  "jogos": {
+  "torpedia": {
+   "nome": "Torpedia",
+   "data": "2026-12",
+   "historico": [],
+   "visto_em": "2026-12-19",
+   "tipo": "jogo",
+   "estudio": "RocketWerkz",
+   "genero": "gestão de submarino",
+   "confirmada": false,
+   "fonte": [
+    "PC Gamer",
+    "https://www.pcgamer.com/games/survival-crafting/dean-hall-has-a-new-submarine-management-game-out-and-a-new-games-platform-to-launch-it-on"
+   ],
+   "atualizado": "2026-12-19"
+  },
   "warframe-tau-update-45": {
    "nome": "Warframe: Tau (Update 45)",
    "data": "2026-12",
@@ -424,6 +439,21 @@
     "https://www.gematsu.com"
    ],
    "atualizado": "2026-12-16"
+  },
+  "vampire-party": {
+   "nome": "Vampire Party",
+   "data": "2026-12-18",
+   "historico": [],
+   "visto_em": "2026-12-19",
+   "tipo": "jogo",
+   "estudio": "poncle",
+   "genero": "jogo de festa",
+   "confirmada": false,
+   "fonte": [
+    "PC Gamer",
+    "https://www.pcgamer.com/games/vampire-survivors-dev-surprise-launches-a-party-game-where-you-throw-rocks-as-each-other-and-its-free-until-sunday"
+   ],
+   "atualizado": "2026-12-19"
   },
   "cast-n-chill": {
    "nome": "Cast n Chill",
@@ -2114,14 +2144,11 @@
    "porte": "AAA",
    "confirmada": false,
    "fonte": [
-    "Eurogamer",
-    "https://www.eurogamer.net/final-fantasy-7-revelation-specs-250gb-or-more-ssd-gta-6"
+    "Nintendo Life",
+    "https://www.nintendolife.com/news/2026/12/final-fantasy-40th-anniversary-uniqlo-range-officially-announced"
    ],
-   "atualizado": "2026-12-15",
+   "atualizado": "2026-12-19",
    "plataformas": [
-    "PS5",
-    "Xbox Series",
-    "PC",
     "Switch 2"
    ]
   },
@@ -2817,6 +2844,25 @@
     "https://www.pcgamer.com/gaming-industry/live/news/the-game-awards-2026-live-coverage/"
    ],
    "atualizado": "2026-12-11"
+  },
+  "grand-theft-auto-vi-pc": {
+   "nome": "Grand Theft Auto VI (PC)",
+   "data": "",
+   "historico": [],
+   "visto_em": "2026-12-19",
+   "tipo": "jogo",
+   "plataformas": [
+    "PC"
+   ],
+   "estudio": "Rockstar Games",
+   "publisher": "Take-Two",
+   "confirmada": false,
+   "fonte": [
+    "CNBC",
+    "https://www.cnbc.com/2026/12/19/gta-6-ai-pc-builds.html"
+   ],
+   "acompanhado": true,
+   "atualizado": "2026-12-19"
   },
   "guild-wars-3": {
    "nome": "Guild Wars 3",

@@ -3008,6 +3008,27 @@
       ]
      ],
      "ed": "noite"
+    },
+    {
+     "t": "Trigger.dev torna o Firecracker determinístico para achar bugs de tempo e aleatoriedade",
+     "peso": 2,
+     "sub": "software",
+     "fio": "firecracker-deterministico",
+     "pub": "2026-12-16",
+     "s": "A empresa usa um relógio virtual e uma semente única para repetir execuções idênticas de microVMs.",
+     "d": [
+      "O objetivo é reproduzir falhas que aparecem uma vez em milhares de execuções."
+     ],
+     "gap": "Texto da própria empresa; custo de desempenho não lido.",
+     "flag": "fonte única",
+     "src": [
+      [
+       "Hacker News",
+       "https://trigger.dev/blog/deterministic-firecracker-vms"
+      ]
+     ],
+     "ed": "manha",
+     "add": "2026-12-19"
     }
    ],
    "more": {
