@@ -697,17 +697,19 @@
    "visto_em": "2026-12-11",
    "tipo": "jogo",
    "estudio": "Ghost Story Games",
-   "genero": "RPG/tiro",
+   "genero": "tiro",
    "porte": "AA",
    "confirmada": true,
    "fonte": [
     "IGN",
-    "https://www.ign.com/articles/judas-director-ken-levine-on-ai-in-game-development-it-has-no-fcking-idea-what-fun-is"
+    "https://www.ign.com/articles/bioshock-creator-ken-levine-not-involved-with-remake-you-cant-really-be-involved-at-a-half-an-hour-level"
    ],
-   "atualizado": "2026-12-18",
+   "atualizado": "2026-12-19",
    "plataformas": [
     "Xbox Series X|S"
-   ]
+   ],
+   "publisher": "Take-Two",
+   "acompanhado": true
   },
   "lost-order": {
    "nome": "Lost Order",
@@ -717,10 +719,12 @@
    "tipo": "jogo",
    "confirmada": false,
    "fonte": [
-    "PC Gamer",
-    "https://www.pcgamer.com/gaming-industry/live/news/the-game-awards-2026-live-coverage/"
+    "IGN",
+    "https://www.ign.com/articles/final-fantasys-matsuno-yoshida-cygames-okada-lost-order-interview"
    ],
-   "atualizado": "2026-12-11"
+   "atualizado": "2026-12-19",
+   "estudio": "Cygames",
+   "genero": "RPG"
   },
   "lufona-lior-s-nocturne": {
    "nome": "Lufona: Lior's Nocturne",
@@ -769,6 +773,25 @@
     "https://www.pcgamer.com/gaming-industry/live/news/the-game-awards-2026-live-coverage/"
    ],
    "atualizado": "2026-12-11"
+  },
+  "myriasands": {
+   "nome": "MyriaSands",
+   "data": "2027",
+   "historico": [],
+   "visto_em": "2026-12-19",
+   "plataformas": [
+    "PC",
+    "iOS",
+    "Android"
+   ],
+   "estudio": "NYOTA GAMES",
+   "genero": "roguelike",
+   "porte": "indie",
+   "fonte": [
+    "Automaton",
+    "https://automaton-media.com/en/news/anime-style-roguelike-deckbuilder-rpg-myriasands-opens-closed-beta-test-registrations-full-launch-coming-in-2027"
+   ],
+   "atualizado": "2026-12-19"
   },
   "nakwon-last-paradise": {
    "nome": "Nakwon: Last Paradise",
@@ -835,7 +858,7 @@
    ],
    "visto_em": "2026-12-09",
    "porte": "AAA",
-   "atualizado": "2026-12-12",
+   "atualizado": "2026-12-19",
    "tipo": "jogo",
    "plataformas": [
     "PS5",
@@ -848,8 +871,8 @@
    "genero": "terror",
    "confirmada": false,
    "fonte": [
-    "Automaton",
-    "https://automaton-media.com/en/news/resident-evil-veronica-gets-autumn-2027-release-window-new-trailer-showcases-gameplay"
+    "IGN",
+    "https://www.ign.com/articles/resident-evil-veronica-is-capcoms-chance-to-turn-a-flawed-favorite-into-one-of-2027s-best-games"
    ]
   },
   "salt-and-sacrilege": {
@@ -1327,12 +1350,12 @@
    "porte": "AAA",
    "confirmada": false,
    "fonte": [
-    "Push Square",
-    "https://www.pushsquare.com/news/2026/12/until-dawn-2-has-gone-gold-meaning-its-ready-for-prime-time-on-ps5-next-month"
+    "IGN",
+    "https://www.ign.com/articles/until-dawn-2-first-impressions-of-sonys-choice-driven-horror-game-sequel-ign-preview"
    ],
-   "atualizado": "2026-12-17",
+   "atualizado": "2026-12-19",
    "estudio": "Firesprite",
-   "publisher": "PlayStation Studios"
+   "publisher": "Sony"
   },
   "witchbrook": {
    "nome": "Witchbrook",
@@ -1710,6 +1733,24 @@
     "https://www.gematsu.com/2026/12/co-op-platformer-whisk-launches-february-18-2027-for-ps5-xbox-series-switch-2-ps4-xbox-one-switch-and-pc"
    ],
    "atualizado": "2026-12-15"
+  },
+  "myriasands-beta-fechada-manuscript": {
+   "nome": "MyriaSands: beta fechada Manuscript",
+   "data": "2027-02-19",
+   "historico": [],
+   "visto_em": "2026-12-19",
+   "tipo": "evento",
+   "plataformas": [
+    "PC",
+    "iOS",
+    "Android"
+   ],
+   "estudio": "NYOTA GAMES",
+   "fonte": [
+    "Automaton",
+    "https://automaton-media.com/en/news/anime-style-roguelike-deckbuilder-rpg-myriasands-opens-closed-beta-test-registrations-full-launch-coming-in-2027"
+   ],
+   "atualizado": "2026-12-19"
   },
   "discovery-days-games-week": {
    "nome": "Discovery Days Games Week",
@@ -2286,14 +2327,14 @@
    ],
    "estudio": "Santa Monica Studio",
    "publisher": "Sony",
-   "genero": "Ação",
+   "genero": "ação",
    "porte": "AAA",
    "confirmada": false,
    "fonte": [
-    "PC Gamer",
-    "https://www.pcgamer.com/gaming-industry/live/news/the-game-awards-2026-live-coverage/"
+    "Push Square",
+    "https://www.pushsquare.com/news/2026/12/ps5s-most-pre-ordered-2027-games-puts-god-of-war-laufey-on-top"
    ],
-   "atualizado": "2026-12-11"
+   "atualizado": "2026-12-19"
   },
   "persona-4-revival-switch-2": {
    "nome": "Persona 4 Revival (Switch 2)",
@@ -2558,17 +2599,22 @@
    "historico": [],
    "visto_em": "2026-12-11",
    "tipo": "jogo",
-   "estudio": "Certain Affinity e Lightkeeper",
+   "estudio": "Certain Affinity",
    "publisher": "2K",
-   "genero": "tiro em primeira pessoa",
+   "genero": "tiro",
    "porte": "AAA",
    "confirmada": false,
    "fonte": [
-    "80 Level",
-    "https://80.lv/articles/bioshock-remake-will-expand-rapture-modernize-combat-more"
+    "Eurogamer",
+    "https://www.eurogamer.net/bioshock-remake-1-million-wishlists"
    ],
-   "atualizado": "2026-12-14",
-   "acompanhado": true
+   "atualizado": "2026-12-19",
+   "acompanhado": true,
+   "plataformas": [
+    "Xbox Series X/S",
+    "PS5",
+    "PC"
+   ]
   },
   "dead-rising-wreckoning": {
    "nome": "Dead Rising: Wreckoning",
@@ -2755,10 +2801,10 @@
    "genero": "tiro",
    "confirmada": false,
    "fonte": [
-    "80 Level",
-    "https://80.lv/articles/bioshock-remake-will-expand-rapture-modernize-combat-more"
+    "Eurogamer",
+    "https://www.eurogamer.net/bioshock-remake-1-million-wishlists"
    ],
-   "atualizado": "2026-12-14",
+   "atualizado": "2026-12-19",
    "estudio": "Lightkeeper",
    "porte": "AAA",
    "acompanhado": true
@@ -2870,7 +2916,12 @@
    "historico": [],
    "visto_em": "2026-12-18",
    "tipo": "jogo",
-   "atualizado": "2026-12-18"
+   "atualizado": "2026-12-19",
+   "genero": "RPG",
+   "fonte": [
+    "PC Gamer",
+    "https://www.pcgamer.com/games/mmo/guild-wars-3-reveals-final-playable-race-glowing-elves-with-a-sorrowful-history-that-ended-well-before-the-age-of-guild-wars-1-and-2"
+   ]
   },
   "hitman-elusive-target-giancarlo-esposito": {
    "nome": "Hitman: Elusive Target (Giancarlo Esposito)",
@@ -2923,6 +2974,22 @@
     "https://www.pcgamer.com/gaming-industry/live/news/the-game-awards-2026-live-coverage/"
    ],
    "atualizado": "2026-12-11"
+  },
+  "raft-the-deep": {
+   "nome": "Raft: The Deep",
+   "data": "",
+   "historico": [],
+   "visto_em": "2026-12-19",
+   "tipo": "atualizacao",
+   "plataformas": [
+    "PC"
+   ],
+   "estudio": "Redbeet Interactive",
+   "fonte": [
+    "PC Gamer",
+    "https://www.pcgamer.com/games/survival-crafting/four-years-since-it-left-early-access-popular-survival-sim-raft-is-getting-its-first-expansion"
+   ],
+   "atualizado": "2026-12-19"
   },
   "romance-of-the-three-kingdoms-xv": {
    "nome": "Romance of the Three Kingdoms XV",
