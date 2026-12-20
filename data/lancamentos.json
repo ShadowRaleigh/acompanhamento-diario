@@ -2031,6 +2031,38 @@
    ],
    "atualizado": "2026-12-11"
   },
+  "the-duskbloods": {
+   "nome": "The Duskbloods",
+   "data": "2027-03-18",
+   "historico": [
+    {
+     "em": "2026-12-17",
+     "de": "2027-03-18",
+     "para": ""
+    },
+    {
+     "em": "2026-12-20",
+     "de": "",
+     "para": "2027-03-18"
+    }
+   ],
+   "visto_em": "2026-12-11",
+   "tipo": "jogo",
+   "plataformas": [
+    "Switch 2"
+   ],
+   "estudio": "FromSoftware",
+   "publisher": "Nintendo",
+   "genero": "RPG",
+   "porte": "AAA",
+   "confirmada": true,
+   "fonte": [
+    "Nintendo Life",
+    "https://www.nintendolife.com/news/2026/12/gallery-heres-another-look-at-the-duskbloods-limited-edition-switch-2"
+   ],
+   "acompanhado": true,
+   "atualizado": "2026-12-20"
+  },
   "wandering-sword": {
    "nome": "Wandering Sword",
    "data": "2027-03-18",
@@ -3041,33 +3073,6 @@
    ],
    "atualizado": "2026-12-14",
    "confirmada": false
-  },
-  "the-duskbloods": {
-   "nome": "The Duskbloods",
-   "data": "",
-   "historico": [
-    {
-     "em": "2026-12-17",
-     "de": "2027-03-18",
-     "para": ""
-    }
-   ],
-   "visto_em": "2026-12-11",
-   "tipo": "jogo",
-   "plataformas": [
-    "Switch 2"
-   ],
-   "estudio": "FromSoftware",
-   "publisher": "Nintendo",
-   "genero": "RPG",
-   "porte": "AAA",
-   "confirmada": true,
-   "fonte": [
-    "IGN",
-    "https://www.ign.com/articles/the-duskbloods-will-be-fortnite-for-goths-and-deep-sea-divers"
-   ],
-   "acompanhado": true,
-   "atualizado": "2026-12-17"
   },
   "the-legend-of-heroes-trails-from-zero-remake": {
    "nome": "The Legend of Heroes: Trails from Zero (remake)",

@@ -1298,6 +1298,27 @@
       ]
      ],
      "ed": "manha"
+    },
+    {
+     "t": "TypeScript 7.1 terá “Content Mappers”, um sistema de plugins na linguagem",
+     "peso": 2,
+     "sub": "software",
+     "fio": "typescript-7-1",
+     "pub": "2026-12-11",
+     "flag": "fonte única",
+     "s": "Segundo o ensaio de Colin McDonnell, a função permite importar arquivos .sql e .toml direto de um .ts, com tipos, sem hacks de servidor de linguagem.",
+     "d": [
+      "Os exemplos do texto importam consultas SQL com tipo e arquivos de configuração TOML como se fossem módulos."
+     ],
+     "gap": "É opinião de um autor de biblioteca; os textos não trazem a nota oficial do TypeScript.",
+     "src": [
+      [
+       "Colin McDonnell",
+       "https://colinhacks.com/essays/typescript-content-mappers"
+      ]
+     ],
+     "ed": "manha",
+     "add": "2026-12-20"
     }
    ],
    "more": {

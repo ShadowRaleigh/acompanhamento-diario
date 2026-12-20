@@ -1457,6 +1457,27 @@
       ]
      ],
      "ed": "noite"
+    },
+    {
+     "t": "Brasscom: Brasil perdeu US$ 5 bi em data centers e outros US$ 10 bi podem sair sem o Redata",
+     "peso": 2,
+     "fio": "redata",
+     "pub": "2026-12-18",
+     "s": "A associação diz que projetos foram para México, Chile e EUA e culpa o atraso na regulamentação do regime sancionado em 15/09/2026.",
+     "d": [
+      "O impasse está no uso de gás natural para a energia dos data centers: a lei exige fontes renováveis ou de baixa emissão.",
+      "O presidente da Brasscom, Affonso Nina, quer que a discussão do gás não trave o resto da regulamentação."
+     ],
+     "flag": "fonte única",
+     "gap": "Não li a resposta do governo.",
+     "src": [
+      [
+       "Poder360",
+       "https://www.poder360.com.br/poder-infra/brasil-perdeu-us-5-bi-em-investimentos-em-data-centers-diz-brasscom"
+      ]
+     ],
+     "ed": "manha",
+     "add": "2026-12-20"
     }
    ],
    "more": {
@@ -2461,6 +2482,12 @@
       "O espírito dos jogos FMV dos anos 90 vive na China (PC Gamer).",
       "https://www.pcgamer.com/games/adventure/the-spirit-of-90s-fmv-games-is-alive-and-well-in-china",
       "PC Gamer"
+     ],
+     [
+      "007 First Light vai ganhar uma sequência, confirmam IO Interactive e Amazon MGM",
+      "VGC; texto bloqueado (403), só manchete.",
+      "https://www.videogameschronicle.com/news/007-first-light-is-officially-getting-a-sequel",
+      "VGC"
      ]
     ]
    }
@@ -3491,6 +3518,12 @@
       "OpenAI mede supervisão humana em pesquisa de IA mediada por agentes.",
       "https://openai.com/index/human-oversight-of-ai-research",
       "OpenAI"
+     ],
+     [
+      "Réplicas reduziram pela metade o p99 de uma busca vetorial; fragmentos não",
+      "Blog; não lido por completo.",
+      "https://philipychen.com/writing/replicate-vs-shard",
+      "Hacker News"
      ]
     ]
    }
@@ -4319,6 +4352,28 @@
      "flag": "opinião do Fool",
      "gap": "Os links do e-mail não foram seguidos.",
      "ed": "noite"
+    },
+    {
+     "t": "Micron cai 6,2% na sexta, a maior queda entre os papéis da carteira acompanhados pelo coletor",
+     "peso": 2,
+     "sub": "portfolio",
+     "fio": "micron",
+     "pub": "2026-12-18",
+     "s": "A ação fechou a US$ 806,37 na sexta (18/12), segundo o coletor, que leu o preço às 08h37 de Brasília de 20/12; os textos lidos não explicam a queda.",
+     "d": [
+      "No mesmo dia, Nasdaq 100 (QQQ) subiu 1,57% e S&P 500 (SPY), 1,15%.",
+      "Rocket Lab subiu 5,6% e Tesla, 4,6%; Krystal caiu 3,0%, pelo mesmo preço de fechamento."
+     ],
+     "why": "Micron está na sua carteira.",
+     "gap": "Nenhum texto coletado traz o motivo da queda da Micron.",
+     "src": [
+      [
+       "Preços do coletor (SPY, QQQ, MU, RKLB, TSLA, KRYS)",
+       "https://github.com/ShadowRaleigh/acompanhamento-diario/tree/main/data/coletor/precos"
+      ]
+     ],
+     "ed": "manha",
+     "add": "2026-12-20"
     }
    ],
    "more": {
