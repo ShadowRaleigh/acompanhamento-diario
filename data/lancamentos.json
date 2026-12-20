@@ -424,6 +424,21 @@
    ],
    "atualizado": "2026-12-09"
   },
+  "firestorm-command-conquer-totem-arts": {
+   "nome": "Firestorm (Command & Conquer, Totem Arts)",
+   "data": "2026-12-18",
+   "historico": [],
+   "visto_em": "2026-12-20",
+   "tipo": "jogo",
+   "estudio": "Totem Arts",
+   "genero": "FPS/RTS",
+   "confirmada": false,
+   "fonte": [
+    "PC Gamer",
+    "https://www.pcgamer.com/games/fps/the-creators-of-command-and-conquer-renegade-x-just-released-a-free-follow-up-inspired-by-tiberian-sun-and-it-looks-spectacularly-ambitious"
+   ],
+   "atualizado": "2026-12-20"
+  },
   "iron-saga-vs-ps5": {
    "nome": "Iron Saga VS (PS5)",
    "data": "2026-12-18",
@@ -805,6 +820,20 @@
     "https://www.pcgamer.com/gaming-industry/live/news/the-game-awards-2026-live-coverage/"
    ],
    "atualizado": "2026-12-11"
+  },
+  "naruto-ninja-duel": {
+   "nome": "Naruto: Ninja Duel",
+   "data": "2027",
+   "historico": [],
+   "visto_em": "2026-12-20",
+   "estudio": "MoreFun Studios",
+   "genero": "luta",
+   "confirmada": false,
+   "fonte": [
+    "Gematsu",
+    "https://www.gematsu.com/2026/12/naruto-ninja-duel-launches-in-2027-worldwide"
+   ],
+   "atualizado": "2026-12-20"
   },
   "nte-v2-0": {
    "nome": "NTE v2.0",
@@ -2677,14 +2706,15 @@
     "PC"
    ],
    "estudio": "Pearl Abyss",
-   "genero": "ação e aventura",
+   "genero": "mundo aberto",
    "porte": "AAA",
    "confirmada": false,
    "fonte": [
-    "Gematsu",
-    "https://www.gematsu.com/2026/12/dokev-launches-in-2028-for-ps5-xbox-series-and-pc-gameplay-trailer"
+    "PC Gamer",
+    "https://www.pcgamer.com/games/adventure/the-pearl-abyss-game-that-looks-like-a-creature-collecting-gta-re-emerges-after-5-years-to-confirm-a-2028-release-window"
    ],
-   "atualizado": "2026-12-16"
+   "atualizado": "2026-12-20",
+   "publisher": "Pearl Abyss"
   },
   "it-takes-another-two": {
    "nome": "It Takes Another Two",
@@ -2976,6 +3006,23 @@
    "historico": [],
    "visto_em": "2026-12-09",
    "atualizado": "2026-12-09"
+  },
+  "moonblade-the-goddess-of-the-abyss": {
+   "nome": "Moonblade: The Goddess of the Abyss",
+   "data": "",
+   "historico": [],
+   "visto_em": "2026-12-20",
+   "plataformas": [
+    "PC"
+   ],
+   "estudio": "alchymic",
+   "genero": "metroidvania 3D",
+   "confirmada": false,
+   "fonte": [
+    "Gematsu",
+    "https://www.gematsu.com/2026/12/3d-metroidvania-moonblade-the-goddess-of-the-abyss-announced-for-pc"
+   ],
+   "atualizado": "2026-12-20"
   },
   "persona-6": {
    "nome": "Persona 6",
