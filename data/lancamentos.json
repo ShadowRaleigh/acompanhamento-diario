@@ -1052,39 +1052,6 @@
    "publisher": "Void Interactive",
    "genero": "tiro tático"
   },
-  "ananta": {
-   "nome": "Ananta",
-   "data": "2027-01",
-   "historico": [
-    {
-     "em": "2026-12-13",
-     "de": "2027-01-15",
-     "para": "2027-T1"
-    },
-    {
-     "em": "2026-12-13",
-     "de": "2027-T1",
-     "para": "2027-01-15"
-    },
-    {
-     "em": "2026-12-21",
-     "de": "2027-01-15",
-     "para": "2027-01"
-    }
-   ],
-   "visto_em": "2026-12-09",
-   "plataformas": [
-    "PS5"
-   ],
-   "confirmada": false,
-   "fonte": [
-    "Eurogamer",
-    "https://www.eurogamer.net/playstation-ps5-2027-most-pre-ordered-games-xbox"
-   ],
-   "atualizado": "2026-12-21",
-   "tipo": "jogo",
-   "genero": "mundo aberto"
-  },
   "stranger-than-heaven": {
    "nome": "Stranger Than Heaven",
    "data": "2027-01",
@@ -1152,6 +1119,44 @@
     "https://www.gematsu.com/2026/12/maximum-thunderness-launches-january-12-2027"
    ],
    "atualizado": "2026-12-09"
+  },
+  "ananta": {
+   "nome": "Ananta",
+   "data": "2027-01-15",
+   "historico": [
+    {
+     "em": "2026-12-13",
+     "de": "2027-01-15",
+     "para": "2027-T1"
+    },
+    {
+     "em": "2026-12-13",
+     "de": "2027-T1",
+     "para": "2027-01-15"
+    },
+    {
+     "em": "2026-12-21",
+     "de": "2027-01-15",
+     "para": "2027-01"
+    },
+    {
+     "em": "2026-12-21",
+     "de": "2027-01",
+     "para": "2027-01-15"
+    }
+   ],
+   "visto_em": "2026-12-09",
+   "plataformas": [
+    "PS5"
+   ],
+   "confirmada": false,
+   "fonte": [
+    "Eurogamer",
+    "https://www.eurogamer.net/playstation-ps5-2027-most-pre-ordered-games-xbox"
+   ],
+   "atualizado": "2026-12-21",
+   "tipo": "jogo",
+   "genero": "mundo aberto"
   },
   "stranger-than-heaven-demo-do-prologo-pc": {
    "nome": "Stranger Than Heaven: demo do prólogo (PC)",
