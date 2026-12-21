@@ -1052,6 +1052,39 @@
    "publisher": "Void Interactive",
    "genero": "tiro tático"
   },
+  "ananta": {
+   "nome": "Ananta",
+   "data": "2027-01",
+   "historico": [
+    {
+     "em": "2026-12-13",
+     "de": "2027-01-15",
+     "para": "2027-T1"
+    },
+    {
+     "em": "2026-12-13",
+     "de": "2027-T1",
+     "para": "2027-01-15"
+    },
+    {
+     "em": "2026-12-21",
+     "de": "2027-01-15",
+     "para": "2027-01"
+    }
+   ],
+   "visto_em": "2026-12-09",
+   "plataformas": [
+    "PS5"
+   ],
+   "confirmada": false,
+   "fonte": [
+    "Eurogamer",
+    "https://www.eurogamer.net/playstation-ps5-2027-most-pre-ordered-games-xbox"
+   ],
+   "atualizado": "2026-12-21",
+   "tipo": "jogo",
+   "genero": "mundo aberto"
+  },
   "stranger-than-heaven": {
    "nome": "Stranger Than Heaven",
    "data": "2027-01",
@@ -1119,33 +1152,6 @@
     "https://www.gematsu.com/2026/12/maximum-thunderness-launches-january-12-2027"
    ],
    "atualizado": "2026-12-09"
-  },
-  "ananta": {
-   "nome": "Ananta",
-   "data": "2027-01-15",
-   "historico": [
-    {
-     "em": "2026-12-13",
-     "de": "2027-01-15",
-     "para": "2027-T1"
-    },
-    {
-     "em": "2026-12-13",
-     "de": "2027-T1",
-     "para": "2027-01-15"
-    }
-   ],
-   "visto_em": "2026-12-09",
-   "plataformas": [
-    "PS5"
-   ],
-   "confirmada": true,
-   "fonte": [
-    "Push Square",
-    "https://www.pushsquare.com/news/2026/12/ps5s-nte-adds-spider-man-traversal-before-ananta-teases-biggest-expansion-since-launch"
-   ],
-   "atualizado": "2026-12-13",
-   "tipo": "jogo"
   },
   "stranger-than-heaven-demo-do-prologo-pc": {
    "nome": "Stranger Than Heaven: demo do prólogo (PC)",
@@ -1943,6 +1949,19 @@
     "https://automaton-media.com/en/news/capcom-announces-resident-evil-requiem-echoes-of-spencer-a-brand-new-story-dlc"
    ],
    "atualizado": "2026-12-12"
+  },
+  "nitrate-games-indie-showcase": {
+   "nome": "Nitrate Games Indie Showcase",
+   "data": "2027-03-01",
+   "historico": [],
+   "visto_em": "2026-12-21",
+   "tipo": "evento",
+   "confirmada": false,
+   "fonte": [
+    "IGN",
+    "https://www.ign.com/articles/the-first-ever-nitrate-games-indie-showcase-to-debut-in-march-2027"
+   ],
+   "atualizado": "2026-12-21"
   },
   "the-granny-detective-society": {
    "nome": "The Granny Detective Society",
@@ -3157,6 +3176,24 @@
    ],
    "atualizado": "2026-12-21",
    "confirmada": false
+  },
+  "the-alters-switch-2": {
+   "nome": "The Alters (Switch 2)",
+   "data": "",
+   "historico": [],
+   "visto_em": "2026-12-21",
+   "tipo": "jogo",
+   "plataformas": [
+    "Switch 2"
+   ],
+   "estudio": "11 bit studios",
+   "publisher": "Silver Lining Interactive",
+   "confirmada": false,
+   "fonte": [
+    "Nintendo Life",
+    "https://www.nintendolife.com/news/2026/12/one-of-2025s-best-games-could-be-coming-to-switch-2"
+   ],
+   "atualizado": "2026-12-21"
   },
   "the-legend-of-heroes-trails-from-zero-remake": {
    "nome": "The Legend of Heroes: Trails from Zero (remake)",
