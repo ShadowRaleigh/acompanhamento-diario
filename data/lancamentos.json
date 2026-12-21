@@ -1,5 +1,18 @@
 {
  "jogos": {
+  "alundra-steam-kaeru-interactive": {
+   "nome": "Alundra (Steam, Kaeru Interactive)",
+   "data": "2026-12",
+   "historico": [],
+   "visto_em": "2026-12-21",
+   "tipo": "jogo",
+   "confirmada": false,
+   "fonte": [
+    "PC Gamer",
+    "https://www.pcgamer.com/software/ai/ps1-classics-show-up-on-steam-without-mention-of-their-original-creators-players-accuse-them-of-being-low-effort-vibe-coded-ports"
+   ],
+   "atualizado": "2026-12-21"
+  },
   "torpedia": {
    "nome": "Torpedia",
    "data": "2026-12",
@@ -1031,10 +1044,13 @@
    "tipo": "jogo",
    "confirmada": false,
    "fonte": [
-    "PC Gamer",
-    "https://www.pcgamer.com/gaming-industry/live/news/the-game-awards-2026-live-coverage/"
+    "GamesIndustry.biz",
+    "https://www.gamesindustry.biz/ready-or-not-dev-void-interactive-is-the-latest-indie-to-launch-a-publishing-label-starting-with-spinoff-warrants-a-ready-or-not-story"
    ],
-   "atualizado": "2026-12-11"
+   "atualizado": "2026-12-21",
+   "estudio": "FreeRange Games",
+   "publisher": "Void Interactive",
+   "genero": "tiro tático"
   },
   "stranger-than-heaven": {
    "nome": "Stranger Than Heaven",
@@ -2654,29 +2670,6 @@
    ],
    "atualizado": "2026-12-11"
   },
-  "bioshock-remake": {
-   "nome": "BioShock (remake)",
-   "data": "2028",
-   "historico": [],
-   "visto_em": "2026-12-11",
-   "tipo": "jogo",
-   "estudio": "Certain Affinity",
-   "publisher": "2K",
-   "genero": "tiro",
-   "porte": "AAA",
-   "confirmada": false,
-   "fonte": [
-    "Eurogamer",
-    "https://www.eurogamer.net/bioshock-remake-1-million-wishlists"
-   ],
-   "atualizado": "2026-12-19",
-   "acompanhado": true,
-   "plataformas": [
-    "Xbox Series X/S",
-    "PS5",
-    "PC"
-   ]
-  },
   "dead-rising-wreckoning": {
    "nome": "Dead Rising: Wreckoning",
    "data": "2028",
@@ -2731,6 +2724,21 @@
    ],
    "atualizado": "2026-12-11",
    "publisher": "EA"
+  },
+  "007-first-light-sequencia": {
+   "nome": "007 First Light (sequência)",
+   "data": "",
+   "historico": [],
+   "visto_em": "2026-12-21",
+   "tipo": "jogo",
+   "estudio": "IO Interactive",
+   "publisher": "Amazon MGM Studios",
+   "confirmada": false,
+   "fonte": [
+    "80 Level",
+    "https://80.lv/articles/io-interactive-confirms-007-first-light-sequel"
+   ],
+   "atualizado": "2026-12-21"
   },
   "ace-attorney-next-chapter": {
    "nome": "Ace Attorney: Next Chapter",
@@ -2870,6 +2878,35 @@
    "estudio": "Lightkeeper",
    "porte": "AAA",
    "acompanhado": true
+  },
+  "bioshock-remake": {
+   "nome": "BioShock (remake)",
+   "data": "",
+   "historico": [
+    {
+     "em": "2026-12-21",
+     "de": "2028",
+     "para": ""
+    }
+   ],
+   "visto_em": "2026-12-11",
+   "tipo": "jogo",
+   "estudio": "Lightkeeper",
+   "publisher": "2K",
+   "genero": "tiro em primeira pessoa",
+   "porte": "AAA",
+   "confirmada": false,
+   "fonte": [
+    "80 Level",
+    "https://80.lv/articles/bioshock-remake-surpasses-one-million-wishlists"
+   ],
+   "atualizado": "2026-12-21",
+   "acompanhado": true,
+   "plataformas": [
+    "Xbox Series X/S",
+    "PS5",
+    "PC"
+   ]
   },
   "blight-survival": {
    "nome": "Blight: Survival",
@@ -3115,10 +3152,10 @@
    "genero": "RPG",
    "porte": "AAA",
    "fonte": [
-    "Eurogamer",
-    "https://www.eurogamer.net/knights-of-the-old-republic-remake-game-pay-day-one-deal-not-signed-yet"
+    "IGN",
+    "https://www.ign.com/articles/kotor-remake-writing-changes-kotor-2-books"
    ],
-   "atualizado": "2026-12-14",
+   "atualizado": "2026-12-21",
    "confirmada": false
   },
   "the-legend-of-heroes-trails-from-zero-remake": {
@@ -3186,10 +3223,10 @@
    "confirmada": false,
    "fonte": [
     "PC Gamer",
-    "https://www.pcgamer.com/games/the-witcher/cd-projekt-will-introduce-whole-new-monsters-in-the-witcher-4-and-is-redesigning-the-old-ones-weve-made-the-entire-beauty-pass-over-them"
+    "https://www.pcgamer.com/games/the-witcher/witcher-4-director-says-there-is-a-promise-to-the-shot-of-ciri-fighting-alongside-newcomer-zayin-there-is-some-light-and-hope-in-the-people-that-we-are-coping-with"
    ],
    "acompanhado": true,
-   "atualizado": "2026-12-18",
+   "atualizado": "2026-12-21",
    "plataformas": [
     "PS5",
     "Xbox Series",
