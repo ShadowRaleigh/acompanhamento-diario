@@ -611,6 +611,38 @@
    ],
    "atualizado": "2026-12-12"
   },
+  "armored-core-prisoner-s-vigil": {
+   "nome": "Armored Core: Prisoner's Vigil",
+   "data": "2027",
+   "historico": [
+    {
+     "em": "2026-12-13",
+     "de": "2027",
+     "para": ""
+    },
+    {
+     "em": "2026-12-22",
+     "de": "",
+     "para": "2027"
+    }
+   ],
+   "visto_em": "2026-12-11",
+   "tipo": "jogo",
+   "plataformas": [
+    "PS5"
+   ],
+   "estudio": "FromSoftware",
+   "genero": "ação",
+   "porte": "AAA",
+   "confirmada": false,
+   "fonte": [
+    "Push Square",
+    "https://www.pushsquare.com/guides/ps5-release-dates"
+   ],
+   "acompanhado": true,
+   "atualizado": "2026-12-22",
+   "publisher": "Bandai Namco"
+  },
   "battle-manga": {
    "nome": "Battle Manga",
    "data": "2027",
@@ -757,17 +789,32 @@
    "estudio": "Ghost Story Games",
    "genero": "tiro",
    "porte": "AA",
-   "confirmada": true,
+   "confirmada": false,
    "fonte": [
-    "IGN",
-    "https://www.ign.com/articles/bioshock-creator-ken-levine-not-involved-with-remake-you-cant-really-be-involved-at-a-half-an-hour-level"
+    "Push Square",
+    "https://www.pushsquare.com/guides/ps5-release-dates"
    ],
-   "atualizado": "2026-12-19",
+   "atualizado": "2026-12-22",
    "plataformas": [
-    "Xbox Series X|S"
+    "PS5"
    ],
    "publisher": "Take-Two",
    "acompanhado": true
+  },
+  "kena-scars-of-kosmora": {
+   "nome": "Kena: Scars of Kosmora",
+   "data": "2027",
+   "historico": [],
+   "visto_em": "2026-12-22",
+   "plataformas": [
+    "PS5"
+   ],
+   "confirmada": false,
+   "fonte": [
+    "Push Square",
+    "https://www.pushsquare.com/guides/ps5-release-dates"
+   ],
+   "atualizado": "2026-12-22"
   },
   "lost-order": {
    "nome": "Lost Order",
@@ -818,19 +865,17 @@
    "visto_em": "2026-12-11",
    "tipo": "atualizacao",
    "plataformas": [
-    "PS5",
-    "Xbox Series",
-    "PC"
+    "PS5"
    ],
    "estudio": "Capcom",
    "publisher": "Capcom",
    "genero": "Ação",
    "confirmada": false,
    "fonte": [
-    "PC Gamer",
-    "https://www.pcgamer.com/gaming-industry/live/news/the-game-awards-2026-live-coverage/"
+    "Push Square",
+    "https://www.pushsquare.com/guides/ps5-release-dates"
    ],
-   "atualizado": "2026-12-11"
+   "atualizado": "2026-12-22"
   },
   "myriasands": {
    "nome": "MyriaSands",
@@ -913,40 +958,6 @@
    ],
    "atualizado": "2026-12-11"
   },
-  "resident-evil-veronica": {
-   "nome": "Resident Evil Veronica",
-   "data": "2027",
-   "historico": [
-    {
-     "em": "2026-12-11",
-     "de": "2027",
-     "para": "2027-T3"
-    },
-    {
-     "em": "2026-12-12",
-     "de": "2027-T3",
-     "para": "2027"
-    }
-   ],
-   "visto_em": "2026-12-09",
-   "porte": "AAA",
-   "atualizado": "2026-12-19",
-   "tipo": "jogo",
-   "plataformas": [
-    "PS5",
-    "Xbox Series",
-    "Switch 2",
-    "PC"
-   ],
-   "estudio": "Capcom",
-   "publisher": "Capcom",
-   "genero": "terror",
-   "confirmada": false,
-   "fonte": [
-    "IGN",
-    "https://www.ign.com/articles/resident-evil-veronica-is-capcoms-chance-to-turn-a-flawed-favorite-into-one-of-2027s-best-games"
-   ]
-  },
   "salt-and-sacrilege": {
    "nome": "Salt and Sacrilege",
    "data": "2027",
@@ -962,6 +973,21 @@
     "https://blog.playstation.com/2026/12/09/salt-and-sacrilege-announced-coming-to-ps5-next-year"
    ],
    "atualizado": "2026-12-10"
+  },
+  "state-of-decay-3": {
+   "nome": "State of Decay 3",
+   "data": "2027",
+   "historico": [],
+   "visto_em": "2026-12-22",
+   "plataformas": [
+    "PS5"
+   ],
+   "confirmada": false,
+   "fonte": [
+    "Push Square",
+    "https://www.pushsquare.com/guides/ps5-release-dates"
+   ],
+   "atualizado": "2026-12-22"
   },
   "sundown": {
    "nome": "Sundown",
@@ -1042,6 +1068,24 @@
    ],
    "acompanhado": true,
    "atualizado": "2026-12-15"
+  },
+  "the-witcher-3-wild-hunt-songs-of-the-past": {
+   "nome": "The Witcher 3: Wild Hunt - Songs of the Past",
+   "data": "2027",
+   "historico": [],
+   "visto_em": "2026-12-22",
+   "tipo": "atualizacao",
+   "plataformas": [
+    "PS5"
+   ],
+   "estudio": "CD Projekt Red",
+   "confirmada": false,
+   "fonte": [
+    "Push Square",
+    "https://www.pushsquare.com/guides/ps5-release-dates"
+   ],
+   "acompanhado": true,
+   "atualizado": "2026-12-22"
   },
   "vampire-survivors-final-update": {
    "nome": "Vampire Survivors: Final Update",
@@ -1348,6 +1392,21 @@
    ],
    "atualizado": "2026-12-17"
   },
+  "forza-horizon-6": {
+   "nome": "Forza Horizon 6",
+   "data": "2027-01-26",
+   "historico": [],
+   "visto_em": "2026-12-22",
+   "plataformas": [
+    "PS5"
+   ],
+   "confirmada": false,
+   "fonte": [
+    "Push Square",
+    "https://www.pushsquare.com/guides/ps5-release-dates"
+   ],
+   "atualizado": "2026-12-22"
+  },
   "street-fighter-6-tifa": {
    "nome": "Street Fighter 6: Tifa",
    "data": "2027-01-26",
@@ -1431,6 +1490,21 @@
    ],
    "atualizado": "2026-12-15"
   },
+  "tropico-7": {
+   "nome": "Tropico 7",
+   "data": "2027-01-28",
+   "historico": [],
+   "visto_em": "2026-12-22",
+   "plataformas": [
+    "PS5"
+   ],
+   "confirmada": false,
+   "fonte": [
+    "Push Square",
+    "https://www.pushsquare.com/guides/ps5-release-dates"
+   ],
+   "atualizado": "2026-12-22"
+  },
   "until-dawn-2": {
    "nome": "Until Dawn 2",
    "data": "2027-01-28",
@@ -1455,10 +1529,10 @@
    "porte": "AAA",
    "confirmada": false,
    "fonte": [
-    "IGN",
-    "https://www.ign.com/articles/until-dawn-2-first-impressions-of-sonys-choice-driven-horror-game-sequel-ign-preview"
+    "Push Square",
+    "https://www.pushsquare.com/guides/ps5-release-dates"
    ],
-   "atualizado": "2026-12-19",
+   "atualizado": "2026-12-22",
    "estudio": "Firesprite",
    "publisher": "Sony"
   },
@@ -1468,10 +1542,14 @@
    "historico": [],
    "visto_em": "2026-12-09",
    "fonte": [
-    "Steam",
-    "https://store.steampowered.com/search/?filter=popularwishlist&os=win"
+    "Push Square",
+    "https://www.pushsquare.com/guides/ps5-release-dates"
    ],
-   "atualizado": "2026-12-09"
+   "atualizado": "2026-12-22",
+   "plataformas": [
+    "PS5"
+   ],
+   "confirmada": false
   },
   "007-first-light-crown-of-aleph": {
    "nome": "007 First Light: Crown of Aleph",
@@ -1601,10 +1679,13 @@
    "porte": "AAA",
    "confirmada": false,
    "fonte": [
-    "PC Gamer",
-    "https://www.pcgamer.com/gaming-industry/live/news/the-game-awards-2026-live-coverage/"
+    "Push Square",
+    "https://www.pushsquare.com/guides/ps5-release-dates"
    ],
-   "atualizado": "2026-12-11"
+   "atualizado": "2026-12-22",
+   "plataformas": [
+    "PS5"
+   ]
   },
   "muramasa-revenant-blades": {
    "nome": "Muramasa: Revenant Blades",
@@ -1757,10 +1838,13 @@
    "porte": "AAA",
    "confirmada": false,
    "fonte": [
-    "PC Gamer",
-    "https://www.pcgamer.com/gaming-industry/live/news/the-game-awards-2026-live-coverage/"
+    "Push Square",
+    "https://www.pushsquare.com/guides/ps5-release-dates"
    ],
-   "atualizado": "2026-12-11"
+   "atualizado": "2026-12-22",
+   "plataformas": [
+    "PS5"
+   ]
   },
   "witchfire-1-0": {
    "nome": "Witchfire 1.0",
@@ -1818,7 +1902,15 @@
    "tipo": "jogo",
    "genero": "RPG",
    "porte": "AAA",
-   "atualizado": "2026-12-18"
+   "atualizado": "2026-12-22",
+   "plataformas": [
+    "PS5"
+   ],
+   "confirmada": false,
+   "fonte": [
+    "Push Square",
+    "https://www.pushsquare.com/guides/ps5-release-dates"
+   ]
   },
   "whisk": {
    "nome": "Whisk",
@@ -1895,10 +1987,16 @@
    "visto_em": "2026-12-09",
    "porte": "AAA",
    "fonte": [
-    "Steam",
-    "https://store.steampowered.com/search/?filter=popularwishlist&os=win"
+    "Push Square",
+    "https://www.pushsquare.com/guides/ps5-release-dates"
    ],
-   "atualizado": "2026-12-09"
+   "atualizado": "2026-12-22",
+   "plataformas": [
+    "PS5"
+   ],
+   "estudio": "Playground Games",
+   "confirmada": false,
+   "acompanhado": true
   },
   "the-detectorist-guild": {
    "nome": "The Detectorist Guild",
@@ -2014,34 +2112,6 @@
    "confirmada": false,
    "atualizado": "2026-12-17"
   },
-  "resident-evil-requiem-echoes-of-spencer": {
-   "nome": "Resident Evil Requiem: Echoes of Spencer",
-   "data": "2027-03",
-   "historico": [
-    {
-     "em": "2026-12-12",
-     "de": "2027-03-19",
-     "para": "2027-03"
-    }
-   ],
-   "visto_em": "2026-12-11",
-   "tipo": "atualizacao",
-   "plataformas": [
-    "PS5",
-    "Xbox Series",
-    "Switch 2",
-    "PC"
-   ],
-   "estudio": "Capcom",
-   "publisher": "Capcom",
-   "genero": "terror",
-   "confirmada": false,
-   "fonte": [
-    "Automaton",
-    "https://automaton-media.com/en/news/capcom-announces-resident-evil-requiem-echoes-of-spencer-a-brand-new-story-dlc"
-   ],
-   "atualizado": "2026-12-12"
-  },
   "there-is-no-next-stop": {
    "nome": "There Is No Next Stop",
    "data": "2027-03",
@@ -2097,6 +2167,21 @@
    ],
    "acompanhado": true,
    "atualizado": "2026-12-11"
+  },
+  "wo-long-2-wings-of-ember": {
+   "nome": "Wo Long 2: Wings of Ember",
+   "data": "2027-03-04",
+   "historico": [],
+   "visto_em": "2026-12-22",
+   "plataformas": [
+    "PS5"
+   ],
+   "confirmada": false,
+   "fonte": [
+    "Push Square",
+    "https://www.pushsquare.com/guides/ps5-release-dates"
+   ],
+   "atualizado": "2026-12-22"
   },
   "clutch": {
    "nome": "Clutch",
@@ -2169,6 +2254,21 @@
     "https://www.pcgamer.com/gaming-industry/live/news/the-game-awards-2026-live-coverage/"
    ],
    "atualizado": "2026-12-11"
+  },
+  "the-talos-principle-3": {
+   "nome": "The Talos Principle 3",
+   "data": "2027-03-11",
+   "historico": [],
+   "visto_em": "2026-12-22",
+   "plataformas": [
+    "PS5"
+   ],
+   "confirmada": false,
+   "fonte": [
+    "Push Square",
+    "https://www.pushsquare.com/guides/ps5-release-dates"
+   ],
+   "atualizado": "2026-12-22"
   },
   "empulse-versao-gratuita": {
    "nome": "Empulse (versão gratuita)",
@@ -2253,6 +2353,36 @@
    ],
    "atualizado": "2026-12-12"
   },
+  "resident-evil-requiem-echoes-of-spencer": {
+   "nome": "Resident Evil Requiem: Echoes of Spencer",
+   "data": "2027-03-19",
+   "historico": [
+    {
+     "em": "2026-12-12",
+     "de": "2027-03-19",
+     "para": "2027-03"
+    },
+    {
+     "em": "2026-12-22",
+     "de": "2027-03",
+     "para": "2027-03-19"
+    }
+   ],
+   "visto_em": "2026-12-11",
+   "tipo": "atualizacao",
+   "plataformas": [
+    "PS5"
+   ],
+   "estudio": "Capcom",
+   "publisher": "Capcom",
+   "genero": "terror",
+   "confirmada": false,
+   "fonte": [
+    "Push Square",
+    "https://www.pushsquare.com/guides/ps5-release-dates"
+   ],
+   "atualizado": "2026-12-22"
+  },
   "gungrave-g-o-r-e-blood-heat": {
    "nome": "Gungrave G.O.R.E: Blood Heat",
    "data": "2027-03-25",
@@ -2333,14 +2463,12 @@
    "genero": "plataforma",
    "confirmada": false,
    "fonte": [
-    "Nintendo Life",
-    "https://www.nintendolife.com/news/2026/12/spyro-a-realm-beyond-is-a-game-key-card-release-for-switch-2-according-to-activision"
+    "Push Square",
+    "https://www.pushsquare.com/guides/ps5-release-dates"
    ],
-   "atualizado": "2026-12-13",
+   "atualizado": "2026-12-22",
    "plataformas": [
-    "PS5",
-    "Xbox Series X/S",
-    "Switch 2"
+    "PS5"
    ],
    "estudio": "Toys for Bob"
   },
@@ -2365,14 +2493,12 @@
    "porte": "AAA",
    "confirmada": false,
    "fonte": [
-    "IGN",
-    "https://www.ign.com/articles/exodus-game-where-to-buy"
+    "Push Square",
+    "https://www.pushsquare.com/guides/ps5-release-dates"
    ],
-   "atualizado": "2026-12-15",
+   "atualizado": "2026-12-22",
    "plataformas": [
-    "PS5",
-    "Xbox Series",
-    "PC"
+    "PS5"
    ],
    "estudio": "Archetype Entertainment",
    "publisher": "Wizards of the Coast"
@@ -2389,10 +2515,10 @@
    "porte": "AAA",
    "confirmada": false,
    "fonte": [
-    "Nintendo Life",
-    "https://www.nintendolife.com/news/2026/12/final-fantasy-40th-anniversary-uniqlo-range-officially-announced"
+    "Game Informer",
+    "https://gameinformer.com/cover-reveal/2026/12/22/cover-reveal-final-fantasy-vii-revelation"
    ],
-   "atualizado": "2026-12-19",
+   "atualizado": "2026-12-22",
    "plataformas": [
     "Switch 2"
    ]
@@ -2483,17 +2609,29 @@
    "porte": "AAA",
    "confirmada": false,
    "fonte": [
-    "IGN",
-    "https://www.ign.com/articles/injustice-3-where-to-buy"
+    "Push Square",
+    "https://www.pushsquare.com/guides/ps5-release-dates"
    ],
-   "atualizado": "2026-12-18",
+   "atualizado": "2026-12-22",
    "plataformas": [
-    "PS5",
-    "Switch 2",
-    "Xbox Series",
-    "PC"
+    "PS5"
    ],
    "estudio": "NetherRealm Studios"
+  },
+  "lords-of-the-fallen-2": {
+   "nome": "Lords of the Fallen 2",
+   "data": "2027-04-29",
+   "historico": [],
+   "visto_em": "2026-12-22",
+   "plataformas": [
+    "PS5"
+   ],
+   "confirmada": false,
+   "fonte": [
+    "Push Square",
+    "https://www.pushsquare.com/guides/ps5-release-dates"
+   ],
+   "atualizado": "2026-12-22"
   },
   "lords-of-the-fallen-ii": {
    "nome": "Lords of the Fallen II",
@@ -2520,6 +2658,19 @@
    ],
    "publisher": "CI Games"
   },
+  "the-legend-of-zelda-filme": {
+   "nome": "The Legend of Zelda (filme)",
+   "data": "2027-04-30",
+   "historico": [],
+   "visto_em": "2026-12-22",
+   "tipo": "evento",
+   "confirmada": false,
+   "fonte": [
+    "Eurogamer",
+    "https://www.eurogamer.net/legend-of-zelda-movie-trailer-nintendo-direct-sam-neill"
+   ],
+   "atualizado": "2026-12-22"
+  },
   "god-of-war-laufey": {
    "nome": "God of War Laufey",
    "data": "2027-05-20",
@@ -2536,9 +2687,9 @@
    "confirmada": false,
    "fonte": [
     "Push Square",
-    "https://www.pushsquare.com/news/2026/12/ps5s-most-pre-ordered-2027-games-puts-god-of-war-laufey-on-top"
+    "https://www.pushsquare.com/guides/ps5-release-dates"
    ],
-   "atualizado": "2026-12-19"
+   "atualizado": "2026-12-22"
   },
   "persona-4-revival-switch-2": {
    "nome": "Persona 4 Revival (Switch 2)",
@@ -2574,9 +2725,9 @@
    "confirmada": false,
    "fonte": [
     "Push Square",
-    "https://www.pushsquare.com/news/2026/12/back-4-blood-2-is-official-with-a-ps5-release-in-may-2027"
+    "https://www.pushsquare.com/guides/ps5-release-dates"
    ],
-   "atualizado": "2026-12-12",
+   "atualizado": "2026-12-22",
    "estudio": "Turtle Rock Studios",
    "plataformas": [
     "PS5"
@@ -2625,6 +2776,29 @@
     "https://www.gematsu.com/2026/12/squadron-42-launches-june-30-2027"
    ],
    "atualizado": "2026-12-17"
+  },
+  "turok-origins": {
+   "nome": "Turok: Origins",
+   "data": "2027-06-30",
+   "historico": [
+    {
+     "em": "2026-12-22",
+     "de": "2027-T2",
+     "para": "2027-06-30"
+    }
+   ],
+   "visto_em": "2026-12-11",
+   "tipo": "jogo",
+   "genero": "Tiro",
+   "confirmada": false,
+   "fonte": [
+    "Push Square",
+    "https://www.pushsquare.com/guides/ps5-release-dates"
+   ],
+   "atualizado": "2026-12-22",
+   "plataformas": [
+    "PS5"
+   ]
   },
   "corpse-party-ii-darkness-distortion": {
    "nome": "Corpse Party II: Darkness Distortion",
@@ -2691,20 +2865,6 @@
    ],
    "atualizado": "2026-12-16"
   },
-  "turok-origins": {
-   "nome": "Turok: Origins",
-   "data": "2027-T2",
-   "historico": [],
-   "visto_em": "2026-12-11",
-   "tipo": "jogo",
-   "genero": "Tiro",
-   "confirmada": false,
-   "fonte": [
-    "PC Gamer",
-    "https://www.pcgamer.com/gaming-industry/live/news/the-game-awards-2026-live-coverage/"
-   ],
-   "atualizado": "2026-12-11"
-  },
   "village-in-the-shade-dlc-invasive-species": {
    "nome": "Village in the Shade: DLC Invasive Species",
    "data": "2027-T2",
@@ -2732,6 +2892,42 @@
     "https://www.pcgamer.com/gaming-industry/live/news/the-game-awards-2026-live-coverage/"
    ],
    "atualizado": "2026-12-11"
+  },
+  "resident-evil-veronica": {
+   "nome": "Resident Evil Veronica",
+   "data": "2027-T3",
+   "historico": [
+    {
+     "em": "2026-12-11",
+     "de": "2027",
+     "para": "2027-T3"
+    },
+    {
+     "em": "2026-12-12",
+     "de": "2027-T3",
+     "para": "2027"
+    },
+    {
+     "em": "2026-12-22",
+     "de": "2027",
+     "para": "2027-T3"
+    }
+   ],
+   "visto_em": "2026-12-09",
+   "porte": "AAA",
+   "atualizado": "2026-12-22",
+   "tipo": "jogo",
+   "plataformas": [
+    "PS5"
+   ],
+   "estudio": "Capcom",
+   "publisher": "Capcom",
+   "genero": "terror",
+   "confirmada": false,
+   "fonte": [
+    "Push Square",
+    "https://www.pushsquare.com/guides/ps5-release-dates"
+   ]
   },
   "secret-level-2a-temporada": {
    "nome": "Secret Level (2ª temporada)",
@@ -2792,10 +2988,13 @@
    "porte": "AAA",
    "confirmada": false,
    "fonte": [
-    "PC Gamer",
-    "https://www.pcgamer.com/gaming-industry/live/news/the-game-awards-2026-live-coverage/"
+    "Push Square",
+    "https://www.pushsquare.com/guides/ps5-release-dates"
    ],
-   "atualizado": "2026-12-11"
+   "atualizado": "2026-12-22",
+   "plataformas": [
+    "PS5"
+   ]
   },
   "dead-rising-wreckoning": {
    "nome": "Dead Rising: Wreckoning",
@@ -2882,35 +3081,6 @@
     "https://www.pcgamer.com/gaming-industry/live/news/the-game-awards-2026-live-coverage/"
    ],
    "atualizado": "2026-12-11"
-  },
-  "armored-core-prisoner-s-vigil": {
-   "nome": "Armored Core: Prisoner's Vigil",
-   "data": "",
-   "historico": [
-    {
-     "em": "2026-12-13",
-     "de": "2027",
-     "para": ""
-    }
-   ],
-   "visto_em": "2026-12-11",
-   "tipo": "jogo",
-   "plataformas": [
-    "PC",
-    "PS5",
-    "Xbox Series"
-   ],
-   "estudio": "FromSoftware",
-   "genero": "ação",
-   "porte": "AAA",
-   "confirmada": false,
-   "fonte": [
-    "PC Gamer",
-    "https://www.pcgamer.com/"
-   ],
-   "acompanhado": true,
-   "atualizado": "2026-12-13",
-   "publisher": "Bandai Namco"
   },
   "armored-core-prisoners-vigil": {
    "nome": "Armored Core: Prisoner’s Vigil",
