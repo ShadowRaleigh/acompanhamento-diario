@@ -583,6 +583,19 @@
    ],
    "atualizado": "2026-12-10"
   },
+  "famitsu-game-kaiwai-idobata-kaigi-2026-transmissao": {
+   "nome": "Famitsu Game Kaiwai Idobata Kaigi 2026 (transmissão)",
+   "data": "2026-12-27",
+   "historico": [],
+   "visto_em": "2026-12-22",
+   "tipo": "evento",
+   "confirmada": false,
+   "fonte": [
+    "Automaton",
+    "https://automaton-media.com/en/news/like-a-dragon-creator-toshihiro-nagoshi-to-join-devil-may-cry-tekken-the-hundred-line-directors-in-famitsus-special-year-end-stream"
+   ],
+   "atualizado": "2026-12-22"
+  },
   "vivid-world": {
    "nome": "Vivid World",
    "data": "2026-12-28",
@@ -597,6 +610,23 @@
     "https://www.gematsu.com/2026/12/vivid-world-coming-to-switch-2-and-switch-on-december-24-in-japan-and-asia-december-28-in-the-west"
    ],
    "atualizado": "2026-12-12"
+  },
+  "battle-manga": {
+   "nome": "Battle Manga",
+   "data": "2027",
+   "historico": [],
+   "visto_em": "2026-12-22",
+   "tipo": "jogo",
+   "plataformas": [
+    "PS5"
+   ],
+   "genero": "luta",
+   "confirmada": false,
+   "fonte": [
+    "gematsu",
+    "https://www.gematsu.com/2026/12/saturday-am-battle-manga-adds-ps5-version-launches-in-2027"
+   ],
+   "atualizado": "2026-12-22"
   },
   "blackfrost": {
    "nome": "BLACKFROST",
@@ -1105,6 +1135,25 @@
     "https://www.nintendo.com/us/whatsnew/tune-in-to-the-metroid-ravenous-direct-on-jan-7-at-6am-pt"
    ],
    "atualizado": "2026-12-15"
+  },
+  "navinosuke-the-yo-kai-buster-demo": {
+   "nome": "Navinosuke: The Yo-kai Buster (demo)",
+   "data": "2027-01-07",
+   "historico": [],
+   "visto_em": "2026-12-22",
+   "tipo": "evento",
+   "plataformas": [
+    "PC"
+   ],
+   "estudio": "Kohachi Studio",
+   "genero": "RPG",
+   "porte": "indie",
+   "confirmada": false,
+   "fonte": [
+    "Automaton",
+    "https://automaton-media.com/en/news/metal-slug-developers-are-releasing-a-demo-for-navinosuke-the-yo-kai-buster-on-january-7-20-years-after-the-game-nearly-vanished"
+   ],
+   "atualizado": "2026-12-22"
   },
   "maximum-thunderness": {
    "nome": "Maximum Thunderness",
@@ -1808,6 +1857,25 @@
    ],
    "atualizado": "2026-12-19"
   },
+  "destiny-rising-encerramento": {
+   "nome": "Destiny: Rising (encerramento)",
+   "data": "2027-02-21",
+   "historico": [],
+   "visto_em": "2026-12-22",
+   "tipo": "evento",
+   "plataformas": [
+    "Android",
+    "iOS"
+   ],
+   "estudio": "NetEase",
+   "publisher": "NetEase",
+   "confirmada": false,
+   "fonte": [
+    "GamesIndustry.biz",
+    "https://www.gamesindustry.biz/netease-live-service-title-destiny-rising-to-cease-operations-in-february-2027"
+   ],
+   "atualizado": "2026-12-22"
+  },
   "discovery-days-games-week": {
    "nome": "Discovery Days Games Week",
    "data": "2027-02-22",
@@ -1866,6 +1934,25 @@
     "https://www.pcgamer.com/gaming-industry/live/news/the-game-awards-2026-live-coverage/"
    ],
    "atualizado": "2026-12-11"
+  },
+  "god-save-birmingham": {
+   "nome": "God Save Birmingham",
+   "data": "2027-03",
+   "historico": [],
+   "visto_em": "2026-12-22",
+   "tipo": "jogo",
+   "plataformas": [
+    "PC"
+   ],
+   "publisher": "Devolver Digital",
+   "genero": "sobrevivência",
+   "porte": "indie",
+   "confirmada": false,
+   "fonte": [
+    "GamingOnLinux",
+    "https://www.gamingonlinux.com/2026/12/devolver-digital-to-publish-medieval-zombie-survival-sim-god-save-birmingham"
+   ],
+   "atualizado": "2026-12-22"
   },
   "marathon-free-starter-edition": {
    "nome": "Marathon: Free Starter Edition",
@@ -1954,6 +2041,22 @@
     "https://automaton-media.com/en/news/capcom-announces-resident-evil-requiem-echoes-of-spencer-a-brand-new-story-dlc"
    ],
    "atualizado": "2026-12-12"
+  },
+  "there-is-no-next-stop": {
+   "nome": "There Is No Next Stop",
+   "data": "2027-03",
+   "historico": [],
+   "visto_em": "2026-12-22",
+   "tipo": "jogo",
+   "estudio": "Hanpage",
+   "genero": "terror",
+   "porte": "indie",
+   "confirmada": false,
+   "fonte": [
+    "Automaton",
+    "https://automaton-media.com/en/news/psychological-horror-visual-novel-there-is-no-next-stop-set-to-release-in-march-2027-escape-an-endless-subway-by-confronting-unwelcome-memories"
+   ],
+   "atualizado": "2026-12-22"
   },
   "nitrate-games-indie-showcase": {
    "nome": "Nitrate Games Indie Showcase",
@@ -3181,6 +3284,21 @@
    ],
    "atualizado": "2026-12-21",
    "confirmada": false
+  },
+  "steamos-3-10-estavel": {
+   "nome": "SteamOS 3.10 (estável)",
+   "data": "",
+   "historico": [],
+   "visto_em": "2026-12-22",
+   "tipo": "atualizacao",
+   "estudio": "Valve",
+   "confirmada": false,
+   "fonte": [
+    "GamingOnLinux",
+    "https://www.gamingonlinux.com/2026/12/steamos-3-9-10-and-steamos-3-10-3-beta-released-with-major-upgrades"
+   ],
+   "acompanhado": true,
+   "atualizado": "2026-12-22"
   },
   "the-alters-switch-2": {
    "nome": "The Alters (Switch 2)",
