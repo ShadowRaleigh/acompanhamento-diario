@@ -611,6 +611,22 @@
    ],
    "atualizado": "2026-12-12"
   },
+  "darkening-of-tristram-2026": {
+   "nome": "Darkening of Tristram 2026",
+   "data": "2026-12-31",
+   "historico": [],
+   "visto_em": "2026-12-23",
+   "tipo": "evento",
+   "estudio": "Blizzard Entertainment",
+   "publisher": "Blizzard",
+   "confirmada": true,
+   "fonte": [
+    "Blizzard",
+    "https://news.blizzard.com/en-us/article/24322562/the-darkening-of-tristram-returns-december-31-2026"
+   ],
+   "acompanhado": true,
+   "atualizado": "2026-12-23"
+  },
   "armored-core-prisoner-s-vigil": {
    "nome": "Armored Core: Prisoner's Vigil",
    "data": "2027",
@@ -3496,6 +3512,20 @@
     "https://www.pcgamer.com/gaming-industry/live/news/the-game-awards-2026-live-coverage/"
    ],
    "atualizado": "2026-12-11"
+  },
+  "inazuma-eleven-re": {
+   "nome": "Inazuma Eleven RE",
+   "data": "",
+   "historico": [],
+   "visto_em": "2026-12-23",
+   "tipo": "jogo",
+   "estudio": "Level-5",
+   "confirmada": false,
+   "fonte": [
+    "Nintendo Life",
+    "https://www.nintendolife.com/news/2026/12/level-5s-inazuma-eleven-remake-has-been-delayed"
+   ],
+   "atualizado": "2026-12-23"
   },
   "kochikame-ryo-sans-billion-yen-beat": {
    "nome": "KochiKame: Ryo-san’s Billion-Yen Beat",
