@@ -2871,6 +2871,26 @@
       ]
      ],
      "ed": "noite"
+    },
+    {
+     "t": "OpenRouter cria nível “Verified ZDR” de retenção zero de dados em 127 modelos",
+     "sub": "ia",
+     "peso": 2,
+     "pub": "2026-12-21",
+     "s": "O novo nível exige auditoria independente trimestral ou avaliação de segurança de fornecedor da Stripe; a Modal é a primeira auditada.",
+     "d": [
+      "Nuvens como Google Vertex, Amazon Bedrock e OpenAI podem se qualificar pela avaliação da Stripe."
+     ],
+     "flag": "fonte única",
+     "src": [
+      [
+       "OpenRouter (via Hacker News)",
+       "https://openrouter.ai/blog/announcements/verified-zdr",
+       "primária"
+      ]
+     ],
+     "ed": "manha",
+     "add": "2026-12-23"
     }
    ],
    "more": {

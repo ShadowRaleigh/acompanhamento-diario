@@ -773,6 +773,45 @@
    ],
    "atualizado": "2026-12-15"
   },
+  "hitoriasobi": {
+   "nome": "HITORIASOBI",
+   "data": "2027",
+   "historico": [],
+   "visto_em": "2026-12-23",
+   "tipo": "jogo",
+   "plataformas": [
+    "PC"
+   ],
+   "estudio": "Plameta Keeper",
+   "genero": "roguelike",
+   "porte": "indie",
+   "confirmada": false,
+   "fonte": [
+    "Automaton",
+    "https://automaton-media.com/en/news/cute-but-sinister-anime-board-game-roguelite-hitoriasobi-gets-steam-demo-a-girl-fights-chess-style-battles-with-toy-soldiers"
+   ],
+   "atualizado": "2026-12-23"
+  },
+  "hollow-knight-silksong-steelslayer": {
+   "nome": "Hollow Knight: Silksong - Steelslayer",
+   "data": "2027",
+   "historico": [],
+   "visto_em": "2026-12-23",
+   "tipo": "atualizacao",
+   "plataformas": [
+    "PC",
+    "consoles"
+   ],
+   "estudio": "Team Cherry",
+   "genero": "metroidvania",
+   "confirmada": true,
+   "fonte": [
+    "Team Cherry",
+    "https://www.teamcherry.com.au/blog/holiday2026"
+   ],
+   "acompanhado": true,
+   "atualizado": "2026-12-23"
+  },
   "ill": {
    "nome": "ILL",
    "data": "2027",
@@ -935,28 +974,6 @@
     "https://www.pushsquare.com/news/2026/12/ps5s-nte-adds-spider-man-traversal-before-ananta-teases-biggest-expansion-since-launch"
    ],
    "atualizado": "2026-12-13"
-  },
-  "resident-evil-requiem-anniversary-edition": {
-   "nome": "Resident Evil Requiem Anniversary Edition",
-   "data": "2027",
-   "historico": [],
-   "visto_em": "2026-12-11",
-   "tipo": "atualizacao",
-   "plataformas": [
-    "PS5",
-    "Xbox Series",
-    "Switch 2",
-    "PC"
-   ],
-   "estudio": "Capcom",
-   "publisher": "Capcom",
-   "genero": "Terror",
-   "confirmada": false,
-   "fonte": [
-    "PC Gamer",
-    "https://www.pcgamer.com/gaming-industry/live/news/the-game-awards-2026-live-coverage/"
-   ],
-   "atualizado": "2026-12-11"
   },
   "salt-and-sacrilege": {
    "nome": "Salt and Sacrilege",
@@ -1126,6 +1143,23 @@
    "publisher": "Void Interactive",
    "genero": "tiro tático"
   },
+  "sekiro-no-defeat-serie-de-tv": {
+   "nome": "Sekiro: No Defeat (série de TV)",
+   "data": "2027-01",
+   "historico": [],
+   "visto_em": "2026-12-23",
+   "tipo": "evento",
+   "estudio": "Arch",
+   "publisher": "FromSoftware (adaptação)",
+   "genero": "ação",
+   "confirmada": false,
+   "fonte": [
+    "IGN",
+    "https://www.ign.com/articles/sekiro-no-defeat-anime-producer-apologizes-for-misleading-fans-about-movie"
+   ],
+   "acompanhado": true,
+   "atualizado": "2026-12-23"
+  },
   "stranger-than-heaven": {
    "nome": "Stranger Than Heaven",
    "data": "2027-01",
@@ -1199,6 +1233,38 @@
    ],
    "atualizado": "2026-12-22"
   },
+  "warframe-prime-resurgence-new-years-event": {
+   "nome": "Warframe: Prime Resurgence New Year’s Event",
+   "data": "2027-01-07",
+   "historico": [],
+   "visto_em": "2026-12-23",
+   "tipo": "evento",
+   "estudio": "Digital Extremes",
+   "genero": "ação",
+   "confirmada": true,
+   "fonte": [
+    "Warframe",
+    "https://www.warframe.com/en/news/prime-resurgence-new-years-event-2027"
+   ],
+   "acompanhado": true,
+   "atualizado": "2026-12-23"
+  },
+  "mario-tennis-fever-open-torneio": {
+   "nome": "Mario Tennis Fever Open (torneio)",
+   "data": "2027-01-09",
+   "historico": [],
+   "visto_em": "2026-12-23",
+   "tipo": "evento",
+   "estudio": "Nintendo",
+   "publisher": "Nintendo",
+   "genero": "corrida/esporte",
+   "confirmada": true,
+   "fonte": [
+    "Nintendo",
+    "https://www.nintendo.com/us/whatsnew/join-the-mario-tennis-fever-open-january-2027"
+   ],
+   "atualizado": "2026-12-23"
+  },
   "maximum-thunderness": {
    "nome": "Maximum Thunderness",
    "data": "2027-01-12",
@@ -1212,6 +1278,37 @@
     "https://www.gematsu.com/2026/12/maximum-thunderness-launches-january-12-2027"
    ],
    "atualizado": "2026-12-09"
+  },
+  "sonic-racing-crossworlds-evangelion-pack": {
+   "nome": "Sonic Racing: CrossWorlds - Evangelion Pack",
+   "data": "2027-01-12",
+   "historico": [],
+   "visto_em": "2026-12-23",
+   "tipo": "atualizacao",
+   "estudio": "Sega",
+   "publisher": "Sega",
+   "genero": "corrida",
+   "confirmada": false,
+   "fonte": [
+    "Nintendo Life",
+    "https://www.nintendolife.com/news/2026/12/sonic-racing-crossworlds-x-evangelion-year-two-dlc-launches-next-month"
+   ],
+   "atualizado": "2026-12-23"
+  },
+  "wuthering-waves-4-0-lucielle": {
+   "nome": "Wuthering Waves 4.0 - Lucielle",
+   "data": "2027-01-14",
+   "historico": [],
+   "visto_em": "2026-12-23",
+   "tipo": "atualizacao",
+   "estudio": "Kuro Games",
+   "genero": "RPG",
+   "confirmada": false,
+   "fonte": [
+    "Push Square",
+    "https://www.pushsquare.com/news/2026/12/wuthering-waves-biggest-ever-update-with-iron-man-gameplay-is-out-on-ps5-now"
+   ],
+   "atualizado": "2026-12-23"
   },
   "ananta": {
    "nome": "Ananta",
@@ -1282,6 +1379,20 @@
     "https://www.pcgamer.com/gaming-industry/live/news/the-game-awards-2026-live-coverage/"
    ],
    "atualizado": "2026-12-11"
+  },
+  "lost-ark-troca-de-publisher-para-smilegate": {
+   "nome": "Lost Ark (troca de publisher para Smilegate)",
+   "data": "2027-01-17",
+   "historico": [],
+   "visto_em": "2026-12-23",
+   "tipo": "evento",
+   "genero": "RPG",
+   "confirmada": false,
+   "fonte": [
+    "PC Gamer",
+    "https://www.pcgamer.com/games/mmo/lost-ark-players-its-time-to-get-ready-for-the-big-handover-in-january"
+   ],
+   "atualizado": "2026-12-23"
   },
   "curse-of-the-crimson-stag": {
    "nome": "Curse of the Crimson Stag",
@@ -1598,6 +1709,33 @@
    "atualizado": "2026-12-14",
    "porte": "indie",
    "confirmada": false
+  },
+  "fable": {
+   "nome": "Fable",
+   "data": "2027-02",
+   "historico": [
+    {
+     "em": "2026-12-23",
+     "de": "2027-02-23",
+     "para": "2027-02"
+    }
+   ],
+   "visto_em": "2026-12-09",
+   "porte": "AAA",
+   "fonte": [
+    "80 Level",
+    "https://80.lv/articles/fable-lets-you-marry-multiple-people-but-divorce-costs-your-gold"
+   ],
+   "atualizado": "2026-12-23",
+   "plataformas": [
+    "PS5"
+   ],
+   "estudio": "Playground Games",
+   "confirmada": false,
+   "acompanhado": true,
+   "tipo": "jogo",
+   "publisher": "Xbox Game Studios",
+   "genero": "RPG"
   },
   "midnight-horde": {
    "nome": "Midnight Horde",
@@ -1980,24 +2118,6 @@
    ],
    "atualizado": "2026-12-14"
   },
-  "fable": {
-   "nome": "Fable",
-   "data": "2027-02-23",
-   "historico": [],
-   "visto_em": "2026-12-09",
-   "porte": "AAA",
-   "fonte": [
-    "Push Square",
-    "https://www.pushsquare.com/guides/ps5-release-dates"
-   ],
-   "atualizado": "2026-12-22",
-   "plataformas": [
-    "PS5"
-   ],
-   "estudio": "Playground Games",
-   "confirmada": false,
-   "acompanhado": true
-  },
   "the-detectorist-guild": {
    "nome": "The Detectorist Guild",
    "data": "2027-02-25",
@@ -2353,6 +2473,32 @@
    ],
    "atualizado": "2026-12-12"
   },
+  "resident-evil-requiem-anniversary-edition": {
+   "nome": "Resident Evil Requiem Anniversary Edition",
+   "data": "2027-03-19",
+   "historico": [
+    {
+     "em": "2026-12-23",
+     "de": "2027",
+     "para": "2027-03-19"
+    }
+   ],
+   "visto_em": "2026-12-11",
+   "tipo": "jogo",
+   "plataformas": [
+    "PS5"
+   ],
+   "estudio": "Capcom",
+   "publisher": "Capcom",
+   "genero": "terror",
+   "confirmada": true,
+   "fonte": [
+    "PlayStation Blog",
+    "https://blog.playstation.com/2026/12/22/inside-echoes-of-spencer-with-resident-evil-requiems-producer-pre-orders-live-today"
+   ],
+   "atualizado": "2026-12-23",
+   "porte": "AAA"
+  },
   "resident-evil-requiem-echoes-of-spencer": {
    "nome": "Resident Evil Requiem: Echoes of Spencer",
    "data": "2027-03-19",
@@ -2376,12 +2522,13 @@
    "estudio": "Capcom",
    "publisher": "Capcom",
    "genero": "terror",
-   "confirmada": false,
+   "confirmada": true,
    "fonte": [
-    "Push Square",
-    "https://www.pushsquare.com/guides/ps5-release-dates"
+    "PlayStation Blog",
+    "https://blog.playstation.com/2026/12/22/inside-echoes-of-spencer-with-resident-evil-requiems-producer-pre-orders-live-today"
    ],
-   "atualizado": "2026-12-22"
+   "atualizado": "2026-12-23",
+   "porte": "AAA"
   },
   "gungrave-g-o-r-e-blood-heat": {
    "nome": "Gungrave G.O.R.E: Blood Heat",
@@ -2747,6 +2894,25 @@
    ],
    "atualizado": "2026-12-11"
   },
+  "wrap-it-up": {
+   "nome": "Wrap It Up",
+   "data": "2027-06",
+   "historico": [],
+   "visto_em": "2026-12-23",
+   "tipo": "jogo",
+   "plataformas": [
+    "PC"
+   ],
+   "estudio": "AlterEyes",
+   "genero": "simulação",
+   "porte": "indie",
+   "confirmada": false,
+   "fonte": [
+    "80 Level",
+    "https://80.lv/articles/decorate-cars-in-this-upcoming-indie-wrapping-shop-sim"
+   ],
+   "atualizado": "2026-12-23"
+  },
   "half-life-2-raising-the-bar-livro-edicao-revista": {
    "nome": "Half-Life 2: Raising the Bar (livro, edição revista)",
    "data": "2027-06-15",
@@ -2757,25 +2923,6 @@
    "confirmada": true,
    "acompanhado": true,
    "atualizado": "2026-12-15"
-  },
-  "squadron-42": {
-   "nome": "Squadron 42",
-   "data": "2027-06-30",
-   "historico": [],
-   "visto_em": "2026-12-16",
-   "tipo": "jogo",
-   "plataformas": [
-    "PC"
-   ],
-   "estudio": "Cloud Imperium Games",
-   "publisher": "Roberts Space Industries",
-   "genero": "ação espacial",
-   "confirmada": false,
-   "fonte": [
-    "Gematsu",
-    "https://www.gematsu.com/2026/12/squadron-42-launches-june-30-2027"
-   ],
-   "atualizado": "2026-12-17"
   },
   "turok-origins": {
    "nome": "Turok: Origins",
@@ -2817,6 +2964,22 @@
     "https://www.gematsu.com/2026/12/corpse-party-ii-darkness-distortion-adds-switch-2-version-delayed-to-july-22-2027"
    ],
    "atualizado": "2026-12-09"
+  },
+  "mortal-shell-2-atualizacao-grande": {
+   "nome": "Mortal Shell 2 - atualização grande",
+   "data": "2027-T1",
+   "historico": [],
+   "visto_em": "2026-12-23",
+   "tipo": "atualizacao",
+   "estudio": "Cold Symmetry",
+   "publisher": "Playstack",
+   "genero": "RPG",
+   "confirmada": false,
+   "fonte": [
+    "Eurogamer",
+    "https://www.eurogamer.net/mortal-shell-2-one-million-sales-major-update-2027"
+   ],
+   "atualizado": "2026-12-23"
   },
   "nekome-nazi-hunter": {
    "nome": "Nekome: Nazi Hunter",
@@ -3334,6 +3497,25 @@
    ],
    "atualizado": "2026-12-11"
   },
+  "kochikame-ryo-sans-billion-yen-beat": {
+   "nome": "KochiKame: Ryo-san’s Billion-Yen Beat",
+   "data": "",
+   "historico": [],
+   "visto_em": "2026-12-23",
+   "tipo": "jogo",
+   "plataformas": [
+    "PS5"
+   ],
+   "estudio": "Kairosoft",
+   "genero": "simulação",
+   "porte": "indie",
+   "confirmada": false,
+   "fonte": [
+    "Push Square",
+    "https://www.pushsquare.com/news/2026/12/finally-an-update-on-kairosofts-kochikame-game-for-ps5"
+   ],
+   "atualizado": "2026-12-23"
+  },
   "light-no-fire": {
    "nome": "Light No Fire",
    "data": "",
@@ -3433,6 +3615,32 @@
    ],
    "atualizado": "2026-12-18"
   },
+  "squadron-42": {
+   "nome": "Squadron 42",
+   "data": "",
+   "historico": [
+    {
+     "em": "2026-12-23",
+     "de": "2027-06-30",
+     "para": ""
+    }
+   ],
+   "visto_em": "2026-12-16",
+   "tipo": "jogo",
+   "plataformas": [
+    "PC"
+   ],
+   "estudio": "Cloud Imperium Games",
+   "publisher": "Roberts Space Industries",
+   "genero": "tiro",
+   "confirmada": false,
+   "fonte": [
+    "Rock Paper Shotgun",
+    "https://www.rockpapershotgun.com/star-citizens-alpha-50-update-is-here-just-in-time-to-suck-up-time-you-could-be-spending-with-friends-and-family-over-the-holiday-season"
+   ],
+   "atualizado": "2026-12-23",
+   "porte": "AAA"
+  },
   "star-wars-knights-of-the-old-republic-remake": {
    "nome": "Star Wars: Knights of the Old Republic Remake",
    "data": "",
@@ -3445,14 +3653,14 @@
     "Switch 2",
     "PC"
    ],
-   "estudio": "Saber Interactive",
+   "estudio": "Saber Interactive / Mad Head",
    "genero": "RPG",
    "porte": "AAA",
    "fonte": [
-    "IGN",
-    "https://www.ign.com/articles/kotor-remake-writing-changes-kotor-2-books"
+    "Eurogamer",
+    "https://www.eurogamer.net/star-wars-knights-of-the-old-republic-remake-no-xbox-game-pass-day-one"
    ],
-   "atualizado": "2026-12-21",
+   "atualizado": "2026-12-23",
    "confirmada": false
   },
   "steamos-3-10-estavel": {
@@ -3552,11 +3760,11 @@
    "porte": "AAA",
    "confirmada": false,
    "fonte": [
-    "PC Gamer",
-    "https://www.pcgamer.com/games/the-witcher/witcher-4-director-says-there-is-a-promise-to-the-shot-of-ciri-fighting-alongside-newcomer-zayin-there-is-some-light-and-hope-in-the-people-that-we-are-coping-with"
+    "IGN",
+    "https://www.ign.com/articles/cd-projekt-red-has-a-multiversal-way-of-acknowledging-the-witcher-3s-endings"
    ],
    "acompanhado": true,
-   "atualizado": "2026-12-21",
+   "atualizado": "2026-12-23",
    "plataformas": [
     "PS5",
     "Xbox Series",
