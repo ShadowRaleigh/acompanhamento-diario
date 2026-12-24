@@ -627,6 +627,21 @@
    "acompanhado": true,
    "atualizado": "2026-12-23"
   },
+  "diablo-darkening-of-tristram-evento-de-aniversario": {
+   "nome": "Diablo: Darkening of Tristram (evento de aniversário)",
+   "data": "2026-12-31",
+   "historico": [],
+   "visto_em": "2026-12-24",
+   "tipo": "evento",
+   "estudio": "Blizzard",
+   "confirmada": true,
+   "fonte": [
+    "Blizzard",
+    "https://news.blizzard.com/en-us/article/24322562/the-darkening-of-tristram-returns-december-31-2026"
+   ],
+   "acompanhado": false,
+   "atualizado": "2026-12-24"
+  },
   "armored-core-prisoner-s-vigil": {
    "nome": "Armored Core: Prisoner's Vigil",
    "data": "2027",
@@ -789,6 +804,21 @@
    ],
    "atualizado": "2026-12-15"
   },
+  "haruka-beyond-the-stars": {
+   "nome": "HARUKA: Beyond the Stars",
+   "data": "2027",
+   "historico": [],
+   "visto_em": "2026-12-24",
+   "tipo": "jogo",
+   "genero": "RPG de ação",
+   "confirmada": false,
+   "fonte": [
+    "Automaton",
+    "https://automaton-media.com/en/news/anime-style-sci-fi-action-rpg-haruka-beyond-the-stars-delayed-to-2027-crowdfunding-campaign-announced-to-fund-final-stretch-of-development"
+   ],
+   "acompanhado": false,
+   "atualizado": "2026-12-24"
+  },
   "hitoriasobi": {
    "nome": "HITORIASOBI",
    "data": "2027",
@@ -826,7 +856,7 @@
     "https://www.teamcherry.com.au/blog/holiday2026"
    ],
    "acompanhado": true,
-   "atualizado": "2026-12-23"
+   "atualizado": "2026-12-24"
   },
   "ill": {
    "nome": "ILL",
@@ -1263,7 +1293,7 @@
     "https://www.warframe.com/en/news/prime-resurgence-new-years-event-2027"
    ],
    "acompanhado": true,
-   "atualizado": "2026-12-23"
+   "atualizado": "2026-12-24"
   },
   "mario-tennis-fever-open-torneio": {
    "nome": "Mario Tennis Fever Open (torneio)",
@@ -3417,6 +3447,24 @@
    ],
    "atualizado": "2026-12-11"
   },
+  "crimson-desert-versao-switch-2": {
+   "nome": "Crimson Desert (versão Switch 2)",
+   "data": "",
+   "historico": [],
+   "visto_em": "2026-12-24",
+   "tipo": "jogo",
+   "plataformas": [
+    "Switch 2"
+   ],
+   "estudio": "Pearl Abyss",
+   "confirmada": false,
+   "fonte": [
+    "Eurogamer",
+    "https://www.eurogamer.net/crimson-desert-switch-2-pearl-abyss-new-mmo"
+   ],
+   "acompanhado": false,
+   "atualizado": "2026-12-24"
+  },
   "dawnfire": {
    "nome": "Dawnfire",
    "data": "",
@@ -3569,6 +3617,22 @@
     "https://www.gematsu.com/2026/12/3d-metroidvania-moonblade-the-goddess-of-the-abyss-announced-for-pc"
    ],
    "atualizado": "2026-12-20"
+  },
+  "novo-mmo-desert-pearl-abyss": {
+   "nome": "Novo MMO Desert (Pearl Abyss)",
+   "data": "",
+   "historico": [],
+   "visto_em": "2026-12-24",
+   "tipo": "jogo",
+   "estudio": "Pearl Abyss",
+   "genero": "MMO",
+   "confirmada": false,
+   "fonte": [
+    "Eurogamer",
+    "https://www.eurogamer.net/crimson-desert-switch-2-pearl-abyss-new-mmo"
+   ],
+   "acompanhado": false,
+   "atualizado": "2026-12-24"
   },
   "persona-6": {
    "nome": "Persona 6",
