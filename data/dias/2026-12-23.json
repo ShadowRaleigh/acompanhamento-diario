@@ -4201,6 +4201,27 @@
      ],
      "pub": "2026-12-23",
      "ed": "noite"
+    },
+    {
+     "t": "Defensores de IA aberta se organizam para disputa em Washington",
+     "s": "Pesquisadores, ONGs e empresas, entre elas Hugging Face e Mozilla, formam coalizão para educar o novo Congresso e se opor a leis que consideram equivocadas.",
+     "d": [
+      "A Finney Foundation, antes Bitcoin Policy Institute, criou um canal para coordenar facções pró-código aberto.",
+      "O grupo vê abertura porque a Nvidia, maior aliada do código aberto, está sob investigações e escrutínio do Congresso."
+     ],
+     "peso": 2,
+     "sub": "ia",
+     "flag": "fonte única",
+     "gap": "É uma reportagem da Semafor republicada; os participantes falam sob anonimato em parte.",
+     "pub": "2026-12-23",
+     "src": [
+      [
+       "Hacker News",
+       "https://www.semafor.com/article/12/23/2026/open-source-ai-backers-are-organizing-for-a-washington-fight"
+      ]
+     ],
+     "ed": "manha",
+     "add": "2026-12-25"
     }
    ],
    "more": {
@@ -4349,6 +4370,12 @@
       "Ars Technica rastreia carteiras cripto que enviaram centenas de milhões a Trump e seus filhos.",
       "https://arstechnica.com/tech-policy/2026/12/we-found-the-crypto-wallets-used-to-funnel-hundreds-of-millions-to-trump-and-his-sons",
       "Ars Technica"
+     ],
+     [
+      "I spent three months investigating Pangram's false positives",
+      "HN: três meses investigando os falsos positivos do Pangram",
+      "https://www.xda-developers.com/spent-three-months-investigating-pangram-building-own-ai-detector",
+      "Hacker News"
      ]
     ]
    }

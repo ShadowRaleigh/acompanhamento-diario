@@ -583,6 +583,24 @@
    ],
    "atualizado": "2026-12-10"
   },
+  "path-of-exile-2-evento-karui": {
+   "nome": "Path of Exile 2 – evento Karui",
+   "data": "2026-12-26",
+   "historico": [],
+   "visto_em": "2026-12-25",
+   "tipo": "evento",
+   "plataformas": [
+    "PC"
+   ],
+   "estudio": "Grinding Gear Games",
+   "genero": "RPG de ação",
+   "confirmada": false,
+   "fonte": [
+    "PC Gamer",
+    "https://www.pcgamer.com/games/rpg/on-saturday-path-of-exile-2s-karui-faction-is-set-to-unleash-a-weapon-of-mass-corruption-on-its-foes"
+   ],
+   "atualizado": "2026-12-25"
+  },
   "famitsu-game-kaiwai-idobata-kaigi-2026-transmissao": {
    "nome": "Famitsu Game Kaiwai Idobata Kaigi 2026 (transmissão)",
    "data": "2026-12-27",
@@ -1114,6 +1132,28 @@
     "https://www.nintendolife.com/news/2026/12/the-next-new-entry-in-the-trails-series-launches-on-switch-2-in-2027"
    ]
   },
+  "the-simpsons-hit-run-remake": {
+   "nome": "The Simpsons: Hit & Run (remake)",
+   "data": "2027",
+   "historico": [
+    {
+     "em": "2026-12-25",
+     "de": "2027-T3",
+     "para": "2027"
+    }
+   ],
+   "visto_em": "2026-12-11",
+   "tipo": "jogo",
+   "genero": "Corrida / aventura",
+   "confirmada": false,
+   "fonte": [
+    "VGC",
+    "https://www.videogameschronicle.com/features/the-simpsons-hit-run-remake"
+   ],
+   "atualizado": "2026-12-25",
+   "estudio": "Beenox",
+   "publisher": "Activision"
+  },
   "the-witcher-3-songs-of-the-past": {
    "nome": "The Witcher 3: Songs of the Past",
    "data": "2027",
@@ -1480,6 +1520,25 @@
    ],
    "atualizado": "2026-12-16"
   },
+  "wonderpaws-beta-fechado": {
+   "nome": "WonderPaws – beta fechado",
+   "data": "2027-01-20",
+   "historico": [],
+   "visto_em": "2026-12-25",
+   "tipo": "evento",
+   "plataformas": [
+    "PC"
+   ],
+   "estudio": "Cat Paw Latte",
+   "publisher": "Farlight Games",
+   "genero": "simulação",
+   "confirmada": false,
+   "fonte": [
+    "Automaton",
+    "https://automaton-media.com/en/news/cute-furry-city-life-sim-wonderpaws-is-accepting-closed-beta-testers-on-steam-room-sharing-with-fluffy-friends-in-an-urban-animal-world"
+   ],
+   "atualizado": "2026-12-25"
+  },
   "forza-horizon-6-racers-paradise": {
    "nome": "Forza Horizon 6: Racers Paradise",
    "data": "2027-01-21",
@@ -1785,10 +1844,10 @@
    "visto_em": "2026-12-09",
    "porte": "AAA",
    "fonte": [
-    "80 Level",
-    "https://80.lv/articles/fable-lets-you-marry-multiple-people-but-divorce-costs-your-gold"
+    "IGN",
+    "https://www.ign.com/articles/fable-cant-marry-every-npc-divorce"
    ],
-   "atualizado": "2026-12-23",
+   "atualizado": "2026-12-25",
    "plataformas": [
     "PS5"
    ],
@@ -2093,6 +2152,23 @@
     "https://www.gematsu.com/2026/12/wheelmates-for-ps5-xbox-series-launches-february-17-2027-alongside-dlc-the-attic-trials"
    ],
    "atualizado": "2026-12-15"
+  },
+  "zeverland": {
+   "nome": "Zeverland",
+   "data": "2027-02-17",
+   "historico": [],
+   "visto_em": "2026-12-25",
+   "tipo": "jogo",
+   "plataformas": [
+    "PC"
+   ],
+   "genero": "sobrevivência",
+   "confirmada": false,
+   "fonte": [
+    "Gematsu",
+    "https://www.gematsu.com/2026/12/zeverland-launches-in-early-access-on-february-17-2027"
+   ],
+   "atualizado": "2026-12-25"
   },
   "persona-4-revival": {
    "nome": "Persona 4 Revival",
@@ -3168,20 +3244,6 @@
    ],
    "atualizado": "2026-12-11"
   },
-  "the-simpsons-hit-run-remake": {
-   "nome": "The Simpsons: Hit & Run (remake)",
-   "data": "2027-T3",
-   "historico": [],
-   "visto_em": "2026-12-11",
-   "tipo": "jogo",
-   "genero": "Corrida / aventura",
-   "confirmada": false,
-   "fonte": [
-    "PC Gamer",
-    "https://www.pcgamer.com/gaming-industry/live/news/the-game-awards-2026-live-coverage/"
-   ],
-   "atualizado": "2026-12-11"
-  },
   "the-simpsons-hit-run-remaster": {
    "nome": "The Simpsons: Hit & Run Remaster",
    "data": "2027-T3",
@@ -3725,6 +3787,20 @@
    ],
    "atualizado": "2026-12-19"
   },
+  "raiden-iiidx-collection": {
+   "nome": "Raiden I•II•DX Collection",
+   "data": "",
+   "historico": [],
+   "visto_em": "2026-12-25",
+   "tipo": "jogo",
+   "publisher": "MOSS",
+   "confirmada": false,
+   "fonte": [
+    "Gematsu",
+    "https://www.gematsu.com/2026/12/raiden-i-ii-dx-collection-announced"
+   ],
+   "atualizado": "2026-12-25"
+  },
   "romance-of-the-three-kingdoms-xv": {
    "nome": "Romance of the Three Kingdoms XV",
    "data": "",
@@ -3792,14 +3868,14 @@
     "Switch 2",
     "PC"
    ],
-   "estudio": "Saber Interactive / Mad Head",
+   "estudio": "Saber Interactive",
    "genero": "RPG",
    "porte": "AAA",
    "fonte": [
-    "Eurogamer",
-    "https://www.eurogamer.net/star-wars-knights-of-the-old-republic-remake-no-xbox-game-pass-day-one"
+    "PC Gamer",
+    "https://www.pcgamer.com/games/rpg/knights-of-the-old-republic-remake-took-5-years-to-resurface-because-it-was-too-big-for-its-original-devs-saber-ceo-says"
    ],
-   "atualizado": "2026-12-23",
+   "atualizado": "2026-12-25",
    "confirmada": false
   },
   "steamos-3-10-estavel": {
