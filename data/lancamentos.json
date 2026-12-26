@@ -1168,11 +1168,12 @@
    "estudio": "CD Projekt Red",
    "porte": "AAA",
    "fonte": [
-    "Eurogamer",
-    "https://www.eurogamer.net/witcher-4-1-million-wishlists-lady-gaga"
+    "VGC",
+    "https://www.videogameschronicle.com/features/the-witcher-3-songs-of-the-past-looks-set-to-be-one-of-the-most-impressive-dlcs-in-recent-memory"
    ],
    "acompanhado": true,
-   "atualizado": "2026-12-13"
+   "atualizado": "2026-12-26",
+   "confirmada": false
   },
   "the-witcher-3-terceira-expansao": {
    "nome": "The Witcher 3: terceira expansão",
@@ -2309,6 +2310,21 @@
     "https://www.gamingonlinux.com/2026/12/devolver-digital-to-publish-medieval-zombie-survival-sim-god-save-birmingham"
    ],
    "atualizado": "2026-12-22"
+  },
+  "heaven-burns-red-capitulo-final-da-historia-principal": {
+   "nome": "Heaven Burns Red (capítulo final da história principal)",
+   "data": "2027-03",
+   "historico": [],
+   "visto_em": "2026-12-26",
+   "tipo": "atualizacao",
+   "estudio": "Wright Flyer Studios",
+   "publisher": "Key",
+   "confirmada": false,
+   "fonte": [
+    "Automaton",
+    "https://automaton-media.com/en/news/heaven-burns-reds-final-main-story-chapter-drops-in-march-2027-bringing-its-five-year-narrative-to-a-conclusion"
+   ],
+   "atualizado": "2026-12-26"
   },
   "marathon-free-starter-edition": {
    "nome": "Marathon: Free Starter Edition",
@@ -3624,6 +3640,22 @@
    ],
    "acompanhado": true,
    "atualizado": "2026-12-19"
+  },
+  "grand-theft-auto-vi-versao-oficial-para-pc": {
+   "nome": "Grand Theft Auto VI (versão oficial para PC)",
+   "data": "",
+   "historico": [],
+   "visto_em": "2026-12-26",
+   "tipo": "jogo",
+   "estudio": "Rockstar Games",
+   "publisher": "Take-Two",
+   "porte": "AAA",
+   "fonte": [
+    "Tom’s Hardware",
+    "https://www.tomshardware.com/video-games/pc-gaming/gta-6-pc-mod-slashes-load-times-by-67-percent-from-38-3-to-12-5-seconds-update-works-on-vodka-and-larp-more-better-launchers-allows-you-to-jump-into-game-in-under-13-seconds"
+   ],
+   "acompanhado": true,
+   "atualizado": "2026-12-26"
   },
   "guild-wars-3": {
    "nome": "Guild Wars 3",
