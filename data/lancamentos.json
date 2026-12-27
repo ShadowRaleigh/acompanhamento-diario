@@ -745,6 +745,21 @@
    "confirmada": false,
    "atualizado": "2026-12-17"
   },
+  "clockwork-revolution": {
+   "nome": "Clockwork Revolution",
+   "data": "2027",
+   "historico": [],
+   "visto_em": "2026-12-27",
+   "tipo": "jogo",
+   "estudio": "inXile Entertainment",
+   "genero": "RPG",
+   "confirmada": false,
+   "fonte": [
+    "IGN",
+    "https://www.ign.com/articles/what-to-expect-from-xbox-in-2027"
+   ],
+   "atualizado": "2026-12-27"
+  },
   "crazy-taxi-remake": {
    "nome": "Crazy Taxi (remake)",
    "data": "2027",
@@ -1262,6 +1277,25 @@
    "estudio": "FreeRange Games",
    "publisher": "Void Interactive",
    "genero": "tiro tático"
+  },
+  "forza-horizon-6-primeira-expansao": {
+   "nome": "Forza Horizon 6: primeira expansão",
+   "data": "2027-01",
+   "historico": [],
+   "visto_em": "2026-12-27",
+   "tipo": "atualizacao",
+   "plataformas": [
+    "Xbox",
+    "PC",
+    "PS5"
+   ],
+   "estudio": "Playground Games",
+   "confirmada": false,
+   "fonte": [
+    "IGN",
+    "https://www.ign.com/articles/what-to-expect-from-xbox-in-2027"
+   ],
+   "atualizado": "2026-12-27"
   },
   "sekiro-no-defeat-serie-de-tv": {
    "nome": "Sekiro: No Defeat (série de TV)",
@@ -1849,33 +1883,6 @@
    "porte": "indie",
    "confirmada": false
   },
-  "fable": {
-   "nome": "Fable",
-   "data": "2027-02",
-   "historico": [
-    {
-     "em": "2026-12-23",
-     "de": "2027-02-23",
-     "para": "2027-02"
-    }
-   ],
-   "visto_em": "2026-12-09",
-   "porte": "AAA",
-   "fonte": [
-    "IGN",
-    "https://www.ign.com/articles/fable-cant-marry-every-npc-divorce"
-   ],
-   "atualizado": "2026-12-25",
-   "plataformas": [
-    "PS5"
-   ],
-   "estudio": "Playground Games",
-   "confirmada": false,
-   "acompanhado": true,
-   "tipo": "jogo",
-   "publisher": "Xbox Game Studios",
-   "genero": "RPG"
-  },
   "midnight-horde": {
    "nome": "Midnight Horde",
    "data": "2027-02",
@@ -2273,6 +2280,40 @@
     "https://www.gamesindustry.biz/new-games-showcase-discovery-games-week-to-take-place-in-february-2027"
    ],
    "atualizado": "2026-12-14"
+  },
+  "fable": {
+   "nome": "Fable",
+   "data": "2027-02-23",
+   "historico": [
+    {
+     "em": "2026-12-23",
+     "de": "2027-02-23",
+     "para": "2027-02"
+    },
+    {
+     "em": "2026-12-27",
+     "de": "2027-02",
+     "para": "2027-02-23"
+    }
+   ],
+   "visto_em": "2026-12-09",
+   "porte": "AAA",
+   "fonte": [
+    "IGN",
+    "https://www.ign.com/articles/what-to-expect-from-xbox-in-2027"
+   ],
+   "atualizado": "2026-12-27",
+   "plataformas": [
+    "Xbox",
+    "PC",
+    "PS5"
+   ],
+   "estudio": "Playground Games",
+   "confirmada": false,
+   "acompanhado": true,
+   "tipo": "jogo",
+   "publisher": "Xbox Game Studios",
+   "genero": "RPG de ação"
   },
   "the-detectorist-guild": {
    "nome": "The Detectorist Guild",
@@ -2987,8 +3028,14 @@
   },
   "god-of-war-laufey": {
    "nome": "God of War Laufey",
-   "data": "2027-05-20",
-   "historico": [],
+   "data": "2027-05",
+   "historico": [
+    {
+     "em": "2026-12-27",
+     "de": "2027-05-20",
+     "para": "2027-05"
+    }
+   ],
    "visto_em": "2026-12-11",
    "tipo": "jogo",
    "plataformas": [
@@ -3001,9 +3048,9 @@
    "confirmada": false,
    "fonte": [
     "Push Square",
-    "https://www.pushsquare.com/guides/ps5-release-dates"
+    "https://www.pushsquare.com/news/2026/12/rumour-naughty-dogs-intergalactic-ps5-release-date-narrowed-down"
    ],
-   "atualizado": "2026-12-22"
+   "atualizado": "2026-12-27"
   },
   "persona-4-revival-switch-2": {
    "nome": "Persona 4 Revival (Switch 2)",
@@ -3223,6 +3270,25 @@
    ],
    "atualizado": "2026-12-11"
   },
+  "intergalactic-the-heretic-prophet": {
+   "nome": "Intergalactic: The Heretic Prophet",
+   "data": "2027-T3",
+   "historico": [],
+   "visto_em": "2026-12-27",
+   "tipo": "jogo",
+   "plataformas": [
+    "PS5"
+   ],
+   "estudio": "Naughty Dog",
+   "publisher": "Sony",
+   "porte": "AAA",
+   "confirmada": false,
+   "fonte": [
+    "Push Square",
+    "https://www.pushsquare.com/news/2026/12/rumour-naughty-dogs-intergalactic-ps5-release-date-narrowed-down"
+   ],
+   "atualizado": "2026-12-27"
+  },
   "resident-evil-veronica": {
    "nome": "Resident Evil Veronica",
    "data": "2027-T3",
@@ -3291,6 +3357,21 @@
     "https://www.gematsu.com/2026/12/the-simpsons-hit-run-remake-announced-for-ps5-xbox-series-switch-2-and-pc"
    ],
    "atualizado": "2026-12-11"
+  },
+  "duskers-2": {
+   "nome": "Duskers 2",
+   "data": "2027-T4",
+   "historico": [],
+   "visto_em": "2026-12-27",
+   "tipo": "jogo",
+   "estudio": "Misfit Attic",
+   "porte": "indie",
+   "confirmada": false,
+   "fonte": [
+    "Rock Paper Shotgun",
+    "https://www.rockpapershotgun.com/julians-most-anticipated-pc-games-for-2027"
+   ],
+   "atualizado": "2026-12-27"
   },
   "kingdom-hearts-iv": {
    "nome": "Kingdom Hearts IV",
@@ -3822,6 +3903,21 @@
    ],
    "atualizado": "2026-12-20"
   },
+  "no-law": {
+   "nome": "No Law",
+   "data": "",
+   "historico": [],
+   "visto_em": "2026-12-27",
+   "tipo": "jogo",
+   "estudio": "Neon Giant",
+   "porte": "AA",
+   "confirmada": false,
+   "fonte": [
+    "Rock Paper Shotgun",
+    "https://www.rockpapershotgun.com/julians-most-anticipated-pc-games-for-2027"
+   ],
+   "atualizado": "2026-12-27"
+  },
   "novo-mmo-desert-pearl-abyss": {
    "nome": "Novo MMO Desert (Pearl Abyss)",
    "data": "",
@@ -4008,6 +4104,24 @@
    ],
    "atualizado": "2026-12-21"
   },
+  "the-elder-scrolls-6-sentinel": {
+   "nome": "The Elder Scrolls 6: Sentinel",
+   "data": "",
+   "historico": [],
+   "visto_em": "2026-12-27",
+   "tipo": "jogo",
+   "estudio": "Bethesda Game Studios",
+   "publisher": "Bethesda",
+   "genero": "RPG",
+   "porte": "AAA",
+   "confirmada": false,
+   "fonte": [
+    "IGN",
+    "https://www.ign.com/articles/what-to-expect-from-xbox-in-2027"
+   ],
+   "acompanhado": true,
+   "atualizado": "2026-12-27"
+  },
   "the-legend-of-heroes-trails-from-zero-remake": {
    "nome": "The Legend of Heroes: Trails from Zero (remake)",
    "data": "",
@@ -4083,6 +4197,21 @@
     "PC"
    ]
   },
+  "thief-reign-of-ash": {
+   "nome": "Thief: Reign of Ash",
+   "data": "",
+   "historico": [],
+   "visto_em": "2026-12-27",
+   "tipo": "jogo",
+   "genero": "card game",
+   "porte": "indie",
+   "confirmada": false,
+   "fonte": [
+    "Rock Paper Shotgun",
+    "https://www.rockpapershotgun.com/julians-most-anticipated-pc-games-for-2027"
+   ],
+   "atualizado": "2026-12-27"
+  },
   "total-war-warhammer-40-000": {
    "nome": "Total War: Warhammer 40,000",
    "data": "",
@@ -4102,6 +4231,22 @@
     "https://www.pcgamer.com/gaming-industry/live/news/the-game-awards-2026-live-coverage/"
    ],
    "atualizado": "2026-12-11"
+  },
+  "wolfenstein-3": {
+   "nome": "Wolfenstein 3",
+   "data": "",
+   "historico": [],
+   "visto_em": "2026-12-27",
+   "tipo": "jogo",
+   "estudio": "MachineGames",
+   "publisher": "Bethesda",
+   "confirmada": false,
+   "fonte": [
+    "IGN",
+    "https://www.ign.com/articles/what-to-expect-from-xbox-in-2027"
+   ],
+   "acompanhado": true,
+   "atualizado": "2026-12-27"
   }
  }
 }
