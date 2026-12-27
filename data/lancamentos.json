@@ -660,6 +660,23 @@
    "acompanhado": false,
    "atualizado": "2026-12-24"
   },
+  "fortnite-x-o-senhor-dos-aneis": {
+   "nome": "Fortnite x O Senhor dos Anéis",
+   "data": "2026-12-31",
+   "historico": [],
+   "visto_em": "2026-12-27",
+   "tipo": "evento",
+   "plataformas": [
+    "Switch 2"
+   ],
+   "estudio": "Epic Games",
+   "confirmada": false,
+   "fonte": [
+    "Nintendo Life",
+    "https://www.nintendolife.com/news/2026/12/the-lord-of-the-rings-journeys-into-fortnites-next-update"
+   ],
+   "atualizado": "2026-12-27"
+  },
   "armored-core-prisoner-s-vigil": {
    "nome": "Armored Core: Prisoner's Vigil",
    "data": "2027",
@@ -2866,28 +2883,6 @@
    ],
    "atualizado": "2026-12-10"
   },
-  "mega-man-dual-override": {
-   "nome": "Mega Man: Dual Override",
-   "data": "2027-04-23",
-   "historico": [],
-   "visto_em": "2026-12-17",
-   "tipo": "jogo",
-   "plataformas": [
-    "PS5",
-    "PS4",
-    "Xbox Series X|S",
-    "Switch",
-    "Switch 2"
-   ],
-   "publisher": "Capcom",
-   "genero": "ação",
-   "confirmada": true,
-   "fonte": [
-    "PlayStation Blog",
-    "https://blog.playstation.com"
-   ],
-   "atualizado": "2026-12-17"
-  },
   "injustice-3": {
    "nome": "Injustice 3",
    "data": "2027-04-27",
@@ -2918,6 +2913,24 @@
     "PS5"
    ],
    "estudio": "NetherRealm Studios"
+  },
+  "sugar-lies": {
+   "nome": "Sugar Lies",
+   "data": "2027-04-28",
+   "historico": [],
+   "visto_em": "2026-12-27",
+   "tipo": "jogo",
+   "plataformas": [
+    "Switch"
+   ],
+   "genero": "visual novel",
+   "porte": "indie",
+   "confirmada": false,
+   "fonte": [
+    "Gematsu",
+    "https://www.gematsu.com/2026/12/sugar-lies-for-switch-launches-april-28-2027"
+   ],
+   "atualizado": "2026-12-27"
   },
   "lords-of-the-fallen-2": {
    "nome": "Lords of the Fallen 2",
@@ -3766,6 +3779,31 @@
    "historico": [],
    "visto_em": "2026-12-09",
    "atualizado": "2026-12-09"
+  },
+  "mega-man-dual-override": {
+   "nome": "Mega Man: Dual Override",
+   "data": "",
+   "historico": [
+    {
+     "em": "2026-12-27",
+     "de": "2027-04-23",
+     "para": ""
+    }
+   ],
+   "visto_em": "2026-12-17",
+   "tipo": "jogo",
+   "plataformas": [
+    "Switch"
+   ],
+   "publisher": "Capcom",
+   "genero": "ação",
+   "confirmada": false,
+   "fonte": [
+    "Nintendo Life",
+    "https://www.nintendolife.com/news/2026/12/mega-man-team-hopes-to-celebrate-series-40th-anniversary-with-lots-of-good-news"
+   ],
+   "atualizado": "2026-12-27",
+   "estudio": "Capcom"
   },
   "moonblade-the-goddess-of-the-abyss": {
    "nome": "Moonblade: The Goddess of the Abyss",
