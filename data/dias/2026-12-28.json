@@ -1,0 +1,1623 @@
+{
+ "data": "2026-12-28",
+ "edicoes": [
+  {
+   "tipo": "manha",
+   "hora": "09:32",
+   "tldr": [
+    "Os EUA bombardearam Havana na madrugada desta segunda, com 32 bombas de F-35 em uma instalação militar e um estaleiro, e Trump ameaça um ataque maior se Cuba reagir; é a primeira ação militar americana contra a ilha desde 1961.",
+    "O ataque a Cuba foi condenado por China, Rússia e Brasil, e o Itamaraty pediu fim do bloqueio, enquanto Havana nega ter armas ofensivas e fala em um ferido.",
+    "Trump deixou a lei que aperta o controle de chips de IA virar lei sem assinatura em 1º de janeiro, o que veda B200 e B300 da Nvidia à China e já é citado como pressão sobre Nvidia, AMD e fabricantes de equipamento.",
+    "Os futuros de Nova York caíram, o dólar subiu e Trump atacou o Fed, que subiu os juros em dezembro para 4,00%–4,25%, antes da ata na quarta.",
+    "No Brasil, o Focus manteve juros de 12,75% e PIB de 0,60% para 2027, o STF entra em 2027 com a decisão sobre investigar Moraes e outros ministros no Caso Master, e a CBAt pede largada mais cedo na São Silvestre por causa do calor.",
+    "A Sérvia elegeu o professor Radomir Saičić presidente com 84,7% e Bangladesh barrou a volta de Hasina.",
+    "Em jogos, médicos de emergência pediram à Rockstar mudanças no GTA 6, e a Famitsu trouxe Kingdom Hearts 4 em 2027; em tecnologia, Linux 7.5 avança e a Megaspeed foi acusada em Singapura."
+   ],
+   "rodape": "O catálogo veio forte em Cuba e chips, mas fino em jogos (só 20 itens, sem Valve, FromSoftware, Team Cherry nem Sandfall) e em desenvolvimento de jogos, e Bloomberg, FT, NYT e várias fontes de games vieram só em manchete ou com erro 403 (Gematsu, VGC), então parte dos jogos e do mercado ficou só em manchete. Não havia e-mail novo do Fool desde a edição de ontem; as análises do Fool aqui vêm do catálogo. Faltaram fontes oficiais do governo brasileiro (Planalto, Câmara, STF) e do Departamento de Estado dos EUA, e as cotações do coletor são de 24/12."
+  }
+ ],
+ "secoes": [
+  {
+   "id": "mundo",
+   "name": "Mundo",
+   "title": "Mundo",
+   "items": [
+    {
+     "t": "Cuba: EUA bombardeiam Havana e Trump diz que o ataque foi “completamente bem-sucedido”",
+     "s": "É a primeira ação militar americana contra Cuba desde a Baía dos Porcos, em 1961: caças F-35 atingiram uma instalação militar e um estaleiro no porto de Havana, e Trump ameaça um ataque “muito mais forte” se Cuba reagir.",
+     "peso": 1,
+     "fio": "cuba-eua",
+     "pub": "2026-12-28",
+     "p": [
+      "Na madrugada de segunda-feira (28), por volta das 2h no horário da costa leste americana, Donald Trump anunciou numa rede social que o Comando Sul dos EUA fez um “ataque de precisão” para eliminar o programa cubano de drones e mísseis ofensivos. Segundo o secretário de Defesa, Pete Hegseth, a operação foi feita por caças F-35 e atingiu drones aéreos e navais; Trump disse à Fox News que foram lançadas 32 bombas e que a aviação cubana não disparou contra os aviões. Fontes do governo ouvidas pela CBS descreveram a operação como limitada, contra quatro galpões, e disseram que não há novos ataques planejados.",
+      "O governo cubano dá outra versão. O presidente Miguel Díaz-Canel afirmou que o alvo foi uma instalação do sistema empresarial das Forças Armadas, que o ataque deixou um ferido e um incêndio pequeno já controlado, e que o pretexto americano é “falso”: Cuba, diz ele, não adquiriu nem desenvolveu armas ofensivas contra os EUA. Ele também disse que Havana fará o possível para evitar uma escalada, mas não abre mão do direito de se defender. Nenhum dos textos coletados traz verificação independente dos danos nem prova pública dos drones citados pelos EUA.",
+      "O ataque fecha uma semana de escalada: aviões-tanque reposicionados para a Flórida, um navio de guerra perto da costa e congressistas dos dois partidos cobrando autorização do Congresso para qualquer ação. Trump disse ao Wall Street Journal que não busca novos ataques, mas mudou o tom ao New York Times, dizendo que serão necessárias pessoas para “administrar o país” sem detalhar mudança de regime. A pergunta que fica é se a ação foi um golpe pontual ou o primeiro passo de uma campanha para derrubar o governo de Havana, e o que o Congresso fará."
+     ],
+     "d": [
+      "Trump disse que a ordem foi dada de Mar-a-Lago, com Rubio, Hegseth e o chefe do Estado-Maior; a CBS informou que a operação começou às 7h GMT, fora do espaço aéreo cubano.",
+      "A FAA proibiu companhias americanas de sobrevoar Cuba até 19h GMT e a UE proibiu as europeias até 4 de janeiro; a Lufthansa evita o espaço aéreo de Havana por pelo menos 24 horas.",
+      "A Casa Branca e Rubio dizem que o ataque era necessário por causa de uma ameaça à segurança nacional; a chancelaria cubana fala em agressão e violação da Carta da ONU."
+     ],
+     "why": "Pesa no risco geopolítico: futuros de Nova York caíram e o dólar subiu logo após o anúncio, o que afeta as ações da carteira.",
+     "next": "Se Cuba responder militarmente, Trump promete resposta mais dura; observe a reação do Congresso e a abertura de Nova York.",
+     "gap": "Os textos coletados não trazem número independente de vítimas, extensão dos danos nem prova dos drones. Não há confirmação de fonte neutra sobre o ferido.",
+     "src": [
+      [
+       "Al Jazeera",
+       "https://www.aljazeera.com/news/2026/12/28/trump-says-us-launched-strike-against-cuba"
+      ],
+      [
+       "BBC",
+       "https://www.bbc.co.uk/news/articles/ckz66p2x3lzeo"
+      ],
+      [
+       "DW",
+       "https://www.dw.com/en/us-strikes-cuba-drone-facility-trump-says/live-80303551"
+      ],
+      [
+       "France 24",
+       "https://www.france24.com/en/americas/20261228-chance-to-free-cuba-trump-announces-us-precision-strike-on-the-port-of-havana"
+      ],
+      [
+       "NPR",
+       "https://www.npr.org/2026/12/28/nx-s1-6093249/trump-cuba-us-strike"
+      ],
+      [
+       "CNBC",
+       "https://www.cnbc.com/2026/12/28/cuba-precision-strike-trump-missile.html"
+      ],
+      [
+       "g1",
+       "https://g1.globo.com/mundo/noticia/2026/12/28/presidente-cuba-reage-ataque-militar-eua.ghtml"
+      ],
+      [
+       "InfoMoney",
+       "https://www.infomoney.com.br/mundo/trump-diz-que-eua-tiveram-que-retirar-grande-quantidade-de-armas-de-cuba"
+      ]
+     ],
+     "ed": "manha"
+    },
+    {
+     "t": "Cuba: China, Rússia, França e Brasil reagem; Alemanha fica dividida",
+     "s": "Pequim “condena fortemente” o ataque e Moscou o chama de “sem provocação”, enquanto Paris pede desescalada e a política alemã se divide entre entender a preocupação americana e criticar o ataque.",
+     "peso": 2,
+     "fio": "cuba-eua",
+     "pub": "2026-12-28",
+     "d": [
+      "China diz que os EUA recorreram de novo à força contra um Estado soberano e promete apoio a Havana na defesa da soberania; o Kremlin, pelo assessor Yuri Ushakov, chama o ataque de “sem precedentes” e não provocado.",
+      "A França expressou “grave preocupação” e pediu desescalada, contenção e diálogo, lembrando a responsabilidade dos membros permanentes do Conselho de Segurança.",
+      "Na Alemanha, o porta-voz de política externa da CDU/CSU, Jürgen Hardt, disse que a preocupação americana com os drones cubanos deve ser levada a sério; o texto da DW registra que os políticos alemães estão divididos.",
+      "Cubano-americanos comemoraram em Miami, segundo a DW; o secretário de Estado Marco Rubio escreveu que os cubanos “merecem liberdade”."
+     ],
+     "next": "Observe se Rússia e China vão além das notas de condenação.",
+     "gap": "Não há posição da União Europeia como bloco nem de países latino-americanos além do Brasil nos textos lidos.",
+     "src": [
+      [
+       "France 24 (ao vivo)",
+       "https://www.france24.com/en/americas/20261228-us-military-launches-a-precision-strike-against-cuba-trump-announces"
+      ],
+      [
+       "DW (Alemanha)",
+       "https://www.dw.com/en/germany-news-arms-exports-hit-record-high-in-2026/live-80302889"
+      ],
+      [
+       "Al Jazeera",
+       "https://www.aljazeera.com/news/2026/12/28/trump-says-us-launched-strike-against-cuba"
+      ]
+     ],
+     "ed": "manha"
+    },
+    {
+     "t": "Sérvia: professor apoiado pelos estudantes elege-se presidente com 84,7% dos votos",
+     "s": "Radomir Saičić, químico sem experiência política, vence a eleição sem candidato do partido de Vučić, que boicotou, e consolida a virada de poder em Belgrado depois de 14 anos.",
+     "peso": 2,
+     "fio": "serbia-eleicao",
+     "pub": "2026-12-28",
+     "d": [
+      "Segundo a comissão eleitoral citada pela Al Jazeera, Saičić teve 84,7%, e o ministro do Interior Ivica Dačić ficou em segundo, com cerca de 9%; o SNS de Vučić não lançou candidato.",
+      "O movimento estudantil já tinha vencido as legislativas de outubro, com 140 das 250 cadeiras, e indicou Dejan Šošić como primeiro-ministro; a promessa é reformas democráticas que podem reaproximar o país da União Europeia.",
+      "O Guardian aponta que as posições nacionalistas de Saičić abrem um debate dentro do movimento estudantil."
+     ],
+     "next": "Posse do presidente e formação do governo de Šošić.",
+     "gap": "Os textos não informam a data da posse nem o comparecimento final.",
+     "src": [
+      [
+       "Al Jazeera",
+       "https://www.aljazeera.com/news/2026/12/28/political-earthquake-serbia-elects-student-backed-professor-as-president"
+      ],
+      [
+       "DW",
+       "https://www.dw.com/en/serbia-s-student-movement-declares-victory-in-presidential-election/a-80299723"
+      ],
+      [
+       "The Guardian",
+       "https://www.theguardian.com/world/2026/dec/28/serbia-student-movement-president-radomir-saicic-election"
+      ]
+     ],
+     "ed": "manha"
+    },
+    {
+     "t": "Bangladesh: Hasina é barrada na fronteira e diz que vai tentar de novo",
+     "s": "A ex-premiê, condenada à morte, chegou ao lado indiano da fronteira, disse ter encontrado o portão trancado com corrente e promete nova tentativa no próximo mês.",
+     "peso": 2,
+     "fio": "bangladesh-hasina",
+     "pub": "2026-12-28",
+     "d": [
+      "Hasina, 79 anos, foi condenada à morte em novembro de 2025 por ordenar a repressão que a ONU estima ter matado cerca de 1.400 pessoas; o promotor-chefe do tribunal disse à Reuters que a sentença seria executada se ela entrasse.",
+      "Ela afirmou que o portão foi bloqueado por contêineres e uma corrente; o filho dela disse que ela dificilmente tentará de novo antes de o governo mudar, e a manchete do FT diz que ela promete tentar de novo no mês que vem.",
+      "O Guardian cita nova onda de violência política em Bangladesh."
+     ],
+     "next": "Nova tentativa citada para janeiro.",
+     "gap": "Os textos não trazem a versão oficial de Dhaka sobre o bloqueio.",
+     "src": [
+      [
+       "BBC",
+       "https://www.bbc.co.uk/news/articles/cm755z9y31plo"
+      ],
+      [
+       "DW",
+       "https://www.dw.com/en/ousted-pm-sheikh-hasina-fails-to-cross-into-bangladesh/a-80302475"
+      ],
+      [
+       "France 24",
+       "https://www.france24.com/en/asia-pacific/20261228-ousted-bangladesh-pm-hasina-arrives-at-india-border-ahead-of-planned-return-home"
+      ],
+      [
+       "The Guardian",
+       "https://www.theguardian.com/world/2026/dec/28/ousted-prime-minister-sheikh-hasina-denied-entry-into-bangladesh"
+      ],
+      [
+       "Financial Times",
+       "https://www.ft.com/content/ce88ac63-65c9-454a-8104-867a8dd953ef"
+      ]
+     ],
+     "ed": "manha"
+    },
+    {
+     "t": "Israel: Eisenkot cria força-tarefa contra violência depois de 100 presos em protesto de Netanyahu",
+     "s": "O premiê Gadi Eisenkot ordenou uma equipe interministerial sob o vice-premiê Yoram Cohen para tratar de violência e incitamento, depois do terceiro protesto semanal convocado por Netanyahu.",
+     "peso": 2,
+     "fio": "israel-protestos",
+     "pub": "2026-12-28",
+     "d": [
+      "A polícia diz que 31 policiais ficaram feridos e 100 pessoas foram presas no sábado; um carro de polícia foi incendiado, o segundo caso em uma semana.",
+      "Eisenkot disse que a manifestação mostrou “a democracia no seu melhor” e, ao lado disso, a violência; o governo está no cargo desde 10 de dezembro."
+     ],
+     "next": "Primeiros resultados da força-tarefa e novo protesto no próximo sábado.",
+     "gap": "O texto não traz a posição de Netanyahu sobre a força-tarefa.",
+     "src": [
+      [
+       "France 24",
+       "https://www.france24.com/en/asia-pacific/20261228-eisenkot-orders-task-force-to-tackle-violence-after-100-arrested-during-anti-govt-riots"
+      ]
+     ],
+     "ed": "manha"
+    },
+    {
+     "t": "Ucrânia faz o primeiro ataque à Rússia só com mísseis próprios",
+     "s": "Zelensky diz que mísseis cruzeiro FP-5 e Neptune e balísticos Sapsan e FP-7 atingiram uma fábrica de eletrônicos em Karachev, a cerca de 120 km da fronteira, antes da segunda trégua de Ano-Novo.",
+     "peso": 2,
+     "fio": "ucrania-paz",
+     "pub": "2026-12-27",
+     "d": [
+      "O alvo seria a fábrica Elektrodetal, que fornece eletrônica para mísseis russos; o governador de Briansk disse que três pessoas ficaram feridas e não citou a fábrica.",
+      "A luta voltou depois da primeira das três tréguas curtas, e Zelensky avisa de um possível ataque “maciço” antes da véspera de Ano-Novo, quando começa a segunda trégua."
+     ],
+     "next": "Segunda trégua prevista para a véspera de Ano-Novo.",
+     "gap": "Não há confirmação russa do alvo nem dos danos.",
+     "flag": "fonte única",
+     "src": [
+      [
+       "BBC",
+       "https://www.bbc.co.uk/news/articles/cx2447z85m8do"
+      ]
+     ],
+     "ed": "manha"
+    },
+    {
+     "t": "Trump chama Taiwan de parte da China ao atacar a lei de chips, e Taipé reage",
+     "s": "Em post contra a lei de controle de exportações, Trump escreveu que quase todos os chips são feitos “na China (Taiwan!)”; o ministério das Relações Exteriores de Taiwan respondeu que “Taiwan é Taiwan”.",
+     "peso": 2,
+     "fio": "chips-exportacao",
+     "pub": "2026-12-28",
+     "d": [
+      "Segundo o Axios citado pelo Poder360, uma mensagem em nome de Trump a congressistas republicanos disse que a lei tornaria um ataque chinês a Taiwan “inevitável” e pediu reunião de emergência.",
+      "Pequim pediu cautela e diz que Taiwan é assunto interno; Trump já tinha chamado chips taiwaneses de “feitos na China” neste mês. A posição foge da política histórica dos EUA, que não endossa a soberania chinesa sobre a ilha."
+     ],
+     "why": "TSMC e a cadeia de chips de Taiwan sustentam Nvidia, AMD e ASML, da carteira.",
+     "src": [
+      [
+       "Al Jazeera",
+       "https://www.aljazeera.com/news/2026/12/28/taiwan-rejects-erroneous-remarks-after-trump-post-calls-it-part-of-china"
+      ],
+      [
+       "Poder360",
+       "https://www.poder360.com.br/poder-internacional/trump-diz-que-limitar-chips-a-china-pode-levar-a-3a-guerra-mundial"
+      ]
+     ],
+     "ed": "manha"
+    },
+    {
+     "t": "Beirute: explosões na zona sul seriam reação química em fábrica, diz o Hezbollah",
+     "s": "Três explosões fizeram moradores fugirem e gerou relatos de ataque israelense, mas o Hezbollah e um oficial israelense negaram ataque; o grupo atribui o caso a uma fábrica de sapatos.",
+     "peso": 2,
+     "fio": "libano-hezbollah",
+     "pub": "2026-12-28",
+     "d": [
+      "O Hezbollah diz que uma reação química numa fábrica de sapatos em Dahiyeh causou as explosões; Israel nega ter atacado Beirute.",
+      "Separadamente, um ataque aéreo atingiu um prédio em Nabi Sheet, no leste do Líbano, segundo a Al Jazeera."
+     ],
+     "gap": "Causa das explosões não verificada de forma independente.",
+     "flag": "não confirmado",
+     "src": [
+      [
+       "France 24",
+       "https://www.france24.com/en/middle-east/20261228-live-explosions-in-south-beirut-caused-by-factory-chemical-reaction-hezbollah-says"
+      ]
+     ],
+     "ed": "manha"
+    },
+    {
+     "t": "Haiti barra dois ex-presidentes e a viúva de Moïse da eleição de 2027",
+     "s": "O conselho eleitoral aprovou 19 de 31 candidatos presidenciais e excluiu Michel Martelly, Jocelerme Privert e Martine Moïse; a lista final sai em 18 de janeiro e a eleição é em 18 de julho de 2027.",
+     "peso": 2,
+     "pub": "2026-12-28",
+     "d": [
+      "Os excluídos podem recorrer até a divulgação da lista final.",
+      "É a primeira eleição nacional em uma década, com cerca de 1,5 milhão de deslocados entre 11 milhões de habitantes e dúvidas sobre a viabilidade do pleito."
+     ],
+     "next": "Lista final em 18 de janeiro.",
+     "src": [
+      [
+       "France 24",
+       "https://www.france24.com/en/americas/20261228-haiti-2027-elections-former-presidents-barred"
+      ]
+     ],
+     "ed": "manha"
+    },
+    {
+     "t": "Camarões: 21 morrem em tumulto antes de show e organizadores são detidos",
+     "s": "O estádio de Ngoa-Ekelle, com capacidade para 5.000, recebeu muito mais gente; o governo cita um sistema de ingressos não oficial.",
+     "peso": 2,
+     "pub": "2026-12-28",
+     "d": [
+      "Há 31 feridos, todos estáveis, e a gravadora de Tiakola cancelou o resto da turnê africana."
+     ],
+     "src": [
+      [
+       "BBC",
+       "https://www.bbc.co.uk/news/articles/c3n0019vj08do"
+      ]
+     ],
+     "ed": "manha"
+    },
+    {
+     "t": "Japão enforca dois condenados, entre eles o autor do massacre de 2016 em um centro para deficientes",
+     "s": "Satoshi Uematsu, que matou 19 pessoas, foi executado junto de Shozo Nishiyama na segunda rodada de execuções sob a premiê Sanae Takaichi; 97 seguem no corredor da morte.",
+     "peso": 2,
+     "pub": "2026-12-28",
+     "src": [
+      [
+       "Al Jazeera",
+       "https://www.aljazeera.com/news/2026/12/28/japan-executes-two-death-row-inmates-local-media-report"
+      ]
+     ],
+     "ed": "manha"
+    },
+    {
+     "t": "Alemanha: exportações de armas passam de € 20 bilhões em 2026, segundo dados preliminares",
+     "s": "A DW cita aumento de 55% sobre o recorde anterior; o mesmo texto aponta desemprego em torno de 3 milhões e recuperação só a partir de meados do ano.",
+     "peso": 2,
+     "pub": "2026-12-28",
+     "flag": "fonte única",
+     "src": [
+      [
+       "DW",
+       "https://www.dw.com/en/germany-news-arms-exports-hit-record-high-in-2026/live-80302889"
+      ]
+     ],
+     "ed": "manha"
+    }
+   ],
+   "more": {
+    "label": "Mais manchetes (não checadas)",
+    "rows": [
+     [
+      "As Yemen’s war escalates, consumers cut spending and businesses suffer",
+      "Iêmen: consumidores cortam gastos com a guerra.",
+      "https://www.aljazeera.com/features/2026/12/28/as-yemens-war-escalates-consumers-cut-spending-and-businesses-suffer?traffic_source=rss",
+      "Al Jazeera"
+     ],
+     [
+      "Are Kurdish gains unraveling across the Middle East?",
+      "Os ganhos curdos recuam na Turquia, Síria e Iraque.",
+      "https://www.dw.com/en/are-kurdish-gains-unraveling-across-the-middle-east/a-80073867?maca=en-rss-en-all-1573-rdf",
+      "DW"
+     ],
+     [
+      "India news: Banks face cyberattacks, Saraswat Bank latest hit",
+      "Índia: ataque cibernético atinge o banco Saraswat.",
+      "https://www.dw.com/en/india-news-banks-face-cyberattacks-saraswat-bank-latest-hit/live-80302572?maca=en-rss-en-all-1573-rdf",
+      "DW"
+     ],
+     [
+      "Germany: One dead, several missing after apartment building collapses",
+      "Alemanha: prédio desaba em Leverkusen, com um morto.",
+      "https://www.dw.com/en/germany-one-dead-several-missing-after-apartment-building-collapses/a-80303577?maca=en-rss-en-all-1573-rdf",
+      "DW"
+     ],
+     [
+      "6 Injured in Suspected Targeted Attack at California Sikh Temple",
+      "Seis feridos em suposto ataque a templo sikh na Califórnia.",
+      "https://www.nytimes.com/2026/12/27/us/california-sikh-temple-shooting-french-camp.html",
+      "NYT"
+     ],
+     [
+      "Powerful Storm Set to Batter the Northeast With Rain, Snow and High Winds",
+      "Tempestade forte deve atingir o Nordeste dos EUA.",
+      "https://www.nytimes.com/2026/12/27/weather/noreaster-storm-snow-rain-wind.html",
+      "NYT"
+     ],
+     [
+      "‘I miss my family’: after fleeing persecution in China, Uyghur Muslims see little hope of a return home",
+      "Uigures refugiados no Quirguistão sofrem vigilância de Pequim.",
+      "https://www.theguardian.com/global-development/2026/dec/28/i-miss-my-family-after-fleeing-persecution-in-china-uyghur-muslims-see-little-hope-of-a-return-home",
+      "The Guardian"
+     ],
+     [
+      "Tony Blair believed Sinn Féin knew about 2004 Northern Bank robbery, Irish archives reveal",
+      "Arquivos irlandeses: Blair achava que o Sinn Féin sabia do roubo de 2004.",
+      "https://www.theguardian.com/uk-news/2026/dec/28/tony-blair-sinn-fein-northern-bank-robbery-irish-archives-reveal",
+      "The Guardian"
+     ],
+     [
+      "Sudan recalls ambassador to Ethiopia as border tensions escalate",
+      "Sudão chama de volta o embaixador na Etiópia e fecha a passagem de fronteira.",
+      "https://www.aljazeera.com/video/newsfeed/2026/12/28/sudan-recalls-ambassador-to-ethiopia-as-border-tensions-escalate?traffic_source=rss",
+      "Al Jazeera"
+     ],
+     [
+      "Why Netanyahu needs chaos",
+      "Análise: por que Netanyahu precisa do caos.",
+      "https://www.aljazeera.com/opinions/2026/12/28/why-netanyahu-needs-chaos?traffic_source=rss",
+      "Al Jazeera"
+     ],
+     [
+      "Residents flee flooded homes in Paraguay as river rises to a record level",
+      "Paraguai: rio sobe a recorde e moradores de Assunção fogem.",
+      "https://www.aljazeera.com/video/newsfeed/2026/12/28/residents-flee-flooded-homes-in-paraguay-as-river-rises-to-a-record-level?traffic_source=rss",
+      "Al Jazeera"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "brasil",
+   "name": "Brasil",
+   "title": "Brasil",
+   "items": [
+    {
+     "t": "Brasil condena ataque dos EUA a Cuba e pede fim do bloqueio",
+     "s": "O Itamaraty chamou a ofensiva de “flagrante violação” do direito internacional e da Carta da ONU, e Celso Amorim a classificou como “a pior possível”; o PT cobrava posição firme do governo.",
+     "peso": 1,
+     "fio": "cuba-eua",
+     "pub": "2026-12-28",
+     "d": [
+      "A nota pede “cessação imediata das hostilidades”, diálogo e o fim do embargo, e diz que América Latina e Caribe são “zona de paz”.",
+      "O ministro das Relações Institucionais, José Guimarães, escreveu que atacar Cuba é atacar a soberania de toda a América Latina; até as 8h Lula não tinha comentado.",
+      "Na quarta (23), o Itamaraty já havia repudiado a possibilidade de ação militar."
+     ],
+     "why": "Pode esquentar a relação Brasil–EUA no início do quarto mandato de Lula.",
+     "next": "Posição pessoal de Lula e reação de Washington.",
+     "src": [
+      [
+       "g1",
+       "https://g1.globo.com/politica/noticia/2026/12/28/nota-itamaraty-ataque-dos-eua-a-cuba.ghtml"
+      ],
+      [
+       "InfoMoney",
+       "https://www.infomoney.com.br/politica/atacar-cuba-e-atacar-a-soberania-de-toda-a-america-latina-diz-ministro-de-lula"
+      ]
+     ],
+     "ed": "manha"
+    },
+    {
+     "t": "STF começa 2027 com Moraes, Caso Master, revisão de Bolsonaro e bets na pauta",
+     "s": "O ponto de maior peso político é a eventual investigação de Alexandre de Moraes por ligação com Daniel Vorcaro; a PGR pediu em 24 de dezembro que Fachin reassuma a condução das investigações do Master.",
+     "peso": 1,
+     "fio": "master-stf",
+     "pub": "2026-12-28",
+     "d": [
+      "O plenário parou em 15 de setembro com placar provisório de 4 a 3 pela separação dos procedimentos, após vista de Flávio Dino, que devolveu os autos em 17 de dezembro.",
+      "Paulo Gonet pediu a Fachin que assuma ou sorteie novo relator sem Moraes, Mendonça, Nunes Marques e Toffoli; Fachin também decidirá se os três últimos entram na investigação por vínculos com Vorcaro, tema de relatórios da PF.",
+      "A pauta inclui ainda o pedido de revisão criminal de Jair Bolsonaro e ações sobre bets."
+     ],
+     "next": "Decisão de Fachin sobre a PGR, que ele previu para fevereiro ou março, segundo a edição anterior.",
+     "gap": "O texto está cortado e não traz a posição de Moraes nem da defesa de Vorcaro.",
+     "src": [
+      [
+       "Poder360",
+       "https://www.poder360.com.br/poder-justica/stf-deve-decidir-sobre-moraes-master-bolsonaro-e-bets-em-2027"
+      ]
+     ],
+     "ed": "manha"
+    },
+    {
+     "t": "Focus: mercado vê IPCA de 5,21% em 2026, PIB de 0,60% e Selic de 12,75% em 2027",
+     "s": "No último boletim do ano, a projeção de inflação de 2026 subiu de 5,20% para 5,21% e a de crescimento caiu de 1,69% para 1,67%; para 2027, PIB de 0,60% e Selic em 12,75%.",
+     "peso": 2,
+     "pub": "2026-12-28",
+     "d": [
+      "IPCA 2027 em 5,38% e 2028 em 4,10%; PIB 2028 em 1,60%; Selic 2028 em 11% e 2029 em 10,50%.",
+      "Dólar projetado em R$ 5,68 para 2026 e R$ 5,55 para 2027. O Tesouro divulga o relatório da dívida pública de novembro mais tarde."
+     ],
+     "why": "Juros altos e crescimento baixo pesam em Vale e Mercado Livre.",
+     "src": [
+      [
+       "Money Times",
+       "https://www.moneytimes.com.br/tempo-real-ibovespa-28-12-26-davs"
+      ],
+      [
+       "Money Times",
+       "https://www.moneytimes.com.br/ultima-semana-do-ano-tem-boletim-focus-e-relatorio-da-divida-ibovespa-em-dolar-cai-hoje-28-rens"
+      ]
+     ],
+     "ed": "manha"
+    },
+    {
+     "t": "Pé-de-Meia Universitário pode ser pago com dinheiro do fundo de ciência",
+     "s": "A Lei Complementar 239, de 24 de novembro, abriu espaço para o FNDCT bancar bolsas do ensino superior, e a ciência e a indústria temem que o programa de R$ 950 por mês, previsto para março de 2027, tire dinheiro da inovação.",
+     "peso": 2,
+     "pub": "2026-12-28",
+     "d": [
+      "O texto da lei não cita o programa nem fixa percentual do fundo; um dirigente da Fiesp diz que a mudança atende a promessa de campanha de Lula."
+     ],
+     "next": "Lei Orçamentária de 2027 e o início do programa em março.",
+     "gap": "O texto não traz a posição do governo sobre o valor retirado do fundo.",
+     "src": [
+      [
+       "Poder360",
+       "https://www.poder360.com.br/poder-governo/lula-pode-tirar-recursos-de-fundo-de-inovacao-para-bancar-pe-de-meia"
+      ]
+     ],
+     "ed": "manha"
+    },
+    {
+     "t": "Reforma tributária: CNPJ técnico para autônomos fica para 1º de março, e PGFN vê decisões divergentes",
+     "s": "O adiamento de dois meses do início da reforma empurrou o cadastro de autônomos de alta renda de 31 de dezembro para 1º de março de 2027; a PGFN alerta para sentenças opostas sobre IBS e CBS na exportação.",
+     "peso": 2,
+     "pub": "2026-12-28",
+     "d": [
+      "O cadastro é pelo serviço PFAE, no Gov.br, com conta prata ou ouro e autodeclaração; não transforma a pessoa física em empresa.",
+      "Um mandado de segurança sobre a CBS foi negado pelo TRF1, enquanto outro, sobre o IBS, foi aceito pela Justiça do DF, sem a União no debate, segundo o procurador Caio Chady."
+     ],
+     "src": [
+      [
+       "Money Times",
+       "https://www.moneytimes.com.br/prazo-para-autonomos-de-alta-renda-emitirem-cnpj-tecnico-vai-ate-marco-fets"
+      ],
+      [
+       "JOTA",
+       "https://www.jota.info/tributos/exportacoes-chefe-de-divisao-da-pgfn-alerta-para-decisoes-divergentes-sobre-ibs-cbs"
+      ]
+     ],
+     "ed": "manha"
+    },
+    {
+     "t": "Calor: CBAt pede largada da São Silvestre duas horas mais cedo, e o Sul espera ciclone",
+     "s": "Com 37,2 °C em São Paulo no sábado e previsão de calor extremo, a confederação pediu antecipar as largadas de quinta (31); a organização decide às 18h de hoje.",
+     "peso": 2,
+     "fio": "onda-calor-2026",
+     "pub": "2026-12-28",
+     "d": [
+      "A primeira largada passaria de 7h25 para 5h25 e a do pelotão geral, de 8h08 para 6h08; no mínimo, uma hora e meia antes.",
+      "Altair (SP) marcou 38,2 °C no domingo, com temporais no noroeste paulista; no RS, frente fria e ciclone devem trazer temporais de terça a quinta (31), com rajadas acima de 70 km/h."
+     ],
+     "next": "Decisão da organização da São Silvestre hoje às 18h.",
+     "src": [
+      [
+       "g1",
+       "https://g1.globo.com/sp/sao-paulo/noticia/2026/12/28/sao-silvestre-pode-ter-largadas-antecipadas-por-previsao-de-calor-extremo-em-sp.ghtml"
+      ],
+      [
+       "g1",
+       "https://g1.globo.com/sp/sao-jose-do-rio-preto-aracatuba/noticia/2026/12/28/altas-temperaturas-e-chuva-no-interior-de-sp.ghtml"
+      ],
+      [
+       "g1",
+       "https://g1.globo.com/rs/rio-grande-do-sul/noticia/2026/12/28/frente-fria-ciclone-temporais-virada-ano-rs.ghtml"
+      ]
+     ],
+     "ed": "manha"
+    },
+    {
+     "t": "Lula confirma Davos, de 18 a 22 de janeiro, primeira ida desde 2007",
+     "s": "Em live no sábado, o presidente disse que vai falar dos efeitos das guerras, da falta de liderança para coordenar a paz e do que acontece no Brasil.",
+     "peso": 2,
+     "pub": "2026-12-28",
+     "src": [
+      [
+       "Money Times",
+       "https://www.moneytimes.com.br/lula-de-volta-ao-forum-dos-gra-finos-saiba-mais-sobre-enontro-da-elite-economica-em-davos-fets"
+      ]
+     ],
+     "ed": "manha"
+    },
+    {
+     "t": "Tribunais: STJ nega dedução de JCP do PIS/Cofins e Carf livra compra de tempo publicitário de IRRF; STJ amplia crime de divulgação de foto íntima",
+     "s": "Três decisões divulgadas hoje e nos últimos dias: a 2ª Turma do STJ manteve a dedução só até novembro de 2002, o Carf cancelou autuação da Discovery e a 5ª Turma do STJ entendeu que nudez parcial já configura o crime do art. 218-C.",
+     "peso": 2,
+     "pub": "2026-12-28",
+     "d": [
+      "JCP: unânime, grupo Mercantil do Brasil, regime cumulativo, ação de 2005.",
+      "Carf: 2ª Turma da 3ª Câmara da 1ª Seção, unânime; a Discovery comprou tempos do canal na Espanha.",
+      "STJ 5ª Turma: relator Ribeiro Dantas; a condenação de 2 anos e 9 meses foi restabelecida, em julgamento de 13 de outubro."
+     ],
+     "src": [
+      [
+       "JOTA",
+       "https://www.jota.info/tributos/stj-nega-deducao-de-jcp-da-base-do-pis-cofins"
+      ],
+      [
+       "JOTA",
+       "https://www.jota.info/tributos/compra-de-tempo-publicitario-nao-e-servico-tecnico-e-fica-sem-irrf-decide-carf"
+      ],
+      [
+       "Poder360",
+       "https://www.poder360.com.br/poder-justica/divulgar-foto-intima-sem-nudez-total-tambem-e-crime-diz-stj"
+      ]
+     ],
+     "ed": "manha"
+    },
+    {
+     "t": "Rio diz ter normalizado a coleta de lixo, mas ruas ainda têm sujeira",
+     "s": "O prefeito Eduardo Cavaliere afirmou que a frota completa voltou a circular nas zonas Norte e Sul; o g1 ainda viu lixo acumulado, por exemplo em Irajá.",
+     "peso": 2,
+     "pub": "2026-12-28",
+     "src": [
+      [
+       "g1",
+       "https://g1.globo.com/rj/rio-de-janeiro/noticia/2026/12/28/prefeito-do-rio-coleta-de-lixo.ghtml"
+      ]
+     ],
+     "ed": "manha"
+    },
+    {
+     "t": "SP: casa de repouso em incêndio, com duas mortes, funcionava sem AVCB",
+     "s": "O Residencial Novo Amanhecer, na Vila Curuçá, abriu em 16 de outubro e tinha licença e protocolo de projeto técnico, mas não o auto de vistoria dos Bombeiros.",
+     "peso": 2,
+     "pub": "2026-12-28",
+     "src": [
+      [
+       "g1",
+       "https://g1.globo.com/sp/sao-paulo/noticia/2026/12/28/morre-segunda-idosa-vitima-de-incendio-em-casa-de-repouso-na-zona-leste-de-sp.ghtml"
+      ]
+     ],
+     "ed": "manha"
+    }
+   ],
+   "more": {
+    "label": "Mais manchetes (não checadas)",
+    "rows": [
+     [
+      "Período de viagens e El Niño exigem cuidado extra no combate à dengue",
+      "Viagens e El Niño exigem cuidado com a dengue.",
+      "https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/periodo-de-viagens-e-el-nino-exigem-cuidado-extra-no-combate-dengue",
+      "Agência Brasil"
+     ],
+     [
+      "Controle abstrato no STJ? O art. 256-S do RISTJ",
+      "STJ: artigo 256-S do regimento e revisão de tema repetitivo.",
+      "https://www.jota.info/opiniao-e-analise/artigos/controle-abstrato-no-stj-o-art-256-s-do-ristj",
+      "JOTA"
+     ],
+     [
+      "Balanço do ESG: um ano de transição e dilemas regulatórios",
+      "Balanço do ESG em 2026.",
+      "https://www.jota.info/opiniao-e-analise/colunas/praticas-esg/balanco-do-esg-um-ano-de-transicao-e-dilemas-regulatorios",
+      "JOTA"
+     ],
+     [
+      "Manchas de óleo aparecem em Ponta Negra, diz prefeitura",
+      "Manchas de óleo voltam ao litoral do RN.",
+      "https://g1.globo.com/rn/rio-grande-do-norte/noticia/2026/12/28/manchas-oleo-ponta-negra-prefeitura.ghtml",
+      "g1"
+     ],
+     [
+      "Campinas fecha sete parques após temporal; veja locais e estragos da chuva",
+      "Campinas fecha sete parques após temporal.",
+      "https://g1.globo.com/sp/campinas-regiao/noticia/2026/12/28/campinas-fecha-sete-parques-apos-temporal-veja-locais-e-estragos-da-chuva.ghtml",
+      "g1"
+     ],
+     [
+      "Suspeito de integrar a ‘Gangue do Ouro’ é preso em praia de Niterói",
+      "Suspeito da ‘Gangue do Ouro’ é preso em Niterói.",
+      "https://g1.globo.com/rj/rio-de-janeiro/noticia/2026/12/28/homem-e-preso-na-praia-de-itaipu.ghtml",
+      "g1"
+     ],
+     [
+      "Motoristas encaram lentidão em rodovias de SP na volta do Natal",
+      "Lentidão nas rodovias de SP na volta do Natal.",
+      "https://g1.globo.com/sp/santos-regiao/noticia/2026/12/28/motoristas-encaram-lentidao-em-rodovias-de-sp-na-volta-do-natal.ghtml",
+      "g1"
+     ],
+     [
+      "Retrospectiva: Palmeiras sobressai na temporada e seleção decepciona",
+      "Retrospectiva do futebol brasileiro em 2026.",
+      "https://agenciabrasil.ebc.com.br/esportes/noticia/2026-12/retrospectiva-palmeiras-sobressai-na-temporada-e-selecao-decepciona",
+      "Agência Brasil"
+     ],
+     [
+      "Pesquisadores brasileiros propõem reconhecimento da ciência indígena",
+      "Pesquisadores propõem reconhecer a ciência indígena.",
+      "https://agenciabrasil.ebc.com.br/educacao/noticia/2026-12/pesquisadores-brasileiros-propoem-reconhecimento-da-ciencia-indigena",
+      "Agência Brasil"
+     ],
+     [
+      "Festa da Boa Viagem altera trânsito em Salvador durante dois dias; veja ruas interditadas e horários",
+      "Festa da Boa Viagem muda trânsito em Salvador.",
+      "https://g1.globo.com/ba/bahia/noticia/2026/12/28/festa-da-boa-viagem-altera-transito-em-salvador-durante-dois-dias-veja-ruas-interditadas-e-horarios.ghtml",
+      "g1"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "jogos",
+   "name": "Jogos",
+   "title": "Jogos",
+   "items": [
+    {
+     "t": "Médicos de emergência pedem à Rockstar que tire do GTA 6 missões violentas em hospitais",
+     "s": "O Colégio Americano de Médicos de Emergência (38 mil membros) enviou carta pública a Sam Houser em 15 de dezembro pedindo remoção de missões, hospitais como áreas protegidas e apoio público à segurança dos profissionais.",
+     "peso": 1,
+     "sub": "noticias",
+     "pub": "2026-12-27",
+     "d": [
+      "O presidente da entidade, Ryan Stanton, diz que “não é jogo” para os profissionais de saúde que sofrem agressões.",
+      "A carta fala em três pedidos; a Rockstar não aparece respondendo no texto."
+     ],
+     "why": "Rockstar e Take-Two estão na sua lista; uma cobrança pública pode virar pressão de regulação e classificação indicativa.",
+     "next": "Resposta da Rockstar e data do GTA 6 (não está no texto).",
+     "gap": "O texto não traz resposta da Rockstar nem detalhes das missões.",
+     "src": [
+      [
+       "IGN",
+       "https://www.ign.com/articles/emergency-doctors-say-they-want-violent-hospital-missions-removed-from-gta-6-in-letter-to-rockstar"
+      ]
+     ],
+     "ed": "manha"
+    },
+    {
+     "t": "Kingdom Hearts 4 deve ser concluído e lançado em 2027, diz o codiretor",
+     "s": "Tai Yasue, em levantamento anual da Famitsu, confirmou que 2027 é o ano de terminar e lançar o jogo, para PS5, Xbox Series, Switch 2 e PC; a Square Enix já falava em final de 2027 no D23.",
+     "peso": 2,
+     "sub": "lancamentos",
+     "pub": "2026-12-28",
+     "d": [
+      "O diretor de Persona e Metaphor, Katsura Hashino, disse que dirige um novo RPG, ainda sem anúncio.",
+      "Segundo o texto, o jogo muda de jogabilidade conforme o mundo, e um mundo novo é baseado em Coco."
+     ],
+     "src": [
+      [
+       "Eurogamer",
+       "https://www.eurogamer.net/kingdom-hearts-4-2027-gold-master-yasue"
+      ]
+     ],
+     "ed": "manha"
+    },
+    {
+     "t": "Guardian lista os 10 mais aguardados de 2027, com Metroid Ravenous e Tomb Raider: Legacy of Atlantis",
+     "s": "A lista inclui Stranger Than Heaven (15 de janeiro), Metroid Ravenous e Until Dawn 2 (28 de janeiro) e Tomb Raider: Legacy of Atlantis (12 de fevereiro).",
+     "peso": 2,
+     "sub": "lancamentos",
+     "pub": "2026-12-28",
+     "flag": "fonte única",
+     "gap": "O texto lido foi cortado; só quatro entradas foram lidas.",
+     "src": [
+      [
+       "The Guardian",
+       "https://www.theguardian.com/games/2026/dec/28/the-10-most-anticipated-video-games-of-2027"
+      ]
+     ],
+     "ed": "manha"
+    },
+    {
+     "t": "Famitsu: Rune Factory 6 e a celebração de 35 anos de Shin Megami Tensei em 2027",
+     "s": "A Marvelous diz que Rune Factory 6 está em produção e que os fãs esperarão “só mais um pouco”; a Atlus promete “um ano de comemoração” para o 35º aniversário da série, em outubro de 2027.",
+     "peso": 2,
+     "sub": "lancamentos",
+     "pub": "2026-12-28",
+     "src": [
+      [
+       "Nintendo Life",
+       "https://www.nintendolife.com/news/2026/12/rune-factory-dev-says-fans-will-have-to-wait-just-a-little-longer-for-rune-factory-6"
+      ],
+      [
+       "Nintendo Life",
+       "https://www.nintendolife.com/news/2026/12/atlus-to-celebrate-35-years-of-shin-megami-tensei-in-2027"
+      ]
+     ],
+     "ed": "manha"
+    },
+    {
+     "t": "Nagoshi diz que o estúdio tinha o alfa de Gang of Dragon pronto antes de fechar",
+     "s": "Toshihiro Nagoshi falou pela primeira vez em meses, em programa da Famitsu; o estúdio foi dissolvido oficialmente em outubro de 2026, dez meses depois do anúncio do jogo.",
+     "peso": 2,
+     "sub": "estudios",
+     "pub": "2026-12-28",
+     "gap": "O texto lido não traz o que ele fará a seguir.",
+     "src": [
+      [
+       "Automaton",
+       "https://automaton-media.com/en/news/nagoshi-studio-had-gang-of-dragon-alpha-version-ready-right-before-its-closure-toshihiro-nagoshi-reveals-i-wanted-to-see-it-through-to-the-end"
+      ]
+     ],
+     "ed": "manha"
+    },
+    {
+     "t": "Saber diz que reviver Mass Effect já foi discutido internamente",
+     "s": "O CEO Matthew Karch afirmou que a equipe do remake de KOTOR “adoraria” considerar Mass Effect, mas “com respeito”, após o fechamento da BioWare; não há contato confirmado com a EA.",
+     "peso": 2,
+     "sub": "estudios",
+     "pub": "2026-12-28",
+     "flag": "rumor",
+     "src": [
+      [
+       "Nintendo Life",
+       "https://www.nintendolife.com/news/2026/12/star-wars-knights-of-the-old-republic-remake-dev-says-it-would-be-interested-in-reviving-mass-effect"
+      ]
+     ],
+     "ed": "manha"
+    },
+    {
+     "t": "Fuse Games fez Star Wars: Galactic Racer com núcleo de 75 pessoas e desenvolvimento distribuído",
+     "s": "O chefe Matt Webster diz que manteve o núcleo pequeno e escalou com provedores externos em três faixas, para evitar o ciclo de contratar e demitir; a Rockstar, comparada, tem mais de 4.700 funcionários.",
+     "peso": 2,
+     "sub": "desenvolvimento",
+     "pub": "2026-12-28",
+     "why": "Modelo de produção que interessa a quem quer fazer jogo com equipe pequena.",
+     "src": [
+      [
+       "GamesIndustry.biz",
+       "https://www.gamesindustry.biz/fuse-games-head-matt-webster-on-how-star-wars-galactic-racer-was-made-using-distributed-development-best-of-2026"
+      ]
+     ],
+     "ed": "manha"
+    },
+    {
+     "t": "PM Studios diz que evitou o Game-Key Card no Switch 2 e convenceu parceiros",
+     "s": "O CEO Michael Yum afirmou que a empresa nunca considerou o formato e convenceu “muitos” parceiros que preferiam por lucro; em algumas regiões, o lançamento ainda sai com Game-Key Card.",
+     "peso": 2,
+     "sub": "plataformas",
+     "pub": "2026-12-28",
+     "src": [
+      [
+       "Nintendo Life",
+       "https://www.nintendolife.com/news/2026/12/switch-2-game-publisher-pm-studios-says-its-convinced-a-lot-of-its-partners-to-avoid-game-key-cards"
+      ]
+     ],
+     "ed": "manha"
+    }
+   ],
+   "more": {
+    "label": "Mais manchetes (não checadas)",
+    "rows": [
+     [
+      "PlayStation Tells Fans It's OK to Throw Away PS5 Boxes, Immediately Told Its Own Return Policy Suggests the Opposite",
+      "PlayStation é zoada por post sobre jogar fora a caixa do PS5.",
+      "https://www.ign.com/articles/playstation-tells-fans-its-ok-to-throw-away-ps5-boxes-immediately-told-its-own-return-policy-suggests-the-opposite",
+      "IGN"
+     ],
+     [
+      "Doja Cat Apologizes to Square Enix After Unleashing String of Posts Calling Studio 'Pathetic'",
+      "Doja Cat pede desculpas à Square Enix.",
+      "https://www.ign.com/articles/doja-cat-apologizes-to-square-enix-after-unleashing-string-of-posts-calling-studio-pathetic",
+      "IGN"
+     ],
+     [
+      "Kirby and the World Beyond looks set to fulfil the 3D Kirby promise that Forgotten Land started",
+      "Prévia de 2027: próximo Kirby 3D seria de mundo aberto.",
+      "https://www.videogameschronicle.com/features/kirby-and-the-world-beyond",
+      "VGC"
+     ],
+     [
+      "Will Resident Evil Veronica finally give the Dreamcast classic the mainstream recognition it deserves?",
+      "Prévia de 2027: Resident Evil Veronica.",
+      "https://www.videogameschronicle.com/features/will-resident-evil-veronica-finally-give-the-dreamcast-classic-the-mainstream-recognition-it-deserves",
+      "VGC"
+     ],
+     [
+      "Game of the Year: Stephen's Top 5 PS5 Games of 2026",
+      "Os cinco melhores jogos de PS5 de 2026, segundo um redator.",
+      "https://www.pushsquare.com/features/game-of-the-year-stephens-top-5-ps5-games-of-2026",
+      "Push Square"
+     ],
+     [
+      "My best gaming moment in 2026 was bullying a sweet old man in his home, via Zero Parades: For Dead Spies",
+      "Melhor momento de 2026 no Eurogamer.",
+      "https://www.eurogamer.net/zero-parades-for-dead-spies-best-of-2026",
+      "Eurogamer"
+     ],
+     [
+      "Sonic Racing: CrossWorlds 'Year Two' Might Be Getting More Free Characters Than Expected",
+      "Sonic Racing CrossWorlds: possível personagem grátis a mais no segundo ano.",
+      "https://www.nintendolife.com/news/2026/12/sonic-racing-crossworlds-year-two-might-be-getting-more-free-characters-than-expected",
+      "Nintendo Life"
+     ],
+     [
+      "The fourth RPS Christmas Cracker 2026",
+      "RPS Christmas Cracker 2026.",
+      "https://www.rockpapershotgun.com/the-fourth-rps-christmas-cracker-2026",
+      "Rock Paper Shotgun"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "lancamentos",
+   "name": "Lançamentos",
+   "title": "Lançamentos e mais aguardados",
+   "items": [
+    {
+     "t": "Por gênero",
+     "s": "Aventura e ação lideram as datas: Stranger Than Heaven, Metroid Ravenous e Tomb Raider.",
+     "peso": 2,
+     "pub": "2026-12-28",
+     "d": [
+      "Ação/aventura: Stranger Than Heaven (15/01), Metroid Ravenous (28/01), Tomb Raider: Legacy of Atlantis (12/02).",
+      "Terror: Until Dawn 2 (28/01).",
+      "RPG: Kingdom Hearts 4 (fim de 2027), Rune Factory 6 (sem data).",
+      "Roguelike: Woo Woo (sem data).",
+      "Corrida: Sonic Racing: CrossWorlds, DLC Aigis em fevereiro (Steam)."
+     ],
+     "gap": "Os textos não informam gênero dos demais.",
+     "src": [
+      [
+       "The Guardian",
+       "https://www.theguardian.com/games/2026/dec/28/the-10-most-anticipated-video-games-of-2027"
+      ],
+      [
+       "Nintendo Life",
+       "https://www.nintendolife.com/news/2026/12/sonic-racing-crossworlds-year-two-might-be-getting-more-free-characters-than-expected"
+      ]
+     ],
+     "ed": "manha"
+    },
+    {
+     "t": "Indies mais aguardados",
+     "s": "O catálogo de hoje trouxe só indies sem data: Hollow Mire, Woo Woo e Ever Fables.",
+     "peso": 2,
+     "pub": "2026-12-28",
+     "d": [
+      "Hollow Mire: thriller noir inspirado em Heavy Rain, 1950 na Inglaterra; sem data no texto lido.",
+      "Woo Woo: roguelike 2D de limpar casa assombrada; sem data no texto lido.",
+      "Ever Fables: aventura anunciada pela NorthStar Games para PS5, Xbox Series, Switch 2 e PC; só o resumo do feed.",
+      "Bringer: alfa técnico para Android em janeiro de 2027, inscrições abertas; só o resumo."
+     ],
+     "gap": "Sem datas nem porte, e Ever Fables e Bringer só com o resumo do feed.",
+     "src": [
+      [
+       "80 Level",
+       "https://80.lv/articles/solve-mysteries-in-a-world-inspired-by-1950s-england-in-this-heavy-rain-like-noir-thriller"
+      ],
+      [
+       "80 Level",
+       "https://80.lv/articles/clean-the-haunted-house-escape-its-inhabitants-in-this-binding-of-isaac-like-horror"
+      ],
+      [
+       "Gematsu",
+       "https://www.gematsu.com/2026/12/dark-fairy-tale-adventure-game-ever-fables-announced-for-ps5-xbox-series-switch-2-and-pc"
+      ],
+      [
+       "Gematsu",
+       "https://www.gematsu.com/2026/12/bringer-mobile-tech-alpha-for-android-set-for-january-2027"
+      ]
+     ],
+     "ed": "manha"
+    },
+    {
+     "t": "Mais desejados sem data",
+     "s": "Rune Factory 6, o novo RPG de Hashino e o remake de KOTOR seguem sem data.",
+     "peso": 2,
+     "pub": "2026-12-28",
+     "d": [
+      "Rune Factory 6: em produção, “só mais um pouco” (Marvelous).",
+      "Novo RPG de Katsura Hashino (Atlus): em desenvolvimento, anúncio “ainda distante”.",
+      "KOTOR Remake (Saber): sem data."
+     ],
+     "src": [
+      [
+       "Nintendo Life",
+       "https://www.nintendolife.com/news/2026/12/rune-factory-dev-says-fans-will-have-to-wait-just-a-little-longer-for-rune-factory-6"
+      ],
+      [
+       "Eurogamer",
+       "https://www.eurogamer.net/kingdom-hearts-4-2027-gold-master-yasue"
+      ],
+      [
+       "Nintendo Life",
+       "https://www.nintendolife.com/news/2026/12/star-wars-knights-of-the-old-republic-remake-dev-says-it-would-be-interested-in-reviving-mass-effect"
+      ]
+     ],
+     "ed": "manha"
+    },
+    {
+     "t": "Estúdios que você acompanha",
+     "s": "Só Rockstar/Take-Two teve novidade, a carta dos médicos sobre o GTA 6; os demais da lista não apareceram.",
+     "peso": 2,
+     "pub": "2026-12-28",
+     "d": [
+      "Rockstar/Take-Two: carta do Colégio Americano de Médicos de Emergência pedindo mudanças em missões do GTA 6.",
+      "Sem novidades: Valve, FromSoftware, Kojima Productions, Team Cherry, Sandfall, Digital Extremes, Red Hook, Motion Twin, id/Bethesda, Klei, Krafton/Unknown Worlds, CD Projekt Red, Xbox e PlayStation (só a polêmica da caixa do PS5)."
+     ],
+     "gap": "O catálogo não trouxe texto novo desses estúdios na janela.",
+     "src": [
+      [
+       "IGN",
+       "https://www.ign.com/articles/emergency-doctors-say-they-want-violent-hospital-missions-removed-from-gta-6-in-letter-to-rockstar"
+      ]
+     ],
+     "ed": "manha"
+    }
+   ]
+  },
+  {
+   "id": "tecnologia",
+   "name": "Tecnologia",
+   "title": "Tecnologia",
+   "items": [
+    {
+     "t": "EUA: lei de controle de exportação de chips de IA vira lei em 1º de janeiro sem assinatura de Trump",
+     "s": "Trump disse que a Export Controls Modernization Act é “ruim e perigosa”, mas não vai vetar; a lei, aprovada por unanimidade na Câmara em 21 de dezembro, proíbe vender B200 e B300 da Nvidia e chips equivalentes da AMD a empresas operando na China.",
+     "peso": 1,
+     "sub": "hardware",
+     "fio": "chips-exportacao",
+     "pub": "2026-12-27",
+     "d": [
+      "A H200 ainda pode ter licença, com limite de remessas e aviso prévio ao Congresso; as regras alcançam subsidiárias no exterior de Alibaba, Tencent, Baidu e Huawei, e cobrem equipamentos de fabricação de chips, inclusive de aliados.",
+      "Trump escreveu que a China vai “acelerar muito” a fabricação própria e que a lei pode levar à guerra; Pequim diz que ela “perturba a ordem econômica e comercial internacional”."
+     ],
+     "why": "Atinge Nvidia, AMD e ASML, da carteira; o impacto direto na Nvidia é pequeno porque o texto estima que a China já saiu dos números.",
+     "next": "Vigência em 1º de janeiro e retaliação chinesa.",
+     "gap": "O texto não traz cálculo próprio do impacto sobre ASML nem sobre fabricantes de equipamentos além do que a Yahoo atribui a analistas.",
+     "src": [
+      [
+       "BBC",
+       "https://www.bbc.co.uk/news/articles/cr4ggw79p2qvo"
+      ],
+      [
+       "TrendForce",
+       "https://www.trendforce.com/news/2026/12/28/news-trump-wont-sign-ai-chip-export-bill-over-concerns-about-china-ties-but-will-let-it-become-law-on-january-1"
+      ],
+      [
+       "Poder360",
+       "https://www.poder360.com.br/poder-internacional/trump-diz-que-limitar-chips-a-china-pode-levar-a-3a-guerra-mundial"
+      ]
+     ],
+     "ed": "manha"
+    },
+    {
+     "t": "Singapura denuncia a Megaspeed por transferir servidores com chips da Nvidia",
+     "s": "É a primeira acusação criminal contra a empresa no escândalo de contrabando de chips: 576 servidores no valor de US$ 161,8 milhões teriam sido repassados à Superphi; a Megaspeed ganhou oito semanas até a próxima audiência, segundo o Bloomberg.",
+     "peso": 2,
+     "sub": "hardware",
+     "pub": "2026-12-28",
+     "d": [
+      "São duas acusações pela lei de confisco de benefícios de crime: 512 servidores Dell H800 (US$ 142,8 milhões) e 64 Asus H800 (US$ 19,04 milhões), em conluio com a Aperia em 2024.",
+      "O Ministério das Finanças nomeou em 21 de dezembro um inspetor para examinar a Megaspeed e outras três empresas; a investigação começou em fevereiro de 2025."
+     ],
+     "why": "Mostra o risco regulatório e de reputação na cadeia de venda da Nvidia.",
+     "gap": "A defesa não respondeu; o tema de um ex-executivo citado pela BBC não foi confirmado nos demais textos.",
+     "src": [
+      [
+       "Al Jazeera",
+       "https://www.aljazeera.com/economy/2026/12/28/singapore-charges-megaspeed-with-illegally-transferring-nvidia-chips"
+      ],
+      [
+       "CNBC",
+       "https://www.cnbc.com/2026/12/28/singapore-megaspeed-charges-nvidia-servers.html"
+      ]
+     ],
+     "ed": "manha"
+    },
+    {
+     "t": "Linux 7.5: F2FS ganha bloco menor que a página e LoongArch amplia o JIT de BPF",
+     "s": "O F2FS passa a aceitar tamanho de bloco menor que a página, útil em ARM64 com páginas de 16K ou 64K, e implementa escrita com large folios, ainda desligada por padrão.",
+     "peso": 2,
+     "sub": "software",
+     "pub": "2026-12-28",
+     "d": [
+      "O pull request do F2FS inclui atualização de timestamp sem espera, remoção de suid/sgid na escrita e recuperação de falha de memória.",
+      "LoongArch ganha instruções de array e saltos indiretos no JIT de BPF, pilha grande e privada, e KASAN_VMALLOC."
+     ],
+     "src": [
+      [
+       "Phoronix",
+       "https://www.phoronix.com/news/Linux-7.5-F2FS"
+      ],
+      [
+       "Phoronix",
+       "https://www.phoronix.com/news/Linux-7.5-LoongArch"
+      ]
+     ],
+     "ed": "manha"
+    },
+    {
+     "t": "Projeto escreve decodificador AV2 em Rust com shaders de computação do Vulkan",
+     "s": "O AV2-Vulkan decodifica quadros chave e inter na CPU ou com o trabalho de amostras na GPU e relata 1,5 a 2,1 vezes o desempenho do Dav2d, só de CPU, ainda em desenvolvimento pela VideoLAN.",
+     "peso": 2,
+     "sub": "software",
+     "pub": "2026-12-28",
+     "flag": "fonte única",
+     "why": "Rust e Vulkan na prática, relevante para quem estuda gráficos.",
+     "gap": "Os números são do próprio autor, sem teste independente.",
+     "src": [
+      [
+       "Phoronix",
+       "https://www.phoronix.com/news/AV2-Vulkan"
+      ]
+     ],
+     "ed": "manha"
+    },
+    {
+     "t": "Linux em MacBook Pro M4 Max: bateria até 2,8 vezes maior depois de 18 correções",
+     "s": "Medição do próprio autor em um MacBook de 16 polegadas mostra consumo 32% a 64% menor; em reprodução de vídeo em janela, 8,83 W cai para 3,16 W.",
+     "peso": 2,
+     "sub": "software",
+     "pub": "2026-12-28",
+     "flag": "fonte única",
+     "gap": "Brilho da tela a 30 em 1.000, e os números são auto-relatados, sem revisão externa.",
+     "src": [
+      [
+       "Aurora feed (via Hacker News)",
+       "https://axxzywastaken.github.io/aurora-feed"
+      ]
+     ],
+     "ed": "manha"
+    },
+    {
+     "t": "CES 2027: Asus retira “placas de vídeo de próxima geração” do convite, e a Nvidia pode falar de aluguel de servidores",
+     "s": "Para o evento ROG de 5 de janeiro, a Asus agora promete “soluções inovadoras” de GPU e energia, o que reduz a expectativa de novas GeForce e Radeon; a feira vai de 6 a 9 de janeiro.",
+     "peso": 2,
+     "sub": "hardware",
+     "pub": "2026-12-28",
+     "d": [
+      "A TrendForce diz que Jensen Huang pode fazer evento próprio em 5 de janeiro e detalhar um modelo em que a Nvidia mantém a propriedade da infraestrutura de IA e a aluga a nuvens de terceiros, segundo o ChosunBiz.",
+      "Lisa Su e Lip-Bu Tan estarão na Lenovo Tech World em 6 de janeiro; a Nvidia e a SpaceX falarão de computação orbital."
+     ],
+     "why": "Nvidia, AMD e Intel são da sua carteira.",
+     "next": "5 de janeiro (Asus e possivelmente Nvidia) e 6 a 9 de janeiro (CES).",
+     "gap": "Os pontos da Nvidia são relatos da imprensa de Taiwan e da Coreia, não da empresa.",
+     "flag": "rumor",
+     "src": [
+      [
+       "Tom’s Hardware",
+       "https://www.tomshardware.com/pc-components/gpus/asus-quietly-scrubs-next-generation-graphics-cards-from-ces-2027-tease-january-5-rog-event-now-promises-innovative-gpu-and-power-solutions"
+      ],
+      [
+       "TrendForce",
+       "https://www.trendforce.com/news/2026/12/28/news-ces-2027-preview-nvidia-may-outline-server-rental-plans-amd-intel-cpu-updates-samsung-humanoid-debut"
+      ]
+     ],
+     "ed": "manha"
+    },
+    {
+     "t": "Estoques de ASUS, Acer e MSI sobem cerca de 140%, e embalagem em painel avança em 2027",
+     "s": "Os três juntos somavam NT$ 645,4 bilhões em estoque no 3º trimestre, com a ASUS em NT$ 483 bilhões (+189%); em chips, TSMC avalia ferramentas para CoPoS e a Intel concluiu o primeiro tape-out de cliente em EMIB-T.",
+     "peso": 2,
+     "sub": "hardware",
+     "pub": "2026-12-28",
+     "d": [
+      "Os fabricantes de PC acumularam memória por medo de alta de preços enquanto a demanda enfraquece; os três ainda reportaram lucro maior.",
+      "CoPoS deve entrar em produção por volta de 2028; EMIB-T entra em volume em 2027."
+     ],
+     "why": "TSMC, Intel e memória (Micron) estão na ponta dessa cadeia.",
+     "src": [
+      [
+       "TrendForce",
+       "https://www.trendforce.com/news/2026/12/28/news-asus-acer-and-msis-combined-inventories-surge-nearly-140-yoy-amid-weakening-pc-demand"
+      ],
+      [
+       "TrendForce",
+       "https://www.trendforce.com/news/2026/12/28/news-panel-level-packaging-may-accelerate-in-2027-as-tsmc-eyes-copos-tools-samsung-intel-advance-plans"
+      ]
+     ],
+     "ed": "manha"
+    },
+    {
+     "t": "NASA leva o foguete SLS “short stack” da Artemis III à plataforma",
+     "s": "O trajeto de 6,4 km leva até 12 horas, e o teste de abastecimento para vazamentos de hidrogênio está marcado para 6 de janeiro.",
+     "peso": 2,
+     "sub": "pesquisa",
+     "pub": "2026-12-28",
+     "d": [
+      "A missão é um teste em órbita da Terra com quatro astronautas e os módulos lunares da Blue Origin e da SpaceX; o foguete vai sem estágio superior, com um espaçador no lugar."
+     ],
+     "next": "Teste de abastecimento em 6 de janeiro.",
+     "src": [
+      [
+       "Space.com",
+       "https://www.space.com/space-exploration/artemis/nasa-is-rolling-out-short-stack-artemis-iii-sls-rocket-to-launch-pad-today-watch-it-live"
+      ]
+     ],
+     "ed": "manha"
+    },
+    {
+     "t": "Interpretabilidade mecanicista: coluna do The Register trata os modelos como alvo de perícia",
+     "s": "O autor diz que o campo, que tenta rastrear o funcionamento interno dos LLMs, avançou e ainda não chegou ao grande público.",
+     "peso": 2,
+     "sub": "ia",
+     "pub": "2026-12-28",
+     "flag": "opinião",
+     "src": [
+      [
+       "The Register",
+       "https://www.theregister.com/columnists/2026/12/28/what-evil-lurks-in-the-hearts-of-llms-ai-forensics-is-on-the-case/5316953"
+      ]
+     ],
+     "ed": "manha"
+    },
+    {
+     "t": "Universidade do Arizona fica sem sistemas depois de incidente cibernético",
+     "s": "O Wi-Fi e sistemas com NetID, como Microsoft 365, Zoom e Brightspace, seguem fora do ar; aulas do inverno vão atrasar um pouco.",
+     "peso": 2,
+     "sub": "software",
+     "pub": "2026-12-28",
+     "gap": "A universidade não diz a causa nem prazo para a volta.",
+     "src": [
+      [
+       "University of Arizona",
+       "https://it.arizona.edu/incident",
+       "primária"
+      ]
+     ],
+     "ed": "manha"
+    }
+   ],
+   "more": {
+    "label": "Mais manchetes (não checadas)",
+    "rows": [
+     [
+      "Anthropic engineer confirms putting a trojan in Claude Desktop",
+      "HN: engenheiro da Anthropic confirmaria cavalo de Troia no Claude Desktop (sem texto, não verificado).",
+      "https://twitter.com/addyosmani/status/2137276318526148657",
+      "Hacker News"
+     ],
+     [
+      "Joining Thinking Machines",
+      "Pesquisador conta por que entrou na Thinking Machines.",
+      "https://www.andyrdt.com/posts/joining-thinking-machines",
+      "Hacker News"
+     ],
+     [
+      "Playing Chess with Astra and Fable",
+      "Xadrez contra Astra 6.2 e Fable 5.2.",
+      "https://alexandershov.github.io/playing-chess-with-astra-and-fable",
+      "Hacker News"
+     ],
+     [
+      "Ansible Galaxy down over 24 hours, no ETA for recovery",
+      "Ansible Galaxy fora do ar há mais de 24 horas.",
+      "https://status.ansible.community/",
+      "Hacker News"
+     ],
+     [
+      "Running neural nets in Super Mario Bros. via arbitrary code execution",
+      "Rede neural rodando em Super Mario Bros. por execução arbitrária.",
+      "https://echo.ls/smb1-ace",
+      "Hacker News"
+     ],
+     [
+      "2026: The year of the James Webb Space Telescope's Little Red Dots",
+      "2026 foi o ano dos “pontinhos vermelhos” do JWST.",
+      "https://www.space.com/astronomy/james-webb-space-telescope/2026-the-year-of-the-james-webb-space-telescopes-little-red-dots",
+      "Space.com"
+     ],
+     [
+      "This invisible light could make indoor air safer",
+      "Luz invisível pode tornar o ar interno mais seguro.",
+      "https://www.technologyreview.com/2026/12/28/1151713/far-uvc-invisible-light-makes-indoor-air-safer",
+      "MIT Technology Review"
+     ],
+     [
+      "What’s next in space for 2027",
+      "O que vem no espaço em 2027.",
+      "https://www.technologyreview.com/2026/12/28/1154199/whats-next-in-space-for-2027",
+      "MIT Technology Review"
+     ],
+     [
+      "Dynatron J25 4U AMD SP7 Cooler Quick Look",
+      "Cooler Dynatron J25 para SP7.",
+      "https://www.servethehome.com/dynatron-j25-4u-amd-sp7-cooler-quick-look",
+      "ServeTheHome"
+     ],
+     [
+      "Portable Commodore 64 \"laptop\" returns with genuine 40-year-old hardware — new Portable 64 video series shows the process of gutting and modifying C64 around a USB power bank",
+      "Portátil Commodore 64 com hardware de 40 anos.",
+      "https://www.tomshardware.com/video-games/retro-gaming/portable-commodore-64-laptop-returns-with-genuine-40-year-old-hardware-new-portable-64-video-series-shows-the-process-of-gutting-and-modifying-c64-around-a-usb-power-bank",
+      "Tom’s Hardware"
+     ],
+     [
+      "NetHack 5.0.1",
+      "NetHack 5.0.1.",
+      "https://www.nethack.org/common/index.html",
+      "Hacker News"
+     ],
+     [
+      "Exploring CPU Caches",
+      "Explorando caches de CPU.",
+      "https://david.alvarezrosa.com/posts/exploring-cpu-caches",
+      "Hacker News"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "financas",
+   "name": "Finanças",
+   "title": "Finanças",
+   "items": [
+    {
+     "t": "Cuba e a lei de chips derrubam futuros de Nova York e levam o dólar e o iene a movimentos fortes",
+     "s": "Às 6h45 de Brasília, os futuros do S&P 500 caíam 0,5% e os do Nasdaq 100, 1,1%, com o dólar em alta; o Bloomberg registra o iene perto de 163 por dólar e queda em ações de emergentes.",
+     "peso": 1,
+     "sub": "mercado",
+     "fio": "mercado-eua-semana",
+     "pub": "2026-12-28",
+     "d": [
+      "O InfoMoney cita o analista Nick Twidale, da AT Global Markets, dizendo que a volatilidade pode crescer se as hostilidades aumentarem, em semana de baixa liquidez; a reação até o início da manhã foi discreta.",
+      "O Money Times disse que a Ásia fechou em baixa, com ações de IA pressionadas pela lei de chips; a Europa operava sem direção, com petróleo em alta e tecnologia em queda.",
+      "O Bloomberg informa que o ouro caiu com o dólar mais forte, e o petróleo ficou estável com ataques a petroleiros no Oriente Médio; só as manchetes foram coletadas."
+     ],
+     "why": "Pressiona as ações de tecnologia da carteira, como Nvidia, AMD e Alphabet, em semana de pouca negociação.",
+     "next": "Abertura de Nova York hoje; relatório da dívida do Tesouro hoje e ata do Fed na quarta (30).",
+     "gap": "Não há fechamento do dia; os valores de iene, ouro e emergentes vêm só de manchetes do Bloomberg.",
+     "src": [
+      [
+       "InfoMoney",
+       "https://www.infomoney.com.br/mercados/qual-reacao-mercados-ao-ataque-de-precisao-dos-eua-contra-cuba"
+      ],
+      [
+       "Money Times",
+       "https://www.moneytimes.com.br/ultima-semana-do-ano-tem-boletim-focus-e-relatorio-da-divida-ibovespa-em-dolar-cai-hoje-28-rens"
+      ],
+      [
+       "Seu Dinheiro",
+       "https://www.seudinheiro.com/2026/colunistas/abre-essa-janela-decisao-trump-chips-ataque-eua-cuba-agitam-mercados-rsgp"
+      ]
+     ],
+     "ed": "manha"
+    },
+    {
+     "t": "Lei de chips: Jefferies põe até US$ 44 bilhões da receita de data center da Nvidia em risco em 2027",
+     "s": "Segundo analista da Yahoo Finance, a China já saiu dos números da Nvidia; Lam Research e Applied Materials têm mais a perder, com 35% e 25% da receita do último trimestre na China.",
+     "peso": 1,
+     "sub": "portfolio",
+     "fio": "chips-exportacao",
+     "pub": "2026-12-28",
+     "flag": "opinião",
+     "d": [
+      "A Nvidia vendeu US$ 2,4 bilhões de Hopper à China no último trimestre, cerca de 2% da receita de data center, e parou de enviar em novembro.",
+      "A TrendForce diz que a lei veda B200 e B300 e que a H200 poderia ter licença com limites; a AMD chama o efeito de imaterial, segundo o texto."
+     ],
+     "why": "Nvidia, AMD e ASML estão na carteira; ASML vende ferramentas que a lei também atinge. Na última leitura de preços (24/12, mercado fechado), NVDA estava a US$ 141,83 e AMD a US$ 481,10.",
+     "next": "Vigência em 1º de janeiro.",
+     "gap": "Os US$ 44 bilhões e a ideia de que a China não volta são do analista da Yahoo; o texto não detalha o método da Jefferies.",
+     "src": [
+      [
+       "Yahoo Finance",
+       "https://finance.yahoo.com/technology/articles/trump-lets-chip-bill-pass-103316355.html"
+      ],
+      [
+       "TrendForce",
+       "https://www.trendforce.com/news/2026/12/28/news-trump-wont-sign-ai-chip-export-bill-over-concerns-about-china-ties-but-will-let-it-become-law-on-january-1"
+      ]
+     ],
+     "ed": "manha"
+    },
+    {
+     "t": "Trump diz que o Fed é um “inimigo” maior que China e Rússia e cobra juros mais baixos",
+     "s": "O Fed subiu 25 pontos-base em 9 de dezembro, para 4,00%–4,25%, sob o presidente Kevin Warsh, e a ata da reunião sai na quarta (30).",
+     "peso": 2,
+     "sub": "mercado",
+     "fio": "pce-fed",
+     "pub": "2026-12-27",
+     "d": [
+      "Trump disse que os EUA deveriam pagar os juros mais baixos do mundo; parte dos dados do gráfico estava desatualizada (Japão em 1,25%, não 1,5%; BCE em 2,5%, não 2,75%).",
+      "A Al Jazeera notou que ele disse, falsamente, que os juros da dívida seriam o maior gasto; foram o terceiro, com US$ 1,1 trilhão em 2026."
+     ],
+     "why": "Juros nos EUA afetam avaliação das ações de tecnologia e o dólar.",
+     "next": "Ata do Fed na quarta (30) à tarde.",
+     "src": [
+      [
+       "CNBC",
+       "https://www.cnbc.com/2026/12/28/trump-fed-rates-inflation-warsh.html"
+      ],
+      [
+       "Al Jazeera",
+       "https://www.aljazeera.com/economy/2026/12/28/trump-says-us-federal-reserve-more-dangerous-enemy-than-china-or-russia"
+      ],
+      [
+       "CNBC",
+       "https://www.cnbc.com/investingclub/2026/12/27/2-big-things-were-watching-in-the-stock-market-in-the-week-ahead.html"
+      ]
+     ],
+     "ed": "manha"
+    },
+    {
+     "t": "Vale: ação cai 21,54% em 2026, e analistas veem potencial de quase 38%",
+     "s": "O consenso aponta 38% de valorização em 12 meses, mas projeta resultado estável e menos dividendos em 2027; na análise técnica, nem uma alta de 21% confirmaria mudança de tendência.",
+     "peso": 2,
+     "sub": "portfolio",
+     "pub": "2026-12-28",
+     "flag": "opinião",
+     "d": [
+      "Até 23 de dezembro, a VALE3 acumulava queda de 21,54% e o Ibovespa, alta de 3,64%; em dezembro, a ação caiu 4,34% e o índice, 6,37%.",
+      "A queda passa de um terço desde a máxima de fevereiro."
+     ],
+     "why": "Vale está na carteira; na última leitura (24/12, mercado fechado), VALE estava a US$ 9,71.",
+     "gap": "O texto cita o consenso sem listar casas.",
+     "src": [
+      [
+       "InfoMoney",
+       "https://www.infomoney.com.br/mercados/vale-vale3-2027-analise-tecnica-fundamentos"
+      ]
+     ],
+     "ed": "manha"
+    },
+    {
+     "t": "Bitcoin: Mt. Gox move 34.358 BTC (US$ 1,66 bilhão) para endereços novos após seis meses parada",
+     "s": "O bitcoin está em torno de US$ 48,3 mil, com queda de quase 2% no dia, segundo o The Block.",
+     "peso": 2,
+     "sub": "portfolio",
+     "fio": "bitcoin-fim-2026",
+     "pub": "2026-12-28",
+     "d": [
+      "Cerca de 24.051 BTC saíram de uma carteira e 10.306 de outra, logo repassados a outros endereços novos; se saíram do controle da Mt. Gox, ela ficaria com 28,8 BTC.",
+      "O último movimento era de 2 de junho (US$ 739 milhões)."
+     ],
+     "why": "Bitcoin está na carteira; movimentos da Mt. Gox já foram motivo de venda no mercado.",
+     "gap": "Não está identificado quem recebeu; a Arkham ainda não classificou os endereços.",
+     "src": [
+      [
+       "The Block",
+       "https://www.theblock.co/news/business/2026-12-28-mt-gox-moves-bitcoin-to-fresh-wallets-457896"
+      ]
+     ],
+     "ed": "manha"
+    },
+    {
+     "t": "B3 teve um IPO em 2026, a Compass, e 14 empresas saíram ou se preparam para sair",
+     "s": "O Seu Dinheiro vê a janela de ofertas continuando fechada em 2027 por causa dos juros altos; o Ibovespa fica perto de 167 mil pontos e o dólar, em R$ 5,64.",
+     "peso": 2,
+     "sub": "mercado",
+     "pub": "2026-12-28",
+     "src": [
+      [
+       "Seu Dinheiro",
+       "https://www.seudinheiro.com/2026/colunistas/abre-essa-janela-decisao-trump-chips-ataque-eua-cuba-agitam-mercados-rsgp"
+      ]
+     ],
+     "ed": "manha"
+    },
+    {
+     "t": "Super-ricos querem mais ações de países desenvolvidos e menos crédito privado em 2027, diz UBS",
+     "s": "Em pesquisa de 3 de dezembro com 111 bilionários, 54% pretendem aumentar ações desenvolvidas, 44% emergentes, 41% infraestrutura e 39% ouro e hedge funds.",
+     "peso": 2,
+     "sub": "mercado",
+     "pub": "2026-12-28",
+     "d": [
+      "Alguns investidores esfriam em ações de IA e software com compra alavancada; gestores citam saúde, financeiras, consumo básico e indústria nos EUA."
+     ],
+     "src": [
+      [
+       "CNBC",
+       "https://www.cnbc.com/2026/12/28/billionaire-investing-2027.html"
+      ]
+     ],
+     "ed": "manha"
+    },
+    {
+     "t": "Fool: Alphabet cai 10% em 2026 e ainda pode voltar à máxima, diz articulista",
+     "s": "O Fool argumenta que a Alphabet encerra o ano sob pressão por anúncios, com receita de Google e YouTube subindo 12% e 9%, mas que a avaliação parece artificialmente baixa e o negócio ganha peso em computação.",
+     "peso": 2,
+     "sub": "portfolio",
+     "pub": "2026-12-28",
+     "flag": "opinião do Fool",
+     "why": "Alphabet é da carteira; leitura de 24/12 (mercado fechado): GOOGL a US$ 292,91.",
+     "src": [
+      [
+       "Motley Fool",
+       "https://www.fool.com/investing/2026/12/28/alphabet-is-down-10-in-2026-is-it-a-buy-for-2027"
+      ]
+     ],
+     "ed": "manha"
+    },
+    {
+     "t": "Fool: AMD cai 26% do pico de outubro e sai do clube de US$ 1 trilhão",
+     "s": "O artigo vê a queda ligada a dúvidas sobre o ritmo do investimento em IA, restrição de chips à China e dívida de neoclouds, e alerta que a avaliação ainda é alta.",
+     "peso": 2,
+     "sub": "portfolio",
+     "pub": "2026-12-28",
+     "flag": "opinião do Fool",
+     "why": "AMD é da carteira.",
+     "src": [
+      [
+       "Motley Fool",
+       "https://www.fool.com/investing/2026/12/28/advanced-micro-devices-amd-stock-down-26-heading-2027-buy-dip-run-hills"
+      ]
+     ],
+     "ed": "manha"
+    },
+    {
+     "t": "Fool: bitcoin cai 45% no ano, e o ciclo de quatro anos sugere recuperação",
+     "s": "O artigo diz que a moeda caminha para o primeiro par de anos seguidos de perda e culpa medo de computação quântica, alta de juros e a febre da IA, mas lembra que subiu depois das quedas de 2014, 2018 e 2022.",
+     "peso": 2,
+     "sub": "portfolio",
+     "fio": "bitcoin-fim-2026",
+     "pub": "2026-12-28",
+     "flag": "opinião do Fool",
+     "why": "Bitcoin está na carteira.",
+     "src": [
+      [
+       "Motley Fool",
+       "https://www.fool.com/investing/2026/12/28/down-45-for-the-year-is-bitcoin-a-buy-right-now"
+      ]
+     ],
+     "ed": "manha"
+    }
+   ],
+   "more": {
+    "label": "Mais manchetes (não checadas)",
+    "rows": [
+     [
+      "Dollar Gains, Equity Futures Fall as US Hits Cuba: Markets Wrap",
+      "Bloomberg: dólar sobe e futuros caem com ataque a Cuba.",
+      "https://www.bloomberg.com/news/articles/2026-12-27/asian-stocks-set-for-cautious-start-bitcoin-gains-markets-wrap",
+      "Bloomberg"
+     ],
+     [
+      "Gold Declines in Line With Equities After US Strike on Cuba",
+      "Bloomberg: ouro cai junto com ações.",
+      "https://www.bloomberg.com/news/articles/2026-12-28/gold-edges-lower-as-investors-assess-rising-mideast-tensions",
+      "Bloomberg"
+     ],
+     [
+      "Yen Slides Toward 163 Per Dollar In Thin Trading, Cuba Strike",
+      "Bloomberg: iene perto de 163 por dólar.",
+      "https://www.bloomberg.com/news/articles/2026-12-28/japanese-yen-slides-to-weakest-since-july-thin-holiday-trading",
+      "Bloomberg"
+     ],
+     [
+      "Cuba Strike and AI Chip Curbs Send Emerging-Market Stocks Lower",
+      "Bloomberg: emergentes caem com Cuba e chips.",
+      "https://www.bloomberg.com/news/articles/2026-12-28/cuba-strike-and-ai-chip-curbs-send-emerging-market-stocks-lower",
+      "Bloomberg"
+     ],
+     [
+      "Japan’s Education Minister Quits Over Fundraising Scandal",
+      "Bloomberg: ministro da Educação do Japão renuncia.",
+      "https://www.bloomberg.com/news/articles/2026-12-28/japan-s-education-minister-quits-in-fresh-blow-to-takaichi",
+      "Bloomberg"
+     ],
+     [
+      "India’s Decade-Long Stock Winning Run at Risk as AI Hedge Fades",
+      "Bloomberg: sequência de alta da bolsa indiana em risco.",
+      "https://www.bloomberg.com/news/articles/2026-12-28/india-s-decade-long-stock-winning-run-at-risk-as-ai-hedge-fades",
+      "Bloomberg"
+     ],
+     [
+      "Asia Refiners in Talks to Bolster Oil-Supply Deals as 2027 Looms",
+      "Bloomberg: refinarias asiáticas buscam contratos de petróleo para 2027.",
+      "https://www.bloomberg.com/news/articles/2026-12-28/asia-refiners-oil-supply-deals-2027-wti-brent-crude",
+      "Bloomberg"
+     ],
+     [
+      "MTN to Pay $540 Million for Additional Spectrum in Nigeria",
+      "Bloomberg: MTN paga US$ 540 milhões por espectro na Nigéria.",
+      "https://www.bloomberg.com/news/articles/2026-12-28/mtn-to-pay-540-million-for-additional-spectrum-in-nigeria",
+      "Bloomberg"
+     ],
+     [
+      "Nomura to sell crypto subsidiary Laser Digital to UK firm due to low profitability",
+      "Nomura vende a Laser Digital.",
+      "https://www.theblock.co/news/business/2026-12-28-nomura-to-sell-crypto-subsidiary-laser-digital-457905",
+      "The Block"
+     ],
+     [
+      "South Korea unveils post-quantum cryptography plans for financial and crypto sectors",
+      "Coreia do Sul anuncia plano de criptografia pós-quântica.",
+      "https://www.theblock.co/news/regulation/2026-12-28-south-korea-post-quantum-cryptography-plans-457910",
+      "The Block"
+     ],
+     [
+      "China puts brakes on infrastructure spending splurge",
+      "FT: China freia gasto com infraestrutura.",
+      "https://www.ft.com/content/992fce09-dec7-4c4d-83ca-2202b2c031af?syn-25a6b1a6=1",
+      "Financial Times"
+     ]
+    ]
+   },
+   "week": [
+    [
+     "Seg 28/12",
+     "Boletim Focus (já saiu), relatório da dívida pública de novembro à tarde e balança comercial dos EUA; reação de Nova York ao ataque a Cuba."
+    ],
+    [
+     "Qua 30/12",
+     "Ata da reunião de dezembro do Fed, à tarde; Yiren Digital divulga balanço do 3º trimestre."
+    ],
+    [
+     "Qui 31/12",
+     "São Silvestre em São Paulo, com possível largada antecipada; temporais no RS; segunda trégua de Ano-Novo entre Rússia e Ucrânia."
+    ],
+    [
+     "Sex 01/01",
+     "Bolsas dos EUA fechadas; lei de controle de exportação de chips de IA passa a valer."
+    ]
+   ]
+  },
+  {
+   "id": "acompanhar",
+   "name": "Vale acompanhar",
+   "title": "Vale acompanhar",
+   "items": [
+    {
+     "t": "Cuba e EUA",
+     "s": "Resposta de Havana ao ataque, ameaça de novo golpe e papel do Congresso.",
+     "peso": 2,
+     "fio": "cuba-eua",
+     "next": "Reação cubana e votação ou resolução no Congresso americano nos próximos dias.",
+     "pub": "2026-12-28",
+     "ed": "manha"
+    },
+    {
+     "t": "Lei de exportação de chips",
+     "s": "Vira lei em 1º de janeiro sem assinatura de Trump; retaliação chinesa pendente.",
+     "peso": 2,
+     "fio": "chips-exportacao",
+     "next": "1º de janeiro; resposta de Pequim e CES de 5 a 9 de janeiro.",
+     "pub": "2026-12-28",
+     "ed": "manha"
+    },
+    {
+     "t": "Caso Master no STF",
+     "s": "Decisão de Fachin sobre pedido da PGR e investigação de ministros.",
+     "peso": 2,
+     "fio": "master-stf",
+     "next": "Fachin previu decisão entre fevereiro e março, segundo a edição anterior.",
+     "pub": "2026-12-28",
+     "ed": "manha"
+    },
+    {
+     "t": "Hasina em Bangladesh",
+     "s": "Barrada na fronteira, promete nova tentativa.",
+     "peso": 2,
+     "fio": "bangladesh-hasina",
+     "next": "Possível nova tentativa em janeiro.",
+     "pub": "2026-12-28",
+     "ed": "manha"
+    },
+    {
+     "t": "Ucrânia: tréguas de fim de ano",
+     "s": "Primeiro ataque só com mísseis próprios; segunda trégua na véspera de Ano-Novo.",
+     "peso": 2,
+     "fio": "ucrania-paz",
+     "next": "Trégua de 31 de dezembro e risco de ataque maciço russo antes.",
+     "pub": "2026-12-28",
+     "ed": "manha"
+    },
+    {
+     "t": "Governo Lula: posse em 5 de janeiro",
+     "s": "Posse com menos folga fiscal e agenda externa (Cuba, Davos).",
+     "peso": 2,
+     "fio": "lula-posse",
+     "next": "Posse em 5 de janeiro; Davos de 18 a 22.",
+     "pub": "2026-12-28",
+     "ed": "manha"
+    }
+   ]
+  }
+ ]
+}

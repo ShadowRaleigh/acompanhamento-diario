@@ -1278,6 +1278,18 @@
    "publisher": "Void Interactive",
    "genero": "tiro tático"
   },
+  "bringer-alfa-tecnico-para-android": {
+   "nome": "Bringer (alfa técnico para Android)",
+   "data": "2027-01",
+   "historico": [],
+   "visto_em": "2026-12-28",
+   "tipo": "evento",
+   "fonte": [
+    "Gematsu",
+    "https://www.gematsu.com/2026/12/bringer-mobile-tech-alpha-for-android-set-for-january-2027"
+   ],
+   "atualizado": "2026-12-28"
+  },
   "forza-horizon-6-primeira-expansao": {
    "nome": "Forza Horizon 6: primeira expansão",
    "data": "2027-01",
@@ -1313,25 +1325,6 @@
    ],
    "acompanhado": true,
    "atualizado": "2026-12-23"
-  },
-  "stranger-than-heaven": {
-   "nome": "Stranger Than Heaven",
-   "data": "2027-01",
-   "historico": [],
-   "visto_em": "2026-12-17",
-   "plataformas": [
-    "PS5",
-    "Xbox Series",
-    "PC"
-   ],
-   "estudio": "RGG Studio",
-   "publisher": "Sega",
-   "porte": "AAA",
-   "fonte": [
-    "Gematsu",
-    "https://www.gematsu.com/2026/12/stranger-than-heaven-prologue-demo-now-available-for-ps5-xbox-series"
-   ],
-   "atualizado": "2026-12-17"
   },
   "vindictus-defying-fate-beta": {
    "nome": "Vindictus: Defying Fate (beta)",
@@ -1501,6 +1494,33 @@
    "atualizado": "2026-12-21",
    "tipo": "jogo",
    "genero": "mundo aberto"
+  },
+  "stranger-than-heaven": {
+   "nome": "Stranger Than Heaven",
+   "data": "2027-01-15",
+   "historico": [
+    {
+     "em": "2026-12-28",
+     "de": "2027-01",
+     "para": "2027-01-15"
+    }
+   ],
+   "visto_em": "2026-12-17",
+   "plataformas": [
+    "PS5",
+    "Xbox Series",
+    "PC"
+   ],
+   "estudio": "Ryu Ga Gotoku Studio",
+   "publisher": "Sega",
+   "porte": "AAA",
+   "fonte": [
+    "The Guardian",
+    "https://www.theguardian.com/games/2026/dec/28/the-10-most-anticipated-video-games-of-2027"
+   ],
+   "atualizado": "2026-12-28",
+   "tipo": "jogo",
+   "genero": "ação/crime"
   },
   "stranger-than-heaven-demo-do-prologo-pc": {
    "nome": "Stranger Than Heaven: demo do prólogo (PC)",
@@ -1752,10 +1772,14 @@
    ],
    "publisher": "Nintendo",
    "fonte": [
-    "Game Informer",
-    "https://gameinformer.com/2026/12/15/metroid-ravenous-gets-its-own-nintendo-direct-next-month"
+    "The Guardian",
+    "https://www.theguardian.com/games/2026/dec/28/the-10-most-anticipated-video-games-of-2027"
    ],
-   "atualizado": "2026-12-15"
+   "atualizado": "2026-12-28",
+   "tipo": "jogo",
+   "estudio": "Nintendo",
+   "genero": "ação",
+   "porte": "AAA"
   },
   "the-9th-dragon": {
    "nome": "The 9th Dragon",
@@ -1813,10 +1837,10 @@
    "porte": "AAA",
    "confirmada": false,
    "fonte": [
-    "Push Square",
-    "https://www.pushsquare.com/guides/ps5-release-dates"
+    "The Guardian",
+    "https://www.theguardian.com/games/2026/dec/28/the-10-most-anticipated-video-games-of-2027"
    ],
-   "atualizado": "2026-12-22",
+   "atualizado": "2026-12-28",
    "estudio": "Firesprite",
    "publisher": "Sony"
   },
@@ -1894,6 +1918,19 @@
     "https://www.gamingonlinux.com/"
    ],
    "atualizado": "2026-12-15"
+  },
+  "sonic-racing-crossworlds-aigis": {
+   "nome": "Sonic Racing: CrossWorlds - Aigis",
+   "data": "2027-02",
+   "historico": [],
+   "visto_em": "2026-12-28",
+   "tipo": "atualizacao",
+   "estudio": "Sega",
+   "fonte": [
+    "Nintendo Life",
+    "https://www.nintendolife.com/news/2026/12/sonic-racing-crossworlds-year-two-might-be-getting-more-free-characters-than-expected"
+   ],
+   "atualizado": "2026-12-28"
   },
   "vampire-survivors-atualizacao-final": {
    "nome": "Vampire Survivors: atualização final",
@@ -2122,10 +2159,10 @@
    "porte": "AAA",
    "confirmada": false,
    "fonte": [
-    "Nintendo Life",
-    "https://www.nintendolife.com/news/2026/12/new-tomb-raider-gameplay-gets-mixed-response-but-it-looks-cool"
+    "The Guardian",
+    "https://www.theguardian.com/games/2026/dec/28/the-10-most-anticipated-video-games-of-2027"
    ],
-   "atualizado": "2026-12-24",
+   "atualizado": "2026-12-28",
    "plataformas": [
     "PS5"
    ]
@@ -3179,6 +3216,19 @@
    ],
    "atualizado": "2026-12-09"
   },
+  "shin-megami-tensei-35-anos-celebracao": {
+   "nome": "Shin Megami Tensei: 35 anos (celebração)",
+   "data": "2027-10",
+   "historico": [],
+   "visto_em": "2026-12-28",
+   "tipo": "evento",
+   "estudio": "Atlus",
+   "fonte": [
+    "Nintendo Life",
+    "https://www.nintendolife.com/news/2026/12/atlus-to-celebrate-35-years-of-shin-megami-tensei-in-2027"
+   ],
+   "atualizado": "2026-12-28"
+  },
   "mortal-shell-2-atualizacao-grande": {
    "nome": "Mortal Shell 2 - atualização grande",
    "data": "2027-T1",
@@ -3372,6 +3422,27 @@
     "https://www.rockpapershotgun.com/julians-most-anticipated-pc-games-for-2027"
    ],
    "atualizado": "2026-12-27"
+  },
+  "kingdom-hearts-4": {
+   "nome": "Kingdom Hearts 4",
+   "data": "2027-T4",
+   "historico": [],
+   "visto_em": "2026-12-28",
+   "tipo": "jogo",
+   "plataformas": [
+    "PS5",
+    "Xbox Series",
+    "Switch 2",
+    "PC"
+   ],
+   "estudio": "Square Enix",
+   "genero": "RPG de ação",
+   "porte": "AAA",
+   "fonte": [
+    "Eurogamer",
+    "https://www.eurogamer.net/kingdom-hearts-4-2027-gold-master-yasue"
+   ],
+   "atualizado": "2026-12-28"
   },
   "kingdom-hearts-iv": {
    "nome": "Kingdom Hearts IV",
@@ -3716,6 +3787,26 @@
    "acompanhado": true,
    "atualizado": "2026-12-09"
   },
+  "ever-fables": {
+   "nome": "Ever Fables",
+   "data": "",
+   "historico": [],
+   "visto_em": "2026-12-28",
+   "tipo": "jogo",
+   "plataformas": [
+    "PS5",
+    "Xbox Series",
+    "Switch 2",
+    "PC"
+   ],
+   "estudio": "NorthStar Games",
+   "porte": "indie",
+   "fonte": [
+    "Gematsu",
+    "https://www.gematsu.com/2026/12/dark-fairy-tale-adventure-game-ever-fables-announced-for-ps5-xbox-series-switch-2-and-pc"
+   ],
+   "atualizado": "2026-12-28"
+  },
   "falling-frontier": {
    "nome": "Falling Frontier",
    "data": "",
@@ -4008,6 +4099,20 @@
    ],
    "atualizado": "2026-12-13"
   },
+  "rune-factory-6": {
+   "nome": "Rune Factory 6",
+   "data": "",
+   "historico": [],
+   "visto_em": "2026-12-28",
+   "tipo": "jogo",
+   "estudio": "Marvelous",
+   "genero": "RPG/simulação de fazenda",
+   "fonte": [
+    "Nintendo Life",
+    "https://www.nintendolife.com/news/2026/12/rune-factory-dev-says-fans-will-have-to-wait-just-a-little-longer-for-rune-factory-6"
+   ],
+   "atualizado": "2026-12-28"
+  },
   "sequencia-de-007-first-light": {
    "nome": "Sequência de 007 First Light",
    "data": "",
@@ -4065,10 +4170,10 @@
    "genero": "RPG",
    "porte": "AAA",
    "fonte": [
-    "PC Gamer",
-    "https://www.pcgamer.com/games/rpg/knights-of-the-old-republic-remake-took-5-years-to-resurface-because-it-was-too-big-for-its-original-devs-saber-ceo-says"
+    "Nintendo Life",
+    "https://www.nintendolife.com/news/2026/12/star-wars-knights-of-the-old-republic-remake-dev-says-it-would-be-interested-in-reviving-mass-effect"
    ],
-   "atualizado": "2026-12-25",
+   "atualizado": "2026-12-28",
    "confirmada": false
   },
   "steamos-3-10-estavel": {
