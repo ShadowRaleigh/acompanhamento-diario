@@ -1082,10 +1082,10 @@
    "porte": "AAA",
    "confirmada": false,
    "fonte": [
-    "IGN",
-    "https://www.ign.com/articles/pokemon-winds-and-waves-could-completely-revitalize-the-franchise-in-2027"
+    "Eurogamer",
+    "https://www.eurogamer.net/pokemon-winds-waves-development-going-strong-gameplay-leak"
    ],
-   "atualizado": "2026-12-24"
+   "atualizado": "2026-12-28"
   },
   "salt-and-sacrilege": {
    "nome": "Salt and Sacrilege",
@@ -1238,6 +1238,26 @@
    ],
    "acompanhado": true,
    "atualizado": "2026-12-22"
+  },
+  "tokyo-stories": {
+   "nome": "Tokyo Stories",
+   "data": "2027",
+   "historico": [],
+   "visto_em": "2026-12-28",
+   "tipo": "jogo",
+   "plataformas": [
+    "PC (Steam)"
+   ],
+   "estudio": "Drecom",
+   "publisher": "Happinet",
+   "genero": "aventura",
+   "porte": "indie",
+   "confirmada": false,
+   "fonte": [
+    "Automaton",
+    "https://automaton-media.com/en/news/japanese-urban-liminal-space-exploration-game-tokyo-stories-to-release-in-2027-after-4-years-of-postponements"
+   ],
+   "atualizado": "2026-12-28"
   },
   "vampire-survivors-final-update": {
    "nome": "Vampire Survivors: Final Update",
@@ -1488,10 +1508,10 @@
    ],
    "confirmada": false,
    "fonte": [
-    "Eurogamer",
-    "https://www.eurogamer.net/playstation-ps5-2027-most-pre-ordered-games-xbox"
+    "Push Square",
+    "https://www.pushsquare.com/news/2026/12/anantas-watch-dogs-inspired-gameplay-revealed-in-new-ps5-promo-video"
    ],
-   "atualizado": "2026-12-21",
+   "atualizado": "2026-12-28",
    "tipo": "jogo",
    "genero": "mundo aberto"
   },
@@ -1591,6 +1611,25 @@
     "https://www.gematsu.com/2026/12/curse-of-the-crimson-stag-launches-january-18-2027"
    ],
    "atualizado": "2026-12-16"
+  },
+  "witchspire-the-frozen-tundra": {
+   "nome": "Witchspire: The Frozen Tundra",
+   "data": "2027-01-20",
+   "historico": [],
+   "visto_em": "2026-12-28",
+   "tipo": "atualizacao",
+   "plataformas": [
+    "PC"
+   ],
+   "estudio": "Envar Games",
+   "genero": "sobrevivência",
+   "porte": "indie",
+   "confirmada": false,
+   "fonte": [
+    "80 Level",
+    "https://80.lv/articles/this-beautiful-open-world-survival-game-is-like-palworld-meets-hogwarts-legacy"
+   ],
+   "atualizado": "2026-12-28"
   },
   "wonderpaws-beta-fechado": {
    "nome": "WonderPaws – beta fechado",
@@ -1837,12 +1876,12 @@
    "porte": "AAA",
    "confirmada": false,
    "fonte": [
-    "The Guardian",
-    "https://www.theguardian.com/games/2026/dec/28/the-10-most-anticipated-video-games-of-2027"
+    "IGN",
+    "https://www.ign.com/articles/what-to-expect-from-playstation-in-2027"
    ],
    "atualizado": "2026-12-28",
    "estudio": "Firesprite",
-   "publisher": "Sony"
+   "publisher": "Sony Interactive Entertainment"
   },
   "witchbrook": {
    "nome": "Witchbrook",
@@ -2907,16 +2946,18 @@
    "tipo": "jogo",
    "estudio": "Square Enix",
    "publisher": "Square Enix",
-   "genero": "RPG",
+   "genero": "RPG de ação",
    "porte": "AAA",
    "confirmada": false,
    "fonte": [
     "Game Informer",
-    "https://gameinformer.com/cover-reveal/2026/12/22/cover-reveal-final-fantasy-vii-revelation"
+    "https://gameinformer.com/preview/2026/12/28/vincent-could-be-the-new-best-party-member"
    ],
-   "atualizado": "2026-12-22",
+   "atualizado": "2026-12-28",
    "plataformas": [
-    "Switch 2"
+    "PS5",
+    "Xbox Series X/S",
+    "PC"
    ]
   },
   "divinity-revelacao-de-gameplay-na-pax-east": {
@@ -3065,12 +3106,17 @@
   },
   "god-of-war-laufey": {
    "nome": "God of War Laufey",
-   "data": "2027-05",
+   "data": "2027-05-20",
    "historico": [
     {
      "em": "2026-12-27",
      "de": "2027-05-20",
      "para": "2027-05"
+    },
+    {
+     "em": "2026-12-28",
+     "de": "2027-05",
+     "para": "2027-05-20"
     }
    ],
    "visto_em": "2026-12-11",
@@ -3079,15 +3125,16 @@
     "PS5"
    ],
    "estudio": "Santa Monica Studio",
-   "publisher": "Sony",
+   "publisher": "Sony Interactive Entertainment",
    "genero": "ação",
    "porte": "AAA",
    "confirmada": false,
    "fonte": [
-    "Push Square",
-    "https://www.pushsquare.com/news/2026/12/rumour-naughty-dogs-intergalactic-ps5-release-date-narrowed-down"
+    "IGN",
+    "https://www.ign.com/articles/what-to-expect-from-playstation-in-2027"
    ],
-   "atualizado": "2026-12-27"
+   "atualizado": "2026-12-28",
+   "acompanhado": true
   },
   "persona-4-revival-switch-2": {
    "nome": "Persona 4 Revival (Switch 2)",
@@ -3821,6 +3868,40 @@
    ],
    "atualizado": "2026-12-18"
   },
+  "fallout-3-remastered": {
+   "nome": "Fallout 3 Remastered",
+   "data": "",
+   "historico": [],
+   "visto_em": "2026-12-28",
+   "tipo": "jogo",
+   "estudio": "Bethesda",
+   "publisher": "Bethesda",
+   "genero": "RPG",
+   "confirmada": false,
+   "fonte": [
+    "PC Gamer",
+    "https://www.pcgamer.com/games/the-elder-scrolls/the-future-of-fallout-and-the-elder-scrolls-everything-bethesda-announced-in-2026"
+   ],
+   "acompanhado": true,
+   "atualizado": "2026-12-28"
+  },
+  "fallout-new-vegas-remastered": {
+   "nome": "Fallout: New Vegas Remastered",
+   "data": "",
+   "historico": [],
+   "visto_em": "2026-12-28",
+   "tipo": "jogo",
+   "estudio": "Bethesda",
+   "publisher": "Bethesda",
+   "genero": "RPG",
+   "confirmada": false,
+   "fonte": [
+    "PC Gamer",
+    "https://www.pcgamer.com/games/the-elder-scrolls/the-future-of-fallout-and-the-elder-scrolls-everything-bethesda-announced-in-2026"
+   ],
+   "acompanhado": true,
+   "atualizado": "2026-12-28"
+  },
   "for-the-stars": {
    "nome": "For the Stars",
    "data": "",
@@ -4226,6 +4307,24 @@
    ],
    "acompanhado": true,
    "atualizado": "2026-12-27"
+  },
+  "the-elder-scrolls-vi-sentinel": {
+   "nome": "The Elder Scrolls VI: Sentinel",
+   "data": "",
+   "historico": [],
+   "visto_em": "2026-12-28",
+   "tipo": "jogo",
+   "estudio": "Bethesda Game Studios",
+   "publisher": "Bethesda",
+   "genero": "RPG",
+   "porte": "AAA",
+   "confirmada": false,
+   "fonte": [
+    "PC Gamer",
+    "https://www.pcgamer.com/games/the-elder-scrolls/the-future-of-fallout-and-the-elder-scrolls-everything-bethesda-announced-in-2026"
+   ],
+   "acompanhado": true,
+   "atualizado": "2026-12-28"
   },
   "the-legend-of-heroes-trails-from-zero-remake": {
    "nome": "The Legend of Heroes: Trails from Zero (remake)",
