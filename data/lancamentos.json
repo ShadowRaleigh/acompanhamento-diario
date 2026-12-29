@@ -13,21 +13,6 @@
    ],
    "atualizado": "2026-12-21"
   },
-  "torpedia": {
-   "nome": "Torpedia",
-   "data": "2026-12",
-   "historico": [],
-   "visto_em": "2026-12-19",
-   "tipo": "jogo",
-   "estudio": "RocketWerkz",
-   "genero": "gestão de submarino",
-   "confirmada": false,
-   "fonte": [
-    "PC Gamer",
-    "https://www.pcgamer.com/games/survival-crafting/dean-hall-has-a-new-submarine-management-game-out-and-a-new-games-platform-to-launch-it-on"
-   ],
-   "atualizado": "2026-12-19"
-  },
   "warframe-tau-update-45": {
    "nome": "Warframe: Tau (Update 45)",
    "data": "2026-12",
@@ -2484,6 +2469,26 @@
    ],
    "atualizado": "2026-12-17"
   },
+  "warhammer-40-000-dark-heresy": {
+   "nome": "Warhammer 40,000: Dark Heresy",
+   "data": "2027-02-25",
+   "historico": [],
+   "visto_em": "2026-12-29",
+   "tipo": "jogo",
+   "plataformas": [
+    "PC",
+    "PS5",
+    "Xbox Series"
+   ],
+   "estudio": "Owlcat Games",
+   "genero": "RPG",
+   "confirmada": false,
+   "fonte": [
+    "IGN",
+    "https://www.ign.com/articles/warhammer-40000-dark-heresy-gets-new-release-date-after-month-long-delay-confirmation"
+   ],
+   "atualizado": "2026-12-29"
+  },
   "cinder-city": {
    "nome": "Cinder City",
    "data": "2027-03",
@@ -4294,6 +4299,20 @@
    ],
    "atualizado": "2026-12-18"
   },
+  "silent-hill-1-remake": {
+   "nome": "Silent Hill 1 (remake)",
+   "data": "",
+   "historico": [],
+   "visto_em": "2026-12-29",
+   "tipo": "jogo",
+   "publisher": "Konami",
+   "genero": "terror",
+   "fonte": [
+    "Eurogamer",
+    "https://www.eurogamer.net/silent-hill-second-third-wave-silent-hill-1-remake-okamoto"
+   ],
+   "atualizado": "2026-12-29"
+  },
   "squadron-42": {
    "nome": "Squadron 42",
    "data": "",
@@ -4492,14 +4511,40 @@
    "historico": [],
    "visto_em": "2026-12-27",
    "tipo": "jogo",
-   "genero": "card game",
+   "genero": "tática por turnos",
    "porte": "indie",
    "confirmada": false,
    "fonte": [
-    "Rock Paper Shotgun",
-    "https://www.rockpapershotgun.com/julians-most-anticipated-pc-games-for-2027"
+    "80 Level",
+    "https://80.lv/articles/thief-returns-with-new-tactical-game-built-around-cards"
    ],
-   "atualizado": "2026-12-27"
+   "atualizado": "2026-12-29",
+   "estudio": "Waves All Day"
+  },
+  "torpedia": {
+   "nome": "Torpedia",
+   "data": "",
+   "historico": [
+    {
+     "em": "2026-12-29",
+     "de": "2026-12",
+     "para": ""
+    }
+   ],
+   "visto_em": "2026-12-19",
+   "tipo": "jogo",
+   "estudio": "RocketWerkz",
+   "genero": "simulação",
+   "confirmada": false,
+   "fonte": [
+    "GamingOnLinux",
+    "https://www.gamingonlinux.com/2026/12/torpedia-is-a-new-submarine-colony-management-game-from-rocketwerkz"
+   ],
+   "atualizado": "2026-12-29",
+   "plataformas": [
+    "Ahwoo"
+   ],
+   "porte": "indie"
   },
   "total-war-warhammer-40-000": {
    "nome": "Total War: Warhammer 40,000",
