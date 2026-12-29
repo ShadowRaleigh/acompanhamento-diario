@@ -842,6 +842,20 @@
    ],
    "atualizado": "2026-12-16"
   },
+  "final-fantasy-tactics-the-ivalice-chronicles-conteudo-novo": {
+   "nome": "Final Fantasy Tactics: The Ivalice Chronicles (conteúdo novo)",
+   "data": "2027",
+   "historico": [],
+   "visto_em": "2026-12-29",
+   "tipo": "atualizacao",
+   "genero": "RPG tático",
+   "confirmada": false,
+   "fonte": [
+    "Nintendo Life",
+    "https://www.nintendolife.com/news/2026/12/final-fantasy-tactics-ivalice-chronicles-team-to-unveil-new-content-in-2027"
+   ],
+   "atualizado": "2026-12-29"
+  },
   "guns-undarkness": {
    "nome": "Guns Undarkness",
    "data": "2027",
@@ -1071,6 +1085,22 @@
    ],
    "atualizado": "2026-12-13"
   },
+  "pokemon-pokopia-parte-3-do-passe-de-expansao": {
+   "nome": "Pokémon Pokopia: Parte 3 do passe de expansão",
+   "data": "2027",
+   "historico": [],
+   "visto_em": "2026-12-29",
+   "tipo": "atualizacao",
+   "plataformas": [
+    "Switch 2"
+   ],
+   "confirmada": false,
+   "fonte": [
+    "Nintendo Life",
+    "https://www.nintendolife.com/news/2026/12/nintendo-reveals-japans-most-downloaded-switch-2-games-in-2026"
+   ],
+   "atualizado": "2026-12-29"
+  },
   "pokemon-winds-and-waves": {
    "nome": "Pokémon Winds and Waves",
    "data": "2027",
@@ -1282,6 +1312,29 @@
    ],
    "atualizado": "2026-12-11"
   },
+  "warhammer-age-of-sigmar-deathmaster": {
+   "nome": "Warhammer Age of Sigmar: Deathmaster",
+   "data": "2027",
+   "historico": [],
+   "visto_em": "2026-12-29",
+   "tipo": "jogo",
+   "plataformas": [
+    "PC",
+    "PS5",
+    "Xbox Series X|S",
+    "Switch 2"
+   ],
+   "estudio": "Old Skull Games",
+   "publisher": "Dotemu",
+   "genero": "plataforma/furtividade",
+   "porte": "indie",
+   "confirmada": false,
+   "fonte": [
+    "80 Level",
+    "https://80.lv/articles/warhammer-deathmaster-mixes-mark-of-the-ninja-with-hollow-knight"
+   ],
+   "atualizado": "2026-12-29"
+  },
   "warrants-a-ready-or-not-story": {
    "nome": "Warrants: A Ready or Not Story",
    "data": "2027",
@@ -1461,6 +1514,23 @@
     "https://www.nintendolife.com/news/2026/12/sonic-racing-crossworlds-x-evangelion-year-two-dlc-launches-next-month"
    ],
    "atualizado": "2026-12-23"
+  },
+  "slime-rancher-2-switch-2": {
+   "nome": "Slime Rancher 2 (Switch 2)",
+   "data": "2027-01-13",
+   "historico": [],
+   "visto_em": "2026-12-29",
+   "tipo": "jogo",
+   "plataformas": [
+    "Switch 2"
+   ],
+   "genero": "simulação",
+   "confirmada": false,
+   "fonte": [
+    "Nintendo Life",
+    "https://www.nintendolife.com/news/2026/12/slime-rancher-2-launches-for-switch-2-early-next-month-includes-nintendo-exclusive-in-game-toy"
+   ],
+   "atualizado": "2026-12-29"
   },
   "wuthering-waves-4-0-lucielle": {
    "nome": "Wuthering Waves 4.0 - Lucielle",
@@ -1811,14 +1881,15 @@
    ],
    "publisher": "Nintendo",
    "fonte": [
-    "The Guardian",
-    "https://www.theguardian.com/games/2026/dec/28/the-10-most-anticipated-video-games-of-2027"
+    "Nintendo Life",
+    "https://www.nintendolife.com/news/2026/12/metroid-ravenous-switch-2-eshop-download-card-includes-lenticular-art"
    ],
-   "atualizado": "2026-12-28",
+   "atualizado": "2026-12-29",
    "tipo": "jogo",
    "estudio": "Nintendo",
-   "genero": "ação",
-   "porte": "AAA"
+   "genero": "ação/aventura",
+   "porte": "AAA",
+   "confirmada": false
   },
   "the-9th-dragon": {
    "nome": "The 9th Dragon",
@@ -4122,6 +4193,20 @@
     "https://www.pcgamer.com/gaming-industry/live/news/the-game-awards-2026-live-coverage/"
    ],
    "atualizado": "2026-12-11"
+  },
+  "pestbound": {
+   "nome": "PESTBOUND",
+   "data": "",
+   "historico": [],
+   "visto_em": "2026-12-29",
+   "tipo": "jogo",
+   "genero": "sobrevivência",
+   "confirmada": false,
+   "fonte": [
+    "GamingOnLinux",
+    "https://www.gamingonlinux.com/2026/12/pestbound-looks-like-project-zomboid-with-a-destructible-voxel-world"
+   ],
+   "atualizado": "2026-12-29"
   },
   "project-sanguis": {
    "nome": "Project Sanguis",
