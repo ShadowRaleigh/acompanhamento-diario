@@ -1274,6 +1274,30 @@
    ],
    "atualizado": "2026-12-28"
   },
+  "tomb-raider-legacy-of-atlantis": {
+   "nome": "Tomb Raider: Legacy of Atlantis",
+   "data": "2027",
+   "historico": [
+    {
+     "em": "2026-12-30",
+     "de": "2027-02-12",
+     "para": "2027"
+    }
+   ],
+   "visto_em": "2026-12-11",
+   "tipo": "jogo",
+   "genero": "aventura",
+   "porte": "AAA",
+   "confirmada": false,
+   "fonte": [
+    "VGC",
+    "https://www.videogameschronicle.com/features/will-third-time-be-the-charm-for-tomb-raider-legacy-of-atlantis"
+   ],
+   "atualizado": "2026-12-30",
+   "plataformas": [
+    "PS5"
+   ]
+  },
   "vampire-survivors-final-update": {
    "nome": "Vampire Survivors: Final Update",
    "data": "2027",
@@ -1826,6 +1850,24 @@
    ],
    "atualizado": "2026-12-11"
   },
+  "street-fighter-6-tifa-dlc": {
+   "nome": "Street Fighter 6: Tifa (DLC)",
+   "data": "2027-01-26",
+   "historico": [],
+   "visto_em": "2026-12-30",
+   "tipo": "atualizacao",
+   "plataformas": [
+    "Street Fighter 6"
+   ],
+   "publisher": "Capcom",
+   "genero": "luta",
+   "confirmada": false,
+   "fonte": [
+    "Nintendo Life",
+    "https://www.nintendolife.com/news/2026/12/street-fighters-40th-anniversary-celebrations-start-very-soon"
+   ],
+   "atualizado": "2026-12-30"
+  },
   "come-to-my-party": {
    "nome": "Come to my Party!",
    "data": "2027-01-28",
@@ -2244,24 +2286,6 @@
    "atualizado": "2026-12-18",
    "tipo": "jogo"
   },
-  "tomb-raider-legacy-of-atlantis": {
-   "nome": "Tomb Raider: Legacy of Atlantis",
-   "data": "2027-02-12",
-   "historico": [],
-   "visto_em": "2026-12-11",
-   "tipo": "jogo",
-   "genero": "aventura",
-   "porte": "AAA",
-   "confirmada": false,
-   "fonte": [
-    "The Guardian",
-    "https://www.theguardian.com/games/2026/dec/28/the-10-most-anticipated-video-games-of-2027"
-   ],
-   "atualizado": "2026-12-28",
-   "plataformas": [
-    "PS5"
-   ]
-  },
   "witchfire-1-0": {
    "nome": "Witchfire 1.0",
    "data": "2027-02-16",
@@ -2484,10 +2508,10 @@
    "genero": "RPG",
    "confirmada": false,
    "fonte": [
-    "IGN",
-    "https://www.ign.com/articles/warhammer-40000-dark-heresy-gets-new-release-date-after-month-long-delay-confirmation"
+    "Gematsu",
+    "https://www.gematsu.com/2026/12/warhammer-40000-dark-heresy-delayed-to-february-25-2027"
    ],
-   "atualizado": "2026-12-29"
+   "atualizado": "2026-12-30"
   },
   "cinder-city": {
    "nome": "Cinder City",
@@ -3443,25 +3467,6 @@
    ],
    "atualizado": "2026-12-11"
   },
-  "intergalactic-the-heretic-prophet": {
-   "nome": "Intergalactic: The Heretic Prophet",
-   "data": "2027-T3",
-   "historico": [],
-   "visto_em": "2026-12-27",
-   "tipo": "jogo",
-   "plataformas": [
-    "PS5"
-   ],
-   "estudio": "Naughty Dog",
-   "publisher": "Sony",
-   "porte": "AAA",
-   "confirmada": false,
-   "fonte": [
-    "Push Square",
-    "https://www.pushsquare.com/news/2026/12/rumour-naughty-dogs-intergalactic-ps5-release-date-narrowed-down"
-   ],
-   "atualizado": "2026-12-27"
-  },
   "resident-evil-veronica": {
    "nome": "Resident Evil Veronica",
    "data": "2027-T3",
@@ -4068,6 +4073,31 @@
    ],
    "atualizado": "2026-12-23"
   },
+  "intergalactic-the-heretic-prophet": {
+   "nome": "Intergalactic: The Heretic Prophet",
+   "data": "",
+   "historico": [
+    {
+     "em": "2026-12-30",
+     "de": "2027-T3",
+     "para": ""
+    }
+   ],
+   "visto_em": "2026-12-27",
+   "tipo": "jogo",
+   "plataformas": [
+    "PS5"
+   ],
+   "estudio": "Naughty Dog",
+   "publisher": "Sony",
+   "porte": "AAA",
+   "confirmada": false,
+   "fonte": [
+    "VGC",
+    "https://www.videogameschronicle.com/features/intergalactic-the-heretic-prophet"
+   ],
+   "atualizado": "2026-12-30"
+  },
   "jurassic-park-survival": {
    "nome": "Jurassic Park: Survival",
    "data": "",
@@ -4181,6 +4211,16 @@
    ],
    "acompanhado": false,
    "atualizado": "2026-12-24"
+  },
+  "peel-the-earth": {
+   "nome": "Peel the Earth",
+   "data": "",
+   "historico": [],
+   "visto_em": "2026-12-30",
+   "tipo": "jogo",
+   "genero": "incremental",
+   "confirmada": false,
+   "atualizado": "2026-12-30"
   },
   "persona-6": {
    "nome": "Persona 6",
@@ -4375,6 +4415,16 @@
    ],
    "acompanhado": true,
    "atualizado": "2026-12-22"
+  },
+  "stonegate": {
+   "nome": "Stonegate",
+   "data": "",
+   "historico": [],
+   "visto_em": "2026-12-30",
+   "tipo": "jogo",
+   "genero": "RPG",
+   "confirmada": false,
+   "atualizado": "2026-12-30"
   },
   "the-alters-switch-2": {
    "nome": "The Alters (Switch 2)",
