@@ -1133,6 +1133,38 @@
    ],
    "atualizado": "2026-12-22"
   },
+  "stranger-than-heaven": {
+   "nome": "Stranger Than Heaven",
+   "data": "2027",
+   "historico": [
+    {
+     "em": "2026-12-28",
+     "de": "2027-01",
+     "para": "2027-01-15"
+    },
+    {
+     "em": "2026-12-30",
+     "de": "2027-01-15",
+     "para": "2027"
+    }
+   ],
+   "visto_em": "2026-12-17",
+   "plataformas": [
+    "PS5",
+    "Xbox Series",
+    "PC"
+   ],
+   "estudio": "RGG Studio",
+   "publisher": "Sega",
+   "porte": "AAA",
+   "fonte": [
+    "Rock Paper Shotgun",
+    "https://www.rockpapershotgun.com/marks-most-anticipated-pc-games-for-2027"
+   ],
+   "atualizado": "2026-12-30",
+   "tipo": "jogo",
+   "genero": "ação/crime"
+  },
   "sundown": {
    "nome": "Sundown",
    "data": "2027",
@@ -1201,6 +1233,29 @@
    "estudio": "Beenox",
    "publisher": "Activision"
   },
+  "the-simpsons-hit-run-remaster": {
+   "nome": "The Simpsons: Hit & Run Remaster",
+   "data": "2027",
+   "historico": [
+    {
+     "em": "2026-12-30",
+     "de": "2027-T3",
+     "para": "2027"
+    }
+   ],
+   "visto_em": "2026-12-11",
+   "plataformas": [
+    "PC"
+   ],
+   "estudio": "Beenox",
+   "publisher": "Activision",
+   "fonte": [
+    "Rock Paper Shotgun",
+    "https://www.rockpapershotgun.com/marks-most-anticipated-pc-games-for-2027"
+   ],
+   "atualizado": "2026-12-30",
+   "tipo": "jogo"
+  },
   "the-witcher-3-songs-of-the-past": {
    "nome": "The Witcher 3: Songs of the Past",
    "data": "2027",
@@ -1248,11 +1303,12 @@
    "estudio": "CD Projekt Red",
    "confirmada": false,
    "fonte": [
-    "Push Square",
-    "https://www.pushsquare.com/guides/ps5-release-dates"
+    "Rock Paper Shotgun",
+    "https://www.rockpapershotgun.com/marks-most-anticipated-pc-games-for-2027"
    ],
    "acompanhado": true,
-   "atualizado": "2026-12-22"
+   "atualizado": "2026-12-30",
+   "genero": "RPG"
   },
   "tokyo-stories": {
    "nome": "Tokyo Stories",
@@ -1593,33 +1649,6 @@
    "atualizado": "2026-12-28",
    "tipo": "jogo",
    "genero": "mundo aberto"
-  },
-  "stranger-than-heaven": {
-   "nome": "Stranger Than Heaven",
-   "data": "2027-01-15",
-   "historico": [
-    {
-     "em": "2026-12-28",
-     "de": "2027-01",
-     "para": "2027-01-15"
-    }
-   ],
-   "visto_em": "2026-12-17",
-   "plataformas": [
-    "PS5",
-    "Xbox Series",
-    "PC"
-   ],
-   "estudio": "Ryu Ga Gotoku Studio",
-   "publisher": "Sega",
-   "porte": "AAA",
-   "fonte": [
-    "The Guardian",
-    "https://www.theguardian.com/games/2026/dec/28/the-10-most-anticipated-video-games-of-2027"
-   ],
-   "atualizado": "2026-12-28",
-   "tipo": "jogo",
-   "genero": "ação/crime"
   },
   "stranger-than-heaven-demo-do-prologo-pc": {
    "nome": "Stranger Than Heaven: demo do prólogo (PC)",
@@ -2133,17 +2162,18 @@
    "historico": [],
    "visto_em": "2026-12-11",
    "tipo": "jogo",
-   "genero": "Tiro",
+   "genero": "tiro",
    "porte": "AAA",
    "confirmada": false,
    "fonte": [
-    "Push Square",
-    "https://www.pushsquare.com/guides/ps5-release-dates"
+    "IGN",
+    "https://www.ign.com/articles/metro-4a-games-designated-undesirable-russian-justice-ministry"
    ],
-   "atualizado": "2026-12-22",
+   "atualizado": "2026-12-30",
    "plataformas": [
     "PS5"
-   ]
+   ],
+   "estudio": "4A Games"
   },
   "muramasa-revenant-blades": {
    "nome": "Muramasa: Revenant Blades",
@@ -2502,14 +2532,14 @@
    "plataformas": [
     "PC",
     "PS5",
-    "Xbox Series"
+    "Xbox Series X|S"
    ],
    "estudio": "Owlcat Games",
    "genero": "RPG",
    "confirmada": false,
    "fonte": [
-    "Gematsu",
-    "https://www.gematsu.com/2026/12/warhammer-40000-dark-heresy-delayed-to-february-25-2027"
+    "Eurogamer",
+    "https://www.eurogamer.net/warhammer-40000-dark-heresy-delayed-february-2027"
    ],
    "atualizado": "2026-12-30"
   },
@@ -3046,17 +3076,17 @@
    "tipo": "jogo",
    "estudio": "Square Enix",
    "publisher": "Square Enix",
-   "genero": "RPG de ação",
+   "genero": "RPG",
    "porte": "AAA",
    "confirmada": false,
    "fonte": [
     "Game Informer",
-    "https://gameinformer.com/preview/2026/12/28/vincent-could-be-the-new-best-party-member"
+    "https://gameinformer.com/preview/2026/12/30/how-fits-lets-your-customize-party-members-even-further"
    ],
-   "atualizado": "2026-12-28",
+   "atualizado": "2026-12-30",
    "plataformas": [
     "PS5",
-    "Xbox Series X/S",
+    "Xbox Series X|S",
     "PC"
    ]
   },
@@ -3514,25 +3544,6 @@
    "fonte": [
     "PC Gamer",
     "https://www.pcgamer.com/gaming-industry/live/news/the-game-awards-2026-live-coverage/"
-   ],
-   "atualizado": "2026-12-11"
-  },
-  "the-simpsons-hit-run-remaster": {
-   "nome": "The Simpsons: Hit & Run Remaster",
-   "data": "2027-T3",
-   "historico": [],
-   "visto_em": "2026-12-11",
-   "plataformas": [
-    "PS5",
-    "Xbox Series",
-    "Switch 2",
-    "PC"
-   ],
-   "estudio": "Beenox",
-   "publisher": "Activision",
-   "fonte": [
-    "Gematsu",
-    "https://www.gematsu.com/2026/12/the-simpsons-hit-run-remake-announced-for-ps5-xbox-series-switch-2-and-pc"
    ],
    "atualizado": "2026-12-11"
   },
