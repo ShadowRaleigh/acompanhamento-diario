@@ -1102,6 +1102,20 @@
    ],
    "atualizado": "2026-12-28"
   },
+  "stalker-2-proximo-capitulo": {
+   "nome": "Stalker 2: próximo capítulo",
+   "data": "2027",
+   "historico": [],
+   "visto_em": "2026-12-31",
+   "tipo": "atualizacao",
+   "estudio": "GSC Game World",
+   "confirmada": false,
+   "fonte": [
+    "Eurogamer",
+    "https://www.eurogamer.net/stalker-2-next-chapter-teaser-2027-monolith"
+   ],
+   "atualizado": "2026-12-31"
+  },
   "state-of-decay-3": {
    "nome": "State of Decay 3",
    "data": "2027",
@@ -1431,6 +1445,20 @@
    ],
    "atualizado": "2026-12-27"
   },
+  "frutiger-space": {
+   "nome": "Frutiger Space",
+   "data": "2027-01",
+   "historico": [],
+   "visto_em": "2026-12-31",
+   "tipo": "evento",
+   "porte": "indie",
+   "confirmada": false,
+   "fonte": [
+    "80 Level",
+    "https://80.lv/"
+   ],
+   "atualizado": "2026-12-31"
+  },
   "sekiro-no-defeat-serie-de-tv": {
    "nome": "Sekiro: No Defeat (série de TV)",
    "data": "2027-01",
@@ -1754,6 +1782,23 @@
     "https://automaton-media.com/en/news/cute-furry-city-life-sim-wonderpaws-is-accepting-closed-beta-testers-on-steam-room-sharing-with-fluffy-friends-in-an-urban-animal-world"
    ],
    "atualizado": "2026-12-25"
+  },
+  "zombillionaire": {
+   "nome": "ZOMBILLIONAIRE",
+   "data": "2027-01-20",
+   "historico": [],
+   "visto_em": "2026-12-31",
+   "plataformas": [
+    "PC"
+   ],
+   "genero": "tiro",
+   "porte": "indie",
+   "confirmada": false,
+   "fonte": [
+    "GamingOnLinux",
+    "https://www.gamingonlinux.com/"
+   ],
+   "atualizado": "2026-12-31"
   },
   "forza-horizon-6-racers-paradise": {
    "nome": "Forza Horizon 6: Racers Paradise",
@@ -3892,6 +3937,21 @@
    ],
    "atualizado": "2026-12-11"
   },
+  "dead-island-2-switch-2": {
+   "nome": "Dead Island 2 (Switch 2)",
+   "data": "",
+   "historico": [],
+   "visto_em": "2026-12-31",
+   "plataformas": [
+    "Switch 2"
+   ],
+   "confirmada": false,
+   "fonte": [
+    "Nintendo Life",
+    "https://www.nintendolife.com/news/2026/12/silent-hill-creators-body-swapping-horror-has-been-rated-for-switch-2"
+   ],
+   "atualizado": "2026-12-31"
+  },
   "deadlock": {
    "nome": "Deadlock",
    "data": "",
@@ -4391,6 +4451,22 @@
     "https://www.eurogamer.net/silent-hill-second-third-wave-silent-hill-1-remake-okamoto"
    ],
    "atualizado": "2026-12-29"
+  },
+  "slitterhead-switch-2": {
+   "nome": "Slitterhead (Switch 2)",
+   "data": "",
+   "historico": [],
+   "visto_em": "2026-12-31",
+   "plataformas": [
+    "Switch 2"
+   ],
+   "estudio": "Bokeh Head Studio",
+   "confirmada": false,
+   "fonte": [
+    "Nintendo Life",
+    "https://www.nintendolife.com/news/2026/12/silent-hill-creators-body-swapping-horror-has-been-rated-for-switch-2"
+   ],
+   "atualizado": "2026-12-31"
   },
   "squadron-42": {
    "nome": "Squadron 42",
