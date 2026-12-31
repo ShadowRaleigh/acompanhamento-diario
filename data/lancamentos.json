@@ -1102,22 +1102,6 @@
    ],
    "atualizado": "2026-12-28"
   },
-  "salt-and-sacrilege": {
-   "nome": "Salt and Sacrilege",
-   "data": "2027",
-   "historico": [],
-   "visto_em": "2026-12-10",
-   "tipo": "jogo",
-   "plataformas": [
-    "PS5"
-   ],
-   "confirmada": true,
-   "fonte": [
-    "PlayStation Blog",
-    "https://blog.playstation.com/2026/12/09/salt-and-sacrilege-announced-coming-to-ps5-next-year"
-   ],
-   "atualizado": "2026-12-10"
-  },
   "state-of-decay-3": {
    "nome": "State of Decay 3",
    "data": "2027",
@@ -1596,6 +1580,19 @@
     "https://www.nintendolife.com/news/2026/12/slime-rancher-2-launches-for-switch-2-early-next-month-includes-nintendo-exclusive-in-game-toy"
    ],
    "atualizado": "2026-12-29"
+  },
+  "zenless-zone-zero-3-5-in-our-times": {
+   "nome": "Zenless Zone Zero 3.5 In Our Times",
+   "data": "2027-01-13",
+   "historico": [],
+   "visto_em": "2026-12-31",
+   "tipo": "atualizacao",
+   "confirmada": false,
+   "fonte": [
+    "Gematsu",
+    "https://www.gematsu.com/2026/12/zenless-zone-zero-version-3-5-update-in-our-times-launches-january-13-2027"
+   ],
+   "atualizado": "2026-12-31"
   },
   "wuthering-waves-4-0-lucielle": {
    "nome": "Wuthering Waves 4.0 - Lucielle",
@@ -3068,28 +3065,6 @@
    "estudio": "Archetype Entertainment",
    "publisher": "Wizards of the Coast"
   },
-  "final-fantasy-vii-revelation": {
-   "nome": "Final Fantasy VII Revelation",
-   "data": "2027-04-08",
-   "historico": [],
-   "visto_em": "2026-12-11",
-   "tipo": "jogo",
-   "estudio": "Square Enix",
-   "publisher": "Square Enix",
-   "genero": "RPG",
-   "porte": "AAA",
-   "confirmada": false,
-   "fonte": [
-    "Game Informer",
-    "https://gameinformer.com/preview/2026/12/30/how-fits-lets-your-customize-party-members-even-further"
-   ],
-   "atualizado": "2026-12-30",
-   "plataformas": [
-    "PS5",
-    "Xbox Series X|S",
-    "PC"
-   ]
-  },
   "divinity-revelacao-de-gameplay-na-pax-east": {
    "nome": "Divinity (revelação de gameplay na PAX East)",
    "data": "2027-04-22",
@@ -3994,6 +3969,34 @@
    "acompanhado": true,
    "atualizado": "2026-12-28"
   },
+  "final-fantasy-vii-revelation": {
+   "nome": "Final Fantasy VII Revelation",
+   "data": "",
+   "historico": [
+    {
+     "em": "2026-12-31",
+     "de": "2027-04-08",
+     "para": ""
+    }
+   ],
+   "visto_em": "2026-12-11",
+   "tipo": "jogo",
+   "estudio": "Square Enix",
+   "publisher": "Square Enix",
+   "genero": "RPG",
+   "porte": "AAA",
+   "confirmada": false,
+   "fonte": [
+    "Game Informer",
+    "https://gameinformer.com/preview/2026/12/30/how-fits-lets-you-customize-party-members-even-further"
+   ],
+   "atualizado": "2026-12-31",
+   "plataformas": [
+    "PS5",
+    "Xbox Series X|S",
+    "PC"
+   ]
+  },
   "for-the-stars": {
    "nome": "For the Stars",
    "data": "",
@@ -4334,6 +4337,31 @@
     "https://www.nintendolife.com/news/2026/12/rune-factory-dev-says-fans-will-have-to-wait-just-a-little-longer-for-rune-factory-6"
    ],
    "atualizado": "2026-12-28"
+  },
+  "salt-and-sacrilege": {
+   "nome": "Salt and Sacrilege",
+   "data": "",
+   "historico": [
+    {
+     "em": "2026-12-31",
+     "de": "2027",
+     "para": ""
+    }
+   ],
+   "visto_em": "2026-12-10",
+   "tipo": "jogo",
+   "plataformas": [
+    "PS5"
+   ],
+   "confirmada": true,
+   "fonte": [
+    "80 Level",
+    "https://80.lv/articles/2d-soulslike-series-salt-and-sanctuary-returns-with-third-game"
+   ],
+   "atualizado": "2026-12-31",
+   "estudio": "Ska Studios",
+   "genero": "soulslike 2D",
+   "porte": "indie"
   },
   "sequencia-de-007-first-light": {
    "nome": "Sequência de 007 First Light",
