@@ -827,6 +827,24 @@
    ],
    "atualizado": "2026-12-16"
   },
+  "enshrouded-xbox-series-s-x": {
+   "nome": "Enshrouded (Xbox Series S/X)",
+   "data": "2027",
+   "historico": [],
+   "visto_em": "2027-01-01",
+   "tipo": "jogo",
+   "plataformas": [
+    "Xbox Series S/X"
+   ],
+   "estudio": "Keen Games",
+   "genero": "survival",
+   "confirmada": false,
+   "fonte": [
+    "Eurogamer",
+    "https://www.eurogamer.net/"
+   ],
+   "atualizado": "2027-01-01"
+  },
   "final-fantasy-tactics-the-ivalice-chronicles-conteudo-novo": {
    "nome": "Final Fantasy Tactics: The Ivalice Chronicles (conteúdo novo)",
    "data": "2027",
