@@ -1149,38 +1149,6 @@
    ],
    "atualizado": "2026-12-22"
   },
-  "stranger-than-heaven": {
-   "nome": "Stranger Than Heaven",
-   "data": "2027",
-   "historico": [
-    {
-     "em": "2026-12-28",
-     "de": "2027-01",
-     "para": "2027-01-15"
-    },
-    {
-     "em": "2026-12-30",
-     "de": "2027-01-15",
-     "para": "2027"
-    }
-   ],
-   "visto_em": "2026-12-17",
-   "plataformas": [
-    "PS5",
-    "Xbox Series",
-    "PC"
-   ],
-   "estudio": "RGG Studio",
-   "publisher": "Sega",
-   "porte": "AAA",
-   "fonte": [
-    "Rock Paper Shotgun",
-    "https://www.rockpapershotgun.com/marks-most-anticipated-pc-games-for-2027"
-   ],
-   "atualizado": "2026-12-30",
-   "tipo": "jogo",
-   "genero": "ação/crime"
-  },
   "sundown": {
    "nome": "Sundown",
    "data": "2027",
@@ -1345,30 +1313,6 @@
     "https://automaton-media.com/en/news/japanese-urban-liminal-space-exploration-game-tokyo-stories-to-release-in-2027-after-4-years-of-postponements"
    ],
    "atualizado": "2026-12-28"
-  },
-  "tomb-raider-legacy-of-atlantis": {
-   "nome": "Tomb Raider: Legacy of Atlantis",
-   "data": "2027",
-   "historico": [
-    {
-     "em": "2026-12-30",
-     "de": "2027-02-12",
-     "para": "2027"
-    }
-   ],
-   "visto_em": "2026-12-11",
-   "tipo": "jogo",
-   "genero": "aventura",
-   "porte": "AAA",
-   "confirmada": false,
-   "fonte": [
-    "VGC",
-    "https://www.videogameschronicle.com/features/will-third-time-be-the-charm-for-tomb-raider-legacy-of-atlantis"
-   ],
-   "atualizado": "2026-12-30",
-   "plataformas": [
-    "PS5"
-   ]
   },
   "vampire-survivors-final-update": {
    "nome": "Vampire Survivors: Final Update",
@@ -1640,6 +1584,30 @@
    ],
    "atualizado": "2026-12-31"
   },
+  "danganronpa-2x2": {
+   "nome": "Danganronpa 2x2",
+   "data": "2027-01-14",
+   "historico": [
+    {
+     "em": "2027-01-01",
+     "de": "",
+     "para": "2027-01-14"
+    }
+   ],
+   "visto_em": "2026-12-26",
+   "tipo": "jogo",
+   "estudio": "Spike Chunsoft",
+   "fonte": [
+    "Nintendo Life",
+    "https://www.nintendolife.com/guides/upcoming-nintendo-switch-2-games-and-accessories-for-january-and-february-2027"
+   ],
+   "atualizado": "2027-01-01",
+   "plataformas": [
+    "Switch",
+    "Switch 2"
+   ],
+   "confirmada": false
+  },
   "wuthering-waves-4-0-lucielle": {
    "nome": "Wuthering Waves 4.0 - Lucielle",
    "data": "2027-01-14",
@@ -1684,14 +1652,51 @@
    "plataformas": [
     "PS5"
    ],
-   "confirmada": false,
+   "confirmada": true,
    "fonte": [
-    "Push Square",
-    "https://www.pushsquare.com/news/2026/12/anantas-watch-dogs-inspired-gameplay-revealed-in-new-ps5-promo-video"
+    "PlayStation Blog",
+    "https://blog.playstation.com/2027/01/01/14-most-wanted-ps5-games-of-early-2027"
    ],
-   "atualizado": "2026-12-28",
+   "atualizado": "2027-01-01",
    "tipo": "jogo",
-   "genero": "mundo aberto"
+   "genero": "mundo aberto",
+   "publisher": "NetEase"
+  },
+  "stranger-than-heaven": {
+   "nome": "Stranger Than Heaven",
+   "data": "2027-01-15",
+   "historico": [
+    {
+     "em": "2026-12-28",
+     "de": "2027-01",
+     "para": "2027-01-15"
+    },
+    {
+     "em": "2026-12-30",
+     "de": "2027-01-15",
+     "para": "2027"
+    },
+    {
+     "em": "2027-01-01",
+     "de": "2027",
+     "para": "2027-01-15"
+    }
+   ],
+   "visto_em": "2026-12-17",
+   "plataformas": [
+    "PS5"
+   ],
+   "estudio": "RGG Studio",
+   "publisher": "Sega",
+   "porte": "AAA",
+   "fonte": [
+    "PlayStation Blog",
+    "https://blog.playstation.com/2027/01/01/14-most-wanted-ps5-games-of-early-2027"
+   ],
+   "atualizado": "2027-01-01",
+   "tipo": "jogo",
+   "genero": "ação/crime",
+   "confirmada": true
   },
   "stranger-than-heaven-demo-do-prologo-pc": {
    "nome": "Stranger Than Heaven: demo do prólogo (PC)",
@@ -2076,14 +2081,15 @@
    "historico": [],
    "visto_em": "2026-12-09",
    "fonte": [
-    "Push Square",
-    "https://www.pushsquare.com/guides/ps5-release-dates"
+    "PC Gamer",
+    "https://www.pcgamer.com/games/new-cozy-games-january-2027"
    ],
-   "atualizado": "2026-12-22",
+   "atualizado": "2027-01-01",
    "plataformas": [
-    "PS5"
+    "PC"
    ],
-   "confirmada": false
+   "confirmada": false,
+   "genero": "simulação"
   },
   "007-first-light-crown-of-aleph": {
    "nome": "007 First Light: Crown of Aleph",
@@ -2376,6 +2382,36 @@
    "atualizado": "2026-12-18",
    "tipo": "jogo"
   },
+  "tomb-raider-legacy-of-atlantis": {
+   "nome": "Tomb Raider: Legacy of Atlantis",
+   "data": "2027-02-12",
+   "historico": [
+    {
+     "em": "2026-12-30",
+     "de": "2027-02-12",
+     "para": "2027"
+    },
+    {
+     "em": "2027-01-01",
+     "de": "2027",
+     "para": "2027-02-12"
+    }
+   ],
+   "visto_em": "2026-12-11",
+   "tipo": "jogo",
+   "genero": "aventura",
+   "porte": "AAA",
+   "confirmada": true,
+   "fonte": [
+    "PlayStation Blog",
+    "https://blog.playstation.com/2027/01/01/14-most-wanted-ps5-games-of-early-2027"
+   ],
+   "atualizado": "2027-01-01",
+   "plataformas": [
+    "PS5"
+   ],
+   "estudio": "Crystal Dynamics"
+  },
   "witchfire-1-0": {
    "nome": "Witchfire 1.0",
    "data": "2027-02-16",
@@ -2449,15 +2485,16 @@
    "tipo": "jogo",
    "genero": "RPG",
    "porte": "AAA",
-   "atualizado": "2026-12-22",
+   "atualizado": "2027-01-01",
    "plataformas": [
     "PS5"
    ],
-   "confirmada": false,
+   "confirmada": true,
    "fonte": [
-    "Push Square",
-    "https://www.pushsquare.com/guides/ps5-release-dates"
-   ]
+    "PlayStation Blog",
+    "https://blog.playstation.com/2027/01/01/14-most-wanted-ps5-games-of-early-2027"
+   ],
+   "estudio": "Atlus"
   },
   "whisk": {
    "nome": "Whisk",
@@ -2774,12 +2811,29 @@
    "plataformas": [
     "PS5"
    ],
-   "confirmada": false,
+   "confirmada": true,
    "fonte": [
-    "Push Square",
-    "https://www.pushsquare.com/guides/ps5-release-dates"
+    "PlayStation Blog",
+    "https://blog.playstation.com/2027/01/01/14-most-wanted-ps5-games-of-early-2027"
    ],
-   "atualizado": "2026-12-22"
+   "atualizado": "2027-01-01",
+   "estudio": "Team Ninja"
+  },
+  "gundam-rogue-orbit": {
+   "nome": "Gundam Rogue Orbit",
+   "data": "2027-03-05",
+   "historico": [],
+   "visto_em": "2027-01-01",
+   "plataformas": [
+    "PS5"
+   ],
+   "publisher": "Bandai Namco",
+   "confirmada": true,
+   "fonte": [
+    "PlayStation Blog",
+    "https://blog.playstation.com/2027/01/01/14-most-wanted-ps5-games-of-early-2027"
+   ],
+   "atualizado": "2027-01-01"
   },
   "clutch": {
    "nome": "Clutch",
@@ -3008,6 +3062,24 @@
    "atualizado": "2026-12-23",
    "porte": "AAA"
   },
+  "skyblivion": {
+   "nome": "Skyblivion",
+   "data": "2027-03-20",
+   "historico": [],
+   "visto_em": "2027-01-01",
+   "tipo": "jogo",
+   "plataformas": [
+    "PC"
+   ],
+   "genero": "RPG",
+   "confirmada": false,
+   "fonte": [
+    "PC Gamer",
+    "https://www.pcgamer.com/games/the-elder-scrolls/its-happening-skyblivion-finally-has-a-release-date"
+   ],
+   "acompanhado": false,
+   "atualizado": "2027-01-01"
+  },
   "gungrave-g-o-r-e-blood-heat": {
    "nome": "Gungrave G.O.R.E: Blood Heat",
    "data": "2027-03-25",
@@ -3086,12 +3158,12 @@
    "tipo": "jogo",
    "publisher": "Activision",
    "genero": "plataforma",
-   "confirmada": false,
+   "confirmada": true,
    "fonte": [
-    "Push Square",
-    "https://www.pushsquare.com/guides/ps5-release-dates"
+    "PlayStation Blog",
+    "https://blog.playstation.com/2027/01/01/14-most-wanted-ps5-games-of-early-2027"
    ],
-   "atualizado": "2026-12-22",
+   "atualizado": "2027-01-01",
    "plataformas": [
     "PS5"
    ],
@@ -3116,17 +3188,48 @@
    "tipo": "jogo",
    "genero": "RPG",
    "porte": "AAA",
-   "confirmada": false,
+   "confirmada": true,
    "fonte": [
-    "Push Square",
-    "https://www.pushsquare.com/guides/ps5-release-dates"
+    "PlayStation Blog",
+    "https://blog.playstation.com/2027/01/01/14-most-wanted-ps5-games-of-early-2027"
    ],
-   "atualizado": "2026-12-22",
+   "atualizado": "2027-01-01",
    "plataformas": [
     "PS5"
    ],
    "estudio": "Archetype Entertainment",
    "publisher": "Wizards of the Coast"
+  },
+  "final-fantasy-vii-revelation": {
+   "nome": "Final Fantasy VII Revelation",
+   "data": "2027-04-08",
+   "historico": [
+    {
+     "em": "2026-12-31",
+     "de": "2027-04-08",
+     "para": ""
+    },
+    {
+     "em": "2027-01-01",
+     "de": "",
+     "para": "2027-04-08"
+    }
+   ],
+   "visto_em": "2026-12-11",
+   "tipo": "jogo",
+   "estudio": "Square Enix",
+   "publisher": "Square Enix",
+   "genero": "RPG",
+   "porte": "AAA",
+   "confirmada": true,
+   "fonte": [
+    "PlayStation Blog",
+    "https://blog.playstation.com/2027/01/01/14-most-wanted-ps5-games-of-early-2027"
+   ],
+   "atualizado": "2027-01-01",
+   "plataformas": [
+    "PS5"
+   ]
   },
   "divinity-revelacao-de-gameplay-na-pax-east": {
    "nome": "Divinity (revelação de gameplay na PAX East)",
@@ -3190,12 +3293,12 @@
    "publisher": "Warner Bros. Games",
    "genero": "Luta",
    "porte": "AAA",
-   "confirmada": false,
+   "confirmada": true,
    "fonte": [
-    "Push Square",
-    "https://www.pushsquare.com/guides/ps5-release-dates"
+    "PlayStation Blog",
+    "https://blog.playstation.com/2027/01/01/14-most-wanted-ps5-games-of-early-2027"
    ],
-   "atualizado": "2026-12-22",
+   "atualizado": "2027-01-01",
    "plataformas": [
     "PS5"
    ],
@@ -3296,12 +3399,12 @@
    "publisher": "Sony Interactive Entertainment",
    "genero": "ação",
    "porte": "AAA",
-   "confirmada": false,
+   "confirmada": true,
    "fonte": [
-    "IGN",
-    "https://www.ign.com/articles/what-to-expect-from-playstation-in-2027"
+    "PlayStation Blog",
+    "https://blog.playstation.com/2027/01/01/14-most-wanted-ps5-games-of-early-2027"
    ],
-   "atualizado": "2026-12-28",
+   "atualizado": "2027-01-01",
    "acompanhado": true
   },
   "persona-4-revival-switch-2": {
@@ -3929,19 +4032,6 @@
    "acompanhado": false,
    "atualizado": "2026-12-24"
   },
-  "danganronpa-2x2": {
-   "nome": "Danganronpa 2x2",
-   "data": "",
-   "historico": [],
-   "visto_em": "2026-12-26",
-   "tipo": "jogo",
-   "estudio": "Spike Chunsoft",
-   "fonte": [
-    "PC Gamer",
-    "https://www.pcgamer.com/games/visual-novel/spike-chunsoft-says-it-will-take-firm-action-against-leaked-danganrona-2x2-footage-and-pursue-further-legal-action-in-the-most-serious-cases"
-   ],
-   "atualizado": "2026-12-26"
-  },
   "dawnfire": {
    "nome": "Dawnfire",
    "data": "",
@@ -4046,34 +4136,6 @@
    ],
    "acompanhado": true,
    "atualizado": "2026-12-28"
-  },
-  "final-fantasy-vii-revelation": {
-   "nome": "Final Fantasy VII Revelation",
-   "data": "",
-   "historico": [
-    {
-     "em": "2026-12-31",
-     "de": "2027-04-08",
-     "para": ""
-    }
-   ],
-   "visto_em": "2026-12-11",
-   "tipo": "jogo",
-   "estudio": "Square Enix",
-   "publisher": "Square Enix",
-   "genero": "RPG",
-   "porte": "AAA",
-   "confirmada": false,
-   "fonte": [
-    "Game Informer",
-    "https://gameinformer.com/preview/2026/12/30/how-fits-lets-you-customize-party-members-even-further"
-   ],
-   "atualizado": "2026-12-31",
-   "plataformas": [
-    "PS5",
-    "Xbox Series X|S",
-    "PC"
-   ]
   },
   "for-the-stars": {
    "nome": "For the Stars",
