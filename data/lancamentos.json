@@ -1456,6 +1456,23 @@
    "genero": "ação cooperativa",
    "confirmada": false
   },
+  "arknights-endfield-v2-0": {
+   "nome": "Arknights: Endfield v2.0",
+   "data": "2027-01-07",
+   "historico": [],
+   "visto_em": "2027-01-02",
+   "tipo": "atualizacao",
+   "plataformas": [
+    "PS5",
+    "PC"
+   ],
+   "estudio": "Gryphline",
+   "fonte": [
+    "Push Square",
+    "https://www.pushsquare.com/news/2027/01/ps5s-arknights-endfield-doubles-down-on-management-sim-in-sequel-sized-update"
+   ],
+   "atualizado": "2027-01-02"
+  },
   "metroid-ravenous-direct": {
    "nome": "Metroid Ravenous Direct",
    "data": "2027-01-07",
@@ -3254,6 +3271,24 @@
     "https://www.gamingonlinux.com/2026/12/heres-everything-from-the-wholesome-snack-2026-event/"
    ],
    "atualizado": "2026-12-09"
+  },
+  "melty-blood-twi-lumina": {
+   "nome": "Melty Blood: Twi-Lumina",
+   "data": "2027-04-22",
+   "historico": [],
+   "visto_em": "2027-01-02",
+   "tipo": "jogo",
+   "plataformas": [
+    "Switch",
+    "Switch 2"
+   ],
+   "estudio": "Type-Moon",
+   "genero": "luta",
+   "fonte": [
+    "Nintendo Life",
+    "https://www.nintendolife.com/news/2027/01/video-melty-blood-twi-lumina-official-opening-animation-unveiled"
+   ],
+   "atualizado": "2027-01-02"
   },
   "design-conjure": {
    "nome": "Design & Conjure",
